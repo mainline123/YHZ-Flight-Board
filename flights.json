@@ -1,24 +1,15 @@
 {
-  "updated": "2026-11-28T23:30:17.785968Z",
+  "updated": "2026-11-28T23:45:24.262774Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "WestJet",
-      "flight": "WS2175",
-      "expected": "18:30",
-      "actual": "18:26",
-      "gate": "24",
-      "status": "ARRIVED",
-      "from": "Cancun"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:32",
+      "actual": "19:34",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -70,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "21:31",
+      "actual": "21:09",
       "gate": "2E",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -97,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "22:33",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -486,9 +477,9 @@
       "carrier": "WestJet",
       "flight": "WS981",
       "expected": "19:20",
-      "actual": "19:20",
+      "actual": "19:29",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
@@ -949,6 +940,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7682",
+      "expected": "20:30",
+      "actual": "20:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7708",
+      "expected": "20:35",
+      "actual": "20:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Goose Bay"
     }
   ]
 }
