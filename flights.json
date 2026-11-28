@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:00:26.886047Z",
+  "updated": "2026-11-28T20:15:16.551502Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,18 +25,18 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "15:56",
+      "actual": "15:58",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:50",
+      "actual": "15:53",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:40",
-      "actual": "17:40",
+      "actual": "17:30",
       "gate": "6",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:49",
+      "actual": "17:43",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -452,6 +452,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "16:59",
+      "actual": "16:59",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
     }
   ],
   "departures": [
@@ -958,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC667",
+      "expected": "17:00",
+      "actual": "17:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
