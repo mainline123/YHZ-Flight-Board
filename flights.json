@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:15:14.635546Z",
+  "updated": "2026-11-28T21:30:18.529903Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -475,21 +475,21 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "57",
-      "status": "ON TIME",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
       "actual": "16:40",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "57",
+      "status": "LATE",
+      "destination": "Boston"
     },
     {
       "carrier": "Air Canada",
@@ -497,7 +497,7 @@
       "expected": "17:00",
       "actual": "17:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -937,7 +937,7 @@
       "flight": "AC667",
       "expected": "17:00",
       "actual": "17:00",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
