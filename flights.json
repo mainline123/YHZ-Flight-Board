@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:15:18.300198Z",
+  "updated": "2026-11-29T08:30:20.111661Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "11:51",
       "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -168,8 +168,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC610",
-      "expected": "13:14",
-      "actual": "13:14",
+      "expected": "13:13",
+      "actual": "13:13",
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -330,8 +330,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC616",
-      "expected": "20:59",
-      "actual": "20:59",
+      "expected": "20:58",
+      "actual": "20:58",
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -521,8 +521,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC605",
-      "expected": "07:11",
-      "actual": "07:11",
+      "expected": "07:10",
+      "actual": "07:10",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -755,8 +755,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC613",
-      "expected": "15:11",
-      "actual": "15:11",
+      "expected": "15:10",
+      "actual": "15:10",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -886,6 +886,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC661",
+      "expected": "05:10",
+      "actual": "05:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
