@@ -1,22 +1,13 @@
 {
-  "updated": "2026-11-29T23:00:23.839579Z",
+  "updated": "2026-11-29T23:15:15.335318Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2060",
-      "expected": "17:58",
-      "actual": "18:46",
-      "gate": "22",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:54",
-      "actual": "20:13",
+      "actual": "20:26",
       "gate": "10",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -124,7 +115,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:53",
+      "actual": "23:02",
       "gate": "26",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -449,7 +440,7 @@
       "flight": "PD209",
       "expected": "18:54",
       "actual": "18:54",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -838,7 +829,7 @@
       "flight": "AC7656",
       "expected": "16:00",
       "actual": "16:00",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Goose Bay"
     },
@@ -892,7 +883,7 @@
       "flight": "PD2496",
       "expected": "18:40",
       "actual": "18:40",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -901,7 +892,7 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
