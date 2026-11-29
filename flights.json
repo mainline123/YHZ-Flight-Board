@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:45:21.344396Z",
+  "updated": "2026-11-29T21:00:21.927549Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "16:48",
+      "actual": "16:47",
       "gate": "2C",
       "status": "EARLY",
       "from": "Gander"
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:34",
+      "actual": "17:28",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -470,6 +470,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8654",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7192",
+      "expected": "17:50",
+      "actual": "17:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -549,9 +576,9 @@
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
-      "actual": "18:55",
+      "actual": "19:35",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -904,6 +931,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2506",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7691",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
