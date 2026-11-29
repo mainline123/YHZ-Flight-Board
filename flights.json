@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T05:00:29.273052Z",
+  "updated": "2026-11-29T05:15:16.073253Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "00:15",
       "actual": "00:44",
       "gate": "16",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -105,11 +105,20 @@
     {
       "carrier": "Air Canada",
       "flight": "AC2044",
-      "expected": "10:36",
-      "actual": "10:36",
+      "expected": "10:35",
+      "actual": "10:35",
+      "gate": "-",
+      "status": "CANCELLED",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2056",
+      "expected": "11:13",
+      "actual": "11:13",
       "gate": "-",
       "status": "ON TIME",
-      "from": "Montreal (YUL)"
+      "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
@@ -117,15 +126,6 @@
       "expected": "11:13",
       "actual": "11:13",
       "gate": "22",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2056",
-      "expected": "11:14",
-      "actual": "11:14",
-      "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -452,6 +452,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -674,8 +683,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC2049",
-      "expected": "11:26",
-      "actual": "11:26",
+      "expected": "11:25",
+      "actual": "11:25",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
@@ -701,10 +710,10 @@
     {
       "carrier": "Air Canada",
       "flight": "AC2067",
-      "expected": "12:16",
-      "actual": "12:16",
+      "expected": "12:15",
+      "actual": "12:15",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
     },
     {
