@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T23:15:15.335318Z",
+  "updated": "2026-11-29T23:30:18.708079Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:24",
+      "actual": "19:26",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:58",
-      "actual": "20:43",
+      "actual": "20:58",
       "gate": "18",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -458,6 +458,24 @@
       "flight": "AC7692",
       "expected": "19:48",
       "actual": "19:48",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7201",
+      "expected": "20:15",
+      "actual": "20:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2497",
+      "expected": "20:20",
+      "actual": "20:20",
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
