@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-29T02:30:24.016511Z",
+  "updated": "2026-11-29T02:45:14.346744Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7681",
-      "expected": "21:31",
-      "actual": "21:02",
-      "gate": "2E",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC668",
@@ -34,16 +25,16 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:24",
+      "actual": "22:26",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:50",
-      "actual": "00:14",
+      "actual": "00:11",
       "gate": "3",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -79,7 +70,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "02:07",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -97,7 +88,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:37",
+      "actual": "05:41",
       "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
@@ -124,9 +115,9 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "09:26",
+      "actual": "09:55",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
