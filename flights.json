@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:45:13.846194Z",
+  "updated": "2026-11-29T22:00:21.067005Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "16:59",
-      "actual": "18:52",
+      "actual": "19:14",
       "gate": "3",
       "status": "DELAYED",
       "from": "St. John's"
@@ -106,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:58",
-      "actual": "20:58",
+      "actual": "20:43",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -234,7 +234,7 @@
       "expected": "09:07",
       "actual": "09:07",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Goose Bay"
     },
     {
@@ -493,24 +493,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "57",
-      "status": "DEPARTED",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7678",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC667",
       "expected": "17:00",
       "actual": "17:00",
@@ -587,7 +569,7 @@
       "expected": "20:35",
       "actual": "20:35",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Goose Bay"
     },
     {
