@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:45:16.279758Z",
+  "updated": "2026-11-29T10:00:25.172623Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:54",
+      "actual": "05:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Calgary"
     },
     {
@@ -189,7 +189,7 @@
       "expected": "13:58",
       "actual": "13:58",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -569,7 +569,7 @@
       "expected": "09:25",
       "actual": "09:25",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Montreal (YUL)"
     },
     {
