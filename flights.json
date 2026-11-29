@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:15:16.413314Z",
+  "updated": "2026-11-29T11:30:20.385899Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC600",
       "expected": "09:32",
-      "actual": "10:02",
+      "actual": "09:42",
       "gate": "16",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC602",
       "expected": "11:13",
-      "actual": "11:13",
+      "actual": "11:22",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -430,15 +430,6 @@
   "departures": [
     {
       "carrier": "Porter",
-      "flight": "PD2490",
-      "expected": "06:20",
-      "actual": "06:40",
-      "gate": "6",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD200",
       "expected": "06:30",
       "actual": "06:30",
@@ -459,9 +450,9 @@
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "07:05",
+      "actual": "07:14",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Calgary"
     },
     {
@@ -470,7 +461,7 @@
       "expected": "07:10",
       "actual": "07:10",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -748,7 +739,7 @@
       "flight": "AC667",
       "expected": "17:00",
       "actual": "17:00",
-      "gate": "20",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
