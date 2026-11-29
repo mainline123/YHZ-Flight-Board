@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:45:14.211675Z",
+  "updated": "2026-11-29T08:00:22.655275Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:21",
-      "actual": "11:21",
+      "actual": "12:31",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Hamilton"
     },
     {
