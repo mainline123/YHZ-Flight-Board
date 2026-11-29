@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:30:18.848990Z",
+  "updated": "2026-11-29T20:45:21.344396Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:35",
+      "actual": "17:34",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:10",
+      "actual": "18:45",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -461,6 +461,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD245",
+      "expected": "17:35",
+      "actual": "17:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -470,7 +479,7 @@
       "expected": "16:00",
       "actual": "16:00",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Deer Lake"
     },
     {
