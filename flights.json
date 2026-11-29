@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-29T14:15:14.660693Z",
+  "updated": "2026-11-29T14:30:19.045695Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7707",
-      "expected": "09:07",
-      "actual": "08:40",
-      "gate": "28",
-      "status": "EARLY",
-      "from": "Goose Bay"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7671",
@@ -70,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC602",
       "expected": "11:13",
-      "actual": "11:19",
+      "actual": "11:17",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -79,7 +70,7 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:21",
-      "actual": "12:31",
+      "actual": "13:10",
       "gate": "6",
       "status": "DELAYED",
       "from": "Hamilton"
@@ -142,7 +133,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:13",
-      "actual": "13:13",
+      "actual": "13:02",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -160,9 +151,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:24",
+      "actual": "13:02",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -488,6 +479,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2056",
+      "expected": "11:13",
+      "actual": "11:13",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "11:21",
+      "actual": "11:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2505",
+      "expected": "11:22",
+      "actual": "11:22",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
@@ -515,7 +533,7 @@
       "expected": "10:00",
       "actual": "10:00",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
