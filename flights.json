@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:15:15.388674Z",
+  "updated": "2026-11-29T19:30:18.446028Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "15:21",
       "actual": "15:11",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -18,16 +18,16 @@
       "expected": "15:23",
       "actual": "15:06",
       "gate": "2A",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "15:32",
+      "actual": "15:28",
       "gate": "12",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:03",
+      "actual": "16:48",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Gander"
     },
     {
@@ -465,15 +465,6 @@
   ],
   "departures": [
     {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:10",
-      "gate": "58",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:40",
@@ -488,7 +479,7 @@
       "expected": "15:10",
       "actual": "15:10",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
