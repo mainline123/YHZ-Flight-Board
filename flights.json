@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-29T18:30:21.376373Z",
+  "updated": "2026-11-29T18:45:19.410089Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:22",
-      "gate": "58",
-      "status": "ARRIVED",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -80,7 +71,7 @@
       "flight": "PD245",
       "expected": "17:35",
       "actual": "17:35",
-      "gate": "16",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -106,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "18:00",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -117,6 +108,15 @@
       "expected": "18:54",
       "actual": "18:54",
       "gate": "10",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD9944",
+      "expected": "19:00",
+      "actual": "19:00",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -434,6 +434,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -577,7 +595,7 @@
       "flight": "PD210",
       "expected": "19:50",
       "actual": "19:50",
-      "gate": "16",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
