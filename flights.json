@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T21:15:17.293309Z",
+  "updated": "2026-11-29T21:30:25.098623Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "17:35",
       "actual": "17:09",
       "gate": "20",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -43,9 +43,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:29",
+      "actual": "17:28",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -931,6 +931,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8655",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
