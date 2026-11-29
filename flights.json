@@ -1,26 +1,8 @@
 {
-  "updated": "2026-11-29T15:45:20.696583Z",
+  "updated": "2026-11-29T16:00:20.585191Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:35",
-      "gate": "20",
-      "status": "CANCELLED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2044",
-      "expected": "10:35",
-      "actual": "10:35",
-      "gate": "-",
-      "status": "CANCELLED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -53,7 +35,7 @@
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "14:10",
-      "gate": "10",
+      "gate": "6",
       "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
@@ -61,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD241",
       "expected": "11:35",
-      "actual": "11:47",
+      "actual": "11:51",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -88,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:55",
+      "actual": "11:52",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "London (LHR)"
     },
     {
@@ -124,7 +106,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:19",
+      "actual": "13:34",
       "gate": "58",
       "status": "ON TIME",
       "from": "Newark"
@@ -178,9 +160,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "16:59",
-      "actual": "16:59",
+      "actual": "18:27",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
@@ -207,7 +189,7 @@
       "expected": "17:39",
       "actual": "17:39",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Deer Lake"
     },
     {
@@ -558,7 +540,7 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "12:15",
-      "actual": "13:40",
+      "actual": "14:15",
       "gate": "6",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -613,8 +595,8 @@
       "flight": "PD2195",
       "expected": "13:40",
       "actual": "13:40",
-      "gate": "10",
-      "status": "ON TIME",
+      "gate": "6",
+      "status": "CANCELLED",
       "destination": "Deer Lake"
     },
     {
@@ -702,9 +684,9 @@
       "carrier": "Porter",
       "flight": "PD2506",
       "expected": "17:40",
-      "actual": "17:40",
+      "actual": "18:55",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -1012,6 +994,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1727",
+      "expected": "12:55",
+      "actual": "12:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
     }
   ]
 }
