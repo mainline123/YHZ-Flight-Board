@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:15:17.935614Z",
+  "updated": "2026-11-29T09:30:17.793455Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:51",
+      "actual": "11:55",
       "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -513,7 +513,7 @@
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:44",
       "gate": "20",
       "status": "ON TIME",
       "destination": "Calgary"
