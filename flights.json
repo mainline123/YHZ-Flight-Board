@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:30:20.733768Z",
+  "updated": "2026-11-30T22:45:16.784257Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -79,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC7201",
       "expected": "20:15",
-      "actual": "20:15",
+      "actual": "20:31",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Goose Bay"
     },
     {
@@ -515,7 +515,7 @@
       "expected": "18:40",
       "actual": "18:40",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
