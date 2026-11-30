@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:30:20.583467Z",
+  "updated": "2026-11-30T10:45:16.582376Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -515,16 +515,16 @@
       "expected": "06:30",
       "actual": "06:30",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
       "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:45",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
     {
