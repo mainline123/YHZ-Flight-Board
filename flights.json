@@ -1,44 +1,8 @@
 {
-  "updated": "2026-11-30T14:30:21.976256Z",
+  "updated": "2026-11-30T14:45:18.637521Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7671",
-      "expected": "09:26",
-      "actual": "09:00",
-      "gate": "27",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1121",
-      "expected": "09:30",
-      "actual": "09:23",
-      "gate": "46",
-      "status": "ARRIVED",
-      "from": "Saint Pierre"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC602",
-      "expected": "09:32",
-      "actual": "09:19",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "09:32",
-      "actual": "09:32",
-      "gate": "23",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8650",
@@ -134,7 +98,7 @@
       "flight": "UA3531",
       "expected": "13:24",
       "actual": "12:55",
-      "gate": "57",
+      "gate": "56",
       "status": "EARLY",
       "from": "Newark"
     },
@@ -515,27 +479,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "11:27",
+      "actual": "11:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD241",
+      "expected": "11:34",
+      "actual": "11:34",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2328",
-      "expected": "09:25",
-      "actual": "09:25",
-      "gate": "3",
-      "status": "LATE",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2426",
-      "expected": "09:30",
-      "actual": "09:30",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Hamilton"
-    },
     {
       "carrier": "Porter",
       "flight": "PD202",
@@ -560,7 +524,7 @@
       "expected": "10:25",
       "actual": "10:25",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -676,7 +640,7 @@
       "flight": "UA3471",
       "expected": "14:10",
       "actual": "14:10",
-      "gate": "57",
+      "gate": "56",
       "status": "ON TIME",
       "destination": "Newark"
     },
