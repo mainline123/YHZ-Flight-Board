@@ -1,26 +1,8 @@
 {
-  "updated": "2026-11-30T05:00:21.221717Z",
+  "updated": "2026-11-30T05:15:15.277864Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "23:50",
-      "actual": "00:12",
-      "gate": "3",
-      "status": "LATE",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "23:53",
-      "actual": "23:53",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2050",
@@ -90,15 +72,6 @@
       "expected": "09:32",
       "actual": "09:32",
       "gate": "22",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "09:32",
-      "actual": "09:32",
-      "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -191,6 +164,15 @@
       "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:13",
+      "actual": "13:13",
+      "gate": "23",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
@@ -461,6 +443,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS800",
+      "expected": "01:55",
+      "actual": "01:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC620",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
