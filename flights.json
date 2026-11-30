@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-30T10:45:16.582376Z",
+  "updated": "2026-11-30T11:00:24.388886Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS670",
-      "expected": "05:40",
-      "actual": "05:33",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Calgary"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2426",
@@ -495,9 +486,9 @@
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:39",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
@@ -506,7 +497,7 @@
       "expected": "06:30",
       "actual": "06:45",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -522,7 +513,7 @@
       "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
-      "actual": "06:45",
+      "actual": "07:15",
       "gate": "16",
       "status": "DELAYED",
       "destination": "Montreal (YHU)"
