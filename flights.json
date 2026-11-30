@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:15:15.132122Z",
+  "updated": "2026-11-30T02:30:24.711907Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -482,15 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:38",
-      "gate": "6",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2057",
