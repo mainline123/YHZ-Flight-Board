@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-30T18:00:23.225835Z",
+  "updated": "2026-11-30T18:15:18.636957Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:46",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -133,7 +124,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:45",
+      "actual": "18:40",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -483,15 +474,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC1727",
-      "expected": "12:55",
-      "actual": "13:30",
-      "gate": "58",
-      "status": "LATE",
-      "destination": "Orlando"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
@@ -506,7 +488,7 @@
       "expected": "13:45",
       "actual": "13:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -515,7 +497,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
