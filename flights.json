@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:30:21.537484Z",
+  "updated": "2026-11-30T17:45:15.880247Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:35",
-      "actual": "17:35",
+      "actual": "17:51",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -482,24 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "13:45",
-      "gate": "12",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1122",
-      "expected": "12:30",
-      "actual": "12:51",
-      "gate": "7",
-      "status": "LATE",
-      "destination": "Saint Pierre"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7696",
