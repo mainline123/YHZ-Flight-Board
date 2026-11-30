@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:15:15.554544Z",
+  "updated": "2026-11-30T01:30:18.645520Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "20:20",
       "actual": "21:01",
       "gate": "6",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -431,7 +431,7 @@
       "flight": "AC7201",
       "expected": "20:15",
       "actual": "20:15",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Goose Bay"
     },
@@ -440,7 +440,7 @@
       "flight": "PD2497",
       "expected": "20:20",
       "actual": "20:20",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -449,7 +449,7 @@
       "flight": "AC7197",
       "expected": "20:25",
       "actual": "20:25",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Timmins"
     },
@@ -458,7 +458,7 @@
       "flight": "AC616",
       "expected": "20:58",
       "actual": "20:58",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -467,7 +467,7 @@
       "flight": "AC7668",
       "expected": "21:09",
       "actual": "21:09",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "from": "Boston"
     },
@@ -919,7 +919,7 @@
       "flight": "F8409",
       "expected": "20:25",
       "actual": "20:25",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Kitchener-Waterloo"
     },
@@ -928,7 +928,7 @@
       "flight": "AC7682",
       "expected": "20:30",
       "actual": "20:45",
-      "gate": "-",
+      "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
     },
@@ -937,7 +937,7 @@
       "flight": "AC7708",
       "expected": "20:35",
       "actual": "20:35",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Goose Bay"
     },
@@ -946,7 +946,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "St. John's"
     },
