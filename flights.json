@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:15:17.221534Z",
+  "updated": "2026-11-30T00:30:24.167888Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:00",
+      "actual": "20:59",
       "gate": "57",
       "status": "ON TIME",
       "from": "Boston"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC668",
       "expected": "21:35",
-      "actual": "21:32",
+      "actual": "21:39",
       "gate": "22",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -467,6 +467,24 @@
       "flight": "AC616",
       "expected": "20:58",
       "actual": "20:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7668",
+      "expected": "21:09",
+      "actual": "21:09",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Boston"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8652",
+      "expected": "21:20",
+      "actual": "21:20",
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
