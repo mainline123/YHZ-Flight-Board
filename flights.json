@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:30:27.279444Z",
+  "updated": "2026-11-30T12:38:46.661046Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC602",
       "expected": "09:32",
-      "actual": "09:26",
+      "actual": "09:22",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:04",
+      "actual": "11:09",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,6 +479,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Goose Bay"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7671",
+      "expected": "09:26",
+      "actual": "09:26",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -922,6 +931,24 @@
       "gate": "2A",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2328",
+      "expected": "09:25",
+      "actual": "09:25",
+      "gate": "3",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2426",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "6",
+      "status": "ON TIME",
+      "destination": "Hamilton"
     }
   ]
 }
