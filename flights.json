@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:30:20.395033Z",
+  "updated": "2026-11-30T09:45:17.132187Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:38",
+      "actual": "05:34",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Calgary"
     },
     {
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:52",
+      "actual": "11:59",
       "gate": "28",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -431,7 +431,7 @@
       "flight": "WS800",
       "expected": "01:55",
       "actual": "01:55",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -467,7 +467,7 @@
       "flight": "WS670",
       "expected": "05:40",
       "actual": "05:40",
-      "gate": "20",
+      "gate": "27",
       "status": "ON TIME",
       "from": "Calgary"
     }
@@ -522,9 +522,9 @@
       "carrier": "Porter",
       "flight": "PD200",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:45",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -958,6 +958,33 @@
       "gate": "20",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD200",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "16",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD490",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "12",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS671",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "27",
+      "status": "ON TIME",
+      "destination": "Calgary"
     }
   ]
 }
