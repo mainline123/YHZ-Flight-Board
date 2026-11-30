@@ -1,33 +1,24 @@
 {
-  "updated": "2026-11-30T18:30:22.185786Z",
+  "updated": "2026-11-30T18:45:22.799053Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "12:53",
-      "gate": "56",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC610",
       "expected": "13:53",
       "actual": "14:19",
       "gate": "18",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "13:58",
-      "actual": "14:28",
+      "actual": "14:29",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -470,6 +461,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -530,8 +539,8 @@
     {
       "carrier": "Air Transat",
       "flight": "TS9998",
-      "expected": "15:30",
-      "actual": "15:30",
+      "expected": "15:31",
+      "actual": "15:31",
       "gate": "24",
       "status": "ON TIME",
       "destination": "Hamilton"
