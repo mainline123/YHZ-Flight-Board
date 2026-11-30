@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:30:20.140176Z",
+  "updated": "2026-11-30T08:45:18.665287Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -157,15 +157,6 @@
       "from": "St. John's"
     },
     {
-      "carrier": "Air Canada",
-      "flight": "AC610",
-      "expected": "13:13",
-      "actual": "14:23",
-      "gate": "18",
-      "status": "DELAYED",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
@@ -173,6 +164,15 @@
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC610",
+      "expected": "13:53",
+      "actual": "14:23",
+      "gate": "18",
+      "status": "DELAYED",
+      "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
