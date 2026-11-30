@@ -1,17 +1,8 @@
 {
-  "updated": "2026-11-30T18:45:22.799053Z",
+  "updated": "2026-11-30T19:00:26.185149Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC610",
-      "expected": "13:53",
-      "actual": "14:19",
-      "gate": "18",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -133,9 +124,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "19:40",
+      "actual": "20:22",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -479,27 +470,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "13:40",
-      "actual": "13:40",
-      "gate": "3",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "13:45",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
+      "flight": "AC2046",
+      "expected": "15:55",
+      "actual": "15:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "United Airlines",
       "flight": "UA3471",
@@ -630,9 +612,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8409",
       "expected": "20:25",
-      "actual": "20:25",
+      "actual": "20:50",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Kitchener-Waterloo"
     },
     {
