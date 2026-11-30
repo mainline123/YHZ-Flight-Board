@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T18:15:18.636957Z",
+  "updated": "2026-11-30T18:30:22.185786Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC610",
       "expected": "13:53",
-      "actual": "14:25",
+      "actual": "14:19",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -223,7 +223,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "22:04",
+      "actual": "22:29",
       "gate": "56",
       "status": "DELAYED",
       "from": "Orlando"
