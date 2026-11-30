@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:15:17.243369Z",
+  "updated": "2026-11-30T19:30:23.202680Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -483,21 +483,12 @@
   ],
   "departures": [
     {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:10",
-      "gate": "56",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:40",
       "actual": "15:00",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Ottawa"
     },
     {
@@ -515,7 +506,7 @@
       "expected": "15:05",
       "actual": "15:15",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
