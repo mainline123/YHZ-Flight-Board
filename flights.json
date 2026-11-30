@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:30:23.446439Z",
+  "updated": "2026-11-30T16:45:17.101659Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC610",
       "expected": "13:53",
-      "actual": "14:14",
+      "actual": "14:19",
       "gate": "18",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -511,15 +511,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "12:45",
-      "gate": "16",
-      "status": "DELAYED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2067",
       "expected": "12:15",
       "actual": "12:55",
@@ -533,7 +524,7 @@
       "expected": "12:15",
       "actual": "12:15",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -549,7 +540,7 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1122",
       "expected": "12:30",
-      "actual": "12:30",
+      "actual": "12:40",
       "gate": "7",
       "status": "ON TIME",
       "destination": "Saint Pierre"
@@ -935,6 +926,15 @@
     {
       "carrier": "Flair Airlines",
       "flight": "F8651",
+      "expected": "11:00",
+      "actual": "11:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7199",
       "expected": "11:00",
       "actual": "11:00",
       "gate": "-",
