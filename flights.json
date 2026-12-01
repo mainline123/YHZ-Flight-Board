@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:30:20.125028Z",
+  "updated": "2026-12-01T09:45:17.397664Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,18 +7,18 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:19",
+      "actual": "05:23",
       "gate": "27",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Edmonton"
     },
     {
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:34",
+      "actual": "05:28",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Calgary"
     },
     {
@@ -459,7 +459,7 @@
       "carrier": "Porter",
       "flight": "PD200",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:33",
       "gate": "20",
       "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
@@ -495,9 +495,9 @@
       "carrier": "Air Canada",
       "flight": "AC7685",
       "expected": "07:15",
-      "actual": "07:15",
+      "actual": "07:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -841,6 +841,42 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD240",
+      "expected": "06:25",
+      "actual": "06:25",
+      "gate": "12",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS671",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD200",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD490",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
     }
   ]
 }
