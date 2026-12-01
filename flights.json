@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:45:15.564871Z",
+  "updated": "2026-12-01T13:00:28.491220Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:45",
+      "actual": "08:55",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
