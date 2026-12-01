@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:30:21.318895Z",
+  "updated": "2026-12-01T11:45:16.072731Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "09:56",
+      "actual": "11:11",
       "gate": "27",
       "status": "DELAYED",
       "from": "St. John's"
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC600",
       "expected": "09:32",
-      "actual": "09:20",
+      "actual": "09:17",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -106,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:47",
+      "actual": "11:41",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "London (LHR)"
     },
     {
@@ -375,42 +375,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD240",
-      "expected": "06:25",
-      "actual": "06:25",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:33",
-      "gate": "20",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "12",
-      "status": "EARLY",
-      "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "06:35",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Calgary"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC605",
       "expected": "07:00",
@@ -477,9 +441,9 @@
       "carrier": "Air Canada",
       "flight": "AC7674",
       "expected": "10:30",
-      "actual": "10:30",
+      "actual": "11:15",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
