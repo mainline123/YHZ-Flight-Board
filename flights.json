@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:45:17.045470Z",
+  "updated": "2026-12-01T17:00:24.947973Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,16 +34,16 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "12:47",
+      "actual": "12:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "12:42",
+      "actual": "12:41",
       "gate": "22",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -52,7 +52,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:59",
+      "actual": "12:55",
       "gate": "58",
       "status": "EARLY",
       "from": "Newark"
@@ -61,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
+      "actual": "13:58",
       "gate": "6",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -886,6 +886,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2195",
+      "expected": "13:40",
+      "actual": "13:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
