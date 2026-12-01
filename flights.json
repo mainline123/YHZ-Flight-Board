@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-01T01:15:16.839001Z",
+  "updated": "2026-12-01T01:30:20.845484Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7201",
-      "expected": "20:15",
-      "actual": "20:26",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "Goose Bay"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2497",
@@ -43,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:27",
+      "actual": "21:22",
       "gate": "57",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Boston"
     },
     {
@@ -88,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:50",
+      "actual": "22:46",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -477,7 +468,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8409",
       "expected": "20:25",
-      "actual": "20:50",
+      "actual": "21:25",
       "gate": "18",
       "status": "DELAYED",
       "destination": "Kitchener-Waterloo"
@@ -488,7 +479,7 @@
       "expected": "20:30",
       "actual": "20:55",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "St. John's"
     },
     {
