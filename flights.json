@@ -1,22 +1,13 @@
 {
-  "updated": "2026-12-01T00:00:25.604859Z",
+  "updated": "2026-12-01T00:15:15.243974Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD209",
-      "expected": "18:54",
-      "actual": "18:54",
-      "gate": "10",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "20:22",
+      "actual": "20:20",
       "gate": "18",
       "status": "DELAYED",
       "from": "Kitchener-Waterloo"
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC7197",
       "expected": "20:25",
-      "actual": "23:01",
+      "actual": "22:57",
       "gate": "-",
       "status": "DELAYED",
       "from": "Timmins"
@@ -97,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "22:35",
+      "actual": "22:34",
       "gate": "56",
       "status": "DELAYED",
       "from": "Orlando"
@@ -470,18 +461,18 @@
       "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7668",
+      "expected": "21:09",
+      "actual": "21:09",
+      "gate": "57",
+      "status": "ON TIME",
+      "from": "Boston"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2065",
-      "expected": "18:55",
-      "actual": "19:55",
-      "gate": "20",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD210",
@@ -504,7 +495,7 @@
       "carrier": "Air Canada",
       "flight": "AC7682",
       "expected": "20:30",
-      "actual": "20:45",
+      "actual": "20:55",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -931,6 +922,15 @@
       "gate": "2A",
       "status": "ON TIME",
       "destination": "Goose Bay"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2429",
+      "expected": "21:05",
+      "actual": "21:05",
+      "gate": "3",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
