@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-01T00:45:15.251635Z",
+  "updated": "2026-12-01T01:00:23.005554Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8408",
-      "expected": "19:40",
-      "actual": "20:21",
-      "gate": "18",
-      "status": "LATE",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7692",
-      "expected": "19:48",
-      "actual": "19:12",
-      "gate": "2A",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7201",
@@ -43,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7197",
       "expected": "20:25",
-      "actual": "22:57",
+      "actual": "23:02",
       "gate": "-",
       "status": "DELAYED",
       "from": "Timmins"
@@ -54,14 +36,14 @@
       "expected": "20:58",
       "actual": "20:35",
       "gate": "22",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:28",
+      "actual": "21:27",
       "gate": "57",
       "status": "DELAYED",
       "from": "Boston"
@@ -70,9 +52,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "21:02",
+      "actual": "21:01",
       "gate": "16",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -106,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "22:49",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,6 +461,15 @@
       "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD493",
+      "expected": "21:50",
+      "actual": "21:50",
+      "gate": "10",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
@@ -513,9 +504,9 @@
       "carrier": "Air Canada",
       "flight": "AC7708",
       "expected": "20:35",
-      "actual": "20:35",
+      "actual": "22:05",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Goose Bay"
     },
     {
