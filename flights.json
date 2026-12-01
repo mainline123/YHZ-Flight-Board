@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:15:17.805679Z",
+  "updated": "2026-12-01T09:30:20.125028Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,16 +7,16 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:22",
+      "actual": "05:19",
       "gate": "27",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Edmonton"
     },
     {
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:37",
+      "actual": "05:34",
       "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
@@ -124,7 +124,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:51",
+      "actual": "11:47",
       "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -398,7 +398,7 @@
       "expected": "05:00",
       "actual": "05:00",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -407,7 +407,7 @@
       "expected": "05:10",
       "actual": "05:10",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -496,7 +496,7 @@
       "flight": "AC7685",
       "expected": "07:15",
       "actual": "07:15",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -505,7 +505,7 @@
       "flight": "AC7672",
       "expected": "08:05",
       "actual": "08:05",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "St. John's"
     },
