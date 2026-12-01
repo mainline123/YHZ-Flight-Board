@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:00:28.491220Z",
+  "updated": "2026-12-01T13:15:17.052893Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "10:40",
+      "actual": "10:56",
       "gate": "27",
       "status": "DELAYED",
       "from": "St. John's"
@@ -43,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:05",
+      "actual": "10:06",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -420,15 +420,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7672",
-      "expected": "08:05",
-      "actual": "08:05",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2328",
       "expected": "09:25",
@@ -459,7 +450,7 @@
       "carrier": "Air Canada",
       "flight": "AC7665",
       "expected": "10:15",
-      "actual": "11:15",
+      "actual": "11:30",
       "gate": "57",
       "status": "DELAYED",
       "destination": "Newark"
@@ -841,6 +832,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
