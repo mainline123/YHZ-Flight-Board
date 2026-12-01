@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:45:18.108691Z",
+  "updated": "2026-12-01T20:00:26.917037Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "15:55",
       "actual": "15:42",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YUL)"
     },
     {
@@ -71,7 +71,7 @@
       "flight": "AC2060",
       "expected": "17:58",
       "actual": "18:23",
-      "gate": "16",
+      "gate": "18",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
@@ -89,7 +89,7 @@
       "flight": "PD209",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "18",
+      "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -438,15 +438,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "14:50",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7704",
       "expected": "16:00",
@@ -514,7 +505,7 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "19:15",
-      "gate": "16",
+      "gate": "18",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
@@ -859,6 +850,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2051",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
