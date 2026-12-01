@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:45:20.179241Z",
+  "updated": "2026-12-01T18:00:22.671148Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -232,7 +232,7 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "00:10",
-      "actual": "00:10",
+      "actual": "00:20",
       "gate": "-",
       "status": "ON TIME",
       "from": "Cancun"
@@ -428,15 +428,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Gander"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1896",
@@ -877,6 +868,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
