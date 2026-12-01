@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-01T05:15:16.141740Z",
+  "updated": "2026-12-01T05:30:19.036432Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2050",
-      "expected": "00:15",
-      "actual": "00:13",
-      "gate": "24",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS800",
@@ -43,18 +34,18 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:14",
+      "actual": "05:32",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Edmonton"
     },
     {
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:19",
+      "actual": "05:37",
       "gate": "20",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Calgary"
     },
     {
