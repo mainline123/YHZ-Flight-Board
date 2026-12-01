@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:15:15.243974Z",
+  "updated": "2026-12-01T00:30:20.597445Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "20:20",
+      "actual": "20:21",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -36,7 +36,7 @@
       "expected": "20:20",
       "actual": "20:20",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
