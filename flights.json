@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:00:22.204117Z",
+  "updated": "2026-12-01T04:15:15.989362Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "01:47",
+      "actual": "01:43",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
