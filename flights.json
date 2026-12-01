@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-01T17:15:16.222161Z",
+  "updated": "2026-12-01T17:30:19.879783Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7673",
@@ -61,16 +52,16 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:18",
+      "actual": "14:52",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:42",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -115,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "18:23",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -438,24 +429,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "12:25",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:15",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD242",
       "expected": "12:30",
@@ -585,9 +558,9 @@
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
-      "actual": "18:55",
+      "actual": "19:15",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
