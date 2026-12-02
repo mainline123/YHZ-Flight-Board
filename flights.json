@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T15:45:17.453410Z",
+  "updated": "2026-12-02T16:00:25.212547Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:54",
-      "gate": "20",
-      "status": "LATE",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:38",
+      "actual": "11:41",
       "gate": "26",
       "status": "EARLY",
       "from": "London (LHR)"
@@ -97,9 +88,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:20",
+      "actual": "13:02",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -133,7 +124,7 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:23",
+      "actual": "15:18",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -506,7 +497,7 @@
       "expected": "11:25",
       "actual": "11:40",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
