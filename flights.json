@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-02T16:15:19.858354Z",
+  "updated": "2026-12-02T16:30:22.682042Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2056",
-      "expected": "11:13",
-      "actual": "11:08",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:21",
-      "actual": "12:06",
-      "gate": "6",
-      "status": "ARRIVED",
-      "from": "Hamilton"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "12:03",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YHU)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD241",
@@ -44,7 +17,7 @@
       "flight": "AC7688",
       "expected": "11:58",
       "actual": "11:26",
-      "gate": "2A",
+      "gate": "2E",
       "status": "EARLY",
       "from": "Ottawa"
     },
@@ -63,7 +36,7 @@
       "expected": "12:10",
       "actual": "12:10",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -151,7 +124,7 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:52",
+      "actual": "16:44",
       "gate": "18",
       "status": "DELAYED",
       "from": "Calgary"
@@ -488,6 +461,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -541,7 +523,7 @@
       "flight": "AC7696",
       "expected": "12:35",
       "actual": "12:35",
-      "gate": "2A",
+      "gate": "2E",
       "status": "ON TIME",
       "destination": "Gander"
     },
