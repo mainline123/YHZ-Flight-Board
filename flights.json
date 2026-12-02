@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T17:08:04.091880Z",
+  "updated": "2026-12-02T17:15:16.841136Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2081",
-      "expected": "12:00",
-      "actual": "11:41",
-      "gate": "26",
-      "status": "EARLY",
-      "from": "London (LHR)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD201",
@@ -45,7 +36,7 @@
       "expected": "13:24",
       "actual": "13:02",
       "gate": "58",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
