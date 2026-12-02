@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T22:30:20.835225Z",
+  "updated": "2026-12-02T22:45:17.010043Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,9 +70,9 @@
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "20:21",
+      "actual": "20:44",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -434,7 +434,7 @@
       "expected": "17:45",
       "actual": "18:00",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Ottawa"
     },
     {
