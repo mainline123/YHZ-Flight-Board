@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-02T20:15:17.835121Z",
+  "updated": "2026-12-02T20:30:20.990583Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7677",
-      "expected": "15:21",
-      "actual": "15:04",
-      "gate": "2A",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7690",
-      "expected": "15:23",
-      "actual": "15:02",
-      "gate": "2C",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2046",
@@ -43,7 +25,7 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:44",
+      "actual": "16:41",
       "gate": "18",
       "status": "DELAYED",
       "from": "Calgary"
@@ -54,16 +36,16 @@
       "expected": "17:02",
       "actual": "19:57",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "16:29",
+      "actual": "16:24",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Gander"
     },
     {
@@ -80,7 +62,7 @@
       "flight": "PD2196",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -88,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:59",
+      "actual": "18:04",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -178,7 +160,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:50",
+      "actual": "22:45",
       "gate": "26",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -202,6 +184,15 @@
       "from": "Toronto (YYZ)"
     },
     {
+      "carrier": "Air Canada",
+      "flight": "AC620",
+      "expected": "01:03",
+      "actual": "01:03",
+      "gate": "-",
+      "status": "CANCELLED",
+      "from": "Toronto (YYZ)"
+    },
+    {
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
@@ -217,15 +208,6 @@
       "actual": "01:58",
       "gate": "26",
       "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC620",
-      "expected": "01:58",
-      "actual": "01:58",
-      "gate": "-",
-      "status": "CANCELLED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -284,20 +266,20 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:35",
-      "gate": "-",
-      "status": "CANCELLED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2044",
       "expected": "10:35",
       "actual": "10:35",
       "gate": "22",
       "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC662",
+      "expected": "10:39",
+      "actual": "10:39",
+      "gate": "-",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -311,21 +293,21 @@
     },
     {
       "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "11:21",
+      "actual": "11:21",
+      "gate": "6",
+      "status": "ON TIME",
+      "from": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:22",
       "gate": "3",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:27",
-      "actual": "11:21",
-      "gate": "6",
-      "status": "ON TIME",
-      "from": "Hamilton"
     },
     {
       "carrier": "Porter",
@@ -422,7 +404,7 @@
       "flight": "AC2046",
       "expected": "15:55",
       "actual": "15:55",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -431,7 +413,7 @@
       "flight": "AC7664",
       "expected": "15:58",
       "actual": "15:58",
-      "gate": "-",
+      "gate": "56",
       "status": "ON TIME",
       "from": "Newark"
     },
@@ -574,20 +556,20 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC601",
-      "expected": "05:00",
-      "actual": "05:00",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2057",
       "expected": "05:00",
       "actual": "05:00",
       "gate": "26",
       "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC601",
+      "expected": "05:05",
+      "actual": "05:05",
+      "gate": "-",
+      "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -745,20 +727,20 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "11:25",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2049",
       "expected": "11:25",
       "actual": "11:25",
       "gate": "22",
       "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC663",
+      "expected": "11:30",
+      "actual": "11:30",
+      "gate": "-",
+      "status": "CANCELLED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -847,7 +829,7 @@
       "flight": "AC7704",
       "expected": "16:00",
       "actual": "16:00",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
