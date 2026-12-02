@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-02T21:00:26.276006Z",
+  "updated": "2026-12-02T21:15:18.053132Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2046",
-      "expected": "15:55",
-      "actual": "16:04",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:50",
-      "gate": "57",
-      "status": "ARRIVED",
-      "from": "Newark"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS668",
@@ -452,18 +434,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
