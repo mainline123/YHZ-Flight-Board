@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T01:00:21.789157Z",
+  "updated": "2026-12-02T01:15:15.327701Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "21:16",
-      "gate": "2E",
-      "status": "DELAYED",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
@@ -34,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "22:14",
+      "actual": "21:59",
       "gate": "57",
       "status": "DELAYED",
       "from": "Boston"
@@ -322,9 +313,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:40",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -455,15 +446,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD210",
-      "expected": "19:50",
-      "actual": "19:50",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7682",
@@ -630,9 +612,9 @@
       "carrier": "Air Canada",
       "flight": "AC7665",
       "expected": "10:15",
-      "actual": "10:15",
+      "actual": "11:00",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Newark"
     },
     {
