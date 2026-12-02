@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:45:17.687279Z",
+  "updated": "2026-12-02T17:00:27.860077Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "12:46",
+      "actual": "12:44",
       "gate": "2C",
       "status": "EARLY",
       "from": "St. John's"
@@ -43,15 +43,15 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "12:55",
+      "actual": "12:51",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
-      "expected": "13:25",
+      "expected": "13:24",
       "actual": "13:02",
       "gate": "58",
       "status": "EARLY",
@@ -470,7 +470,7 @@
       "expected": "12:10",
       "actual": "12:10",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -506,7 +506,7 @@
       "expected": "12:35",
       "actual": "12:35",
       "gate": "2E",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Gander"
     },
     {
@@ -913,6 +913,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
