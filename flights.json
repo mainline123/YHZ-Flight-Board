@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:15:18.314931Z",
+  "updated": "2026-12-02T08:30:21.331918Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -86,21 +86,21 @@
     },
     {
       "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:21",
-      "actual": "11:21",
-      "gate": "6",
-      "status": "ON TIME",
-      "from": "Hamilton"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:22",
       "gate": "3",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "11:27",
+      "actual": "11:21",
+      "gate": "6",
+      "status": "ON TIME",
+      "from": "Hamilton"
     },
     {
       "carrier": "Porter",
@@ -365,21 +365,21 @@
     },
     {
       "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "23:50",
-      "actual": "23:50",
-      "gate": "12",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:51",
       "actual": "23:51",
       "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD211",
+      "expected": "23:55",
+      "actual": "23:50",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     },
     {
       "carrier": "WestJet",
@@ -511,6 +511,15 @@
     },
     {
       "carrier": "Porter",
+      "flight": "PD2426",
+      "expected": "09:30",
+      "actual": "12:30",
+      "gate": "6",
+      "status": "DELAYED",
+      "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
       "flight": "PD202",
       "expected": "10:00",
       "actual": "10:00",
@@ -607,15 +616,6 @@
       "gate": "10",
       "status": "ON TIME",
       "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2426",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "6",
-      "status": "ON TIME",
-      "destination": "Hamilton"
     },
     {
       "carrier": "Air Canada",
