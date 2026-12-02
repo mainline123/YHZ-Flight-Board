@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:00:24.022379Z",
+  "updated": "2026-12-02T13:15:18.626243Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:27",
+      "actual": "10:25",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -868,6 +868,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
