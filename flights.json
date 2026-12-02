@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T17:00:27.860077Z",
+  "updated": "2026-12-02T17:08:04.091880Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7688",
-      "expected": "11:58",
-      "actual": "11:26",
-      "gate": "2E",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2081",
