@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T05:00:21.002522Z",
+  "updated": "2026-12-02T05:15:18.461070Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -416,14 +416,32 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC620",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC2595",
-      "expected": "03:01",
-      "actual": "03:01",
+      "expected": "03:00",
+      "actual": "03:00",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
@@ -529,15 +547,6 @@
     },
     {
       "carrier": "Porter",
-      "flight": "PD2426",
-      "expected": "09:30",
-      "actual": "09:30",
-      "gate": "6",
-      "status": "ON TIME",
-      "destination": "Hamilton"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD202",
       "expected": "10:00",
       "actual": "10:00",
@@ -634,6 +643,15 @@
       "gate": "10",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2426",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "6",
+      "status": "ON TIME",
+      "destination": "Hamilton"
     },
     {
       "carrier": "Air Canada",
