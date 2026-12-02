@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T02:45:16.790673Z",
+  "updated": "2026-12-02T03:00:23.486492Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:05",
-      "actual": "23:57",
+      "actual": "00:10",
       "gate": "24",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -425,6 +425,15 @@
       "gate": "26",
       "status": "ON TIME",
       "from": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD211",
+      "expected": "23:50",
+      "actual": "23:50",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
