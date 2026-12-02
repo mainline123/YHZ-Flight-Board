@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T03:15:17.270578Z",
+  "updated": "2026-12-02T03:30:23.810772Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:05",
-      "actual": "00:10",
+      "actual": "00:21",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
