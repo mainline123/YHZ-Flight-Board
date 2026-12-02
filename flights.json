@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:15:18.053132Z",
+  "updated": "2026-12-02T21:30:22.377991Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "20:08",
+      "actual": "19:59",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -368,7 +368,7 @@
       "flight": "AC7677",
       "expected": "15:21",
       "actual": "15:21",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -377,7 +377,7 @@
       "flight": "AC7690",
       "expected": "15:23",
       "actual": "15:23",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -404,7 +404,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -413,7 +413,7 @@
       "flight": "AC7695",
       "expected": "17:03",
       "actual": "17:03",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Gander"
     },
@@ -452,7 +452,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Boston"
     },
     {
@@ -461,7 +461,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -838,7 +838,7 @@
       "flight": "AC7669",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "-",
+      "gate": "56",
       "status": "ON TIME",
       "destination": "Boston"
     },
@@ -847,7 +847,7 @@
       "flight": "AC2051",
       "expected": "16:50",
       "actual": "16:50",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
