@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T21:30:22.377991Z",
+  "updated": "2026-12-02T21:45:16.864341Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS668",
-      "expected": "16:20",
-      "actual": "16:30",
-      "gate": "18",
-      "status": "ARRIVED",
-      "from": "Calgary"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2428",
@@ -34,7 +25,7 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:19",
+      "actual": "17:23",
       "gate": "10",
       "status": "EARLY",
       "from": "Ottawa"
@@ -459,7 +450,7 @@
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
-      "actual": "16:40",
+      "actual": "17:55",
       "gate": "2A",
       "status": "DEPARTED",
       "destination": "St. John's"
@@ -470,7 +461,7 @@
       "expected": "16:50",
       "actual": "16:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -486,9 +477,9 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "18:00",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -868,6 +859,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8655",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2496",
+      "expected": "18:40",
+      "actual": "18:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
