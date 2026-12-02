@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:00:25.212547Z",
+  "updated": "2026-12-02T16:15:19.858354Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,18 +16,18 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:21",
-      "actual": "12:07",
+      "actual": "12:06",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Hamilton"
     },
     {
       "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
-      "actual": "12:04",
+      "actual": "12:03",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Montreal (YHU)"
     },
     {
@@ -151,9 +151,9 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:07",
+      "actual": "16:52",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Calgary"
     },
     {
@@ -470,27 +470,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2080",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "London (LHR)"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -940,6 +940,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1780",
+      "expected": "13:05",
+      "actual": "13:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
     }
   ]
 }
