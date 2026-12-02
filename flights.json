@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-02T17:15:16.841136Z",
+  "updated": "2026-12-02T17:30:20.406905Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7673",
@@ -36,7 +27,7 @@
       "expected": "13:24",
       "actual": "13:02",
       "gate": "58",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -53,7 +44,7 @@
       "flight": "PD2327",
       "expected": "14:08",
       "actual": "14:08",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:07",
       "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
@@ -79,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:49",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -106,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:02",
+      "actual": "17:37",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
@@ -443,27 +434,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:40",
-      "gate": "6",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air St. Pierre",
       "flight": "PJ1122",
@@ -497,14 +479,14 @@
       "expected": "13:05",
       "actual": "13:05",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Punta Cana"
     },
     {
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
-      "actual": "13:40",
+      "actual": "13:39",
       "gate": "3",
       "status": "ON TIME",
       "destination": "Deer Lake"
@@ -519,15 +501,6 @@
       "destination": "Ottawa"
     },
     {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:09",
-      "actual": "14:10",
-      "gate": "58",
-      "status": "ON TIME",
-      "destination": "Newark"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:10",
@@ -537,11 +510,20 @@
       "destination": "Toronto (YYZ)"
     },
     {
+      "carrier": "United Airlines",
+      "flight": "UA3471",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "58",
+      "status": "ON TIME",
+      "destination": "Newark"
+    },
+    {
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:50",
       "actual": "14:50",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -904,6 +886,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2063",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3471",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
