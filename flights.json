@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:45:15.959889Z",
+  "updated": "2026-12-02T00:00:23.120879Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "21:00",
+      "actual": "21:16",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "19:59",
+      "actual": "20:00",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -447,21 +447,12 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2496",
-      "expected": "18:40",
-      "actual": "18:40",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "19:45",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
