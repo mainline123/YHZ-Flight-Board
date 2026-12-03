@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-03T05:00:21.399277Z",
+  "updated": "2026-12-03T05:15:15.324718Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "23:50",
-      "actual": "23:50",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "23:51",
-      "actual": "23:51",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC620",
@@ -52,7 +34,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:16",
+      "actual": "05:21",
       "gate": "26",
       "status": "EARLY",
       "from": "Calgary"
@@ -104,20 +86,20 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC2044",
+      "flight": "AC662",
       "expected": "10:35",
       "actual": "10:35",
-      "gate": "22",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:39",
-      "actual": "10:39",
-      "gate": "-",
-      "status": "CANCELLED",
+      "flight": "AC2044",
+      "expected": "10:35",
+      "actual": "10:35",
+      "gate": "22",
+      "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
     {
@@ -407,6 +389,15 @@
       "gate": "10",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -583,20 +574,20 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC2049",
+      "flight": "AC663",
       "expected": "11:25",
       "actual": "11:25",
-      "gate": "22",
+      "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:30",
-      "actual": "11:30",
-      "gate": "-",
-      "status": "CANCELLED",
+      "flight": "AC2049",
+      "expected": "11:25",
+      "actual": "11:25",
+      "gate": "22",
+      "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
     {
