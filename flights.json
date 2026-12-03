@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-03T01:00:24.348853Z",
+  "updated": "2026-12-03T01:15:22.414413Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "19:29",
-      "gate": "2C",
-      "status": "EARLY",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
@@ -34,16 +25,16 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:01",
+      "actual": "20:59",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Boston"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "22:03",
+      "actual": "22:02",
       "gate": "2A",
       "status": "DELAYED",
       "from": "St. John's"
@@ -61,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:48",
+      "actual": "23:08",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -446,15 +437,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD210",
-      "expected": "19:50",
-      "actual": "19:50",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7682",
