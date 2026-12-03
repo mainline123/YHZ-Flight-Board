@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:30:23.805527Z",
+  "updated": "2026-12-03T17:45:17.453315Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:04",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -419,24 +419,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Gander"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1780",
