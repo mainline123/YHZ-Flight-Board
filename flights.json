@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:15:27.822997Z",
+  "updated": "2026-12-03T20:30:19.876763Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -106,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
+      "actual": "19:43",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC1479",
       "expected": "20:55",
-      "actual": "20:55",
+      "actual": "21:05",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montego Bay"
