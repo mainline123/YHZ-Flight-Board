@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:45:15.970830Z",
+  "updated": "2026-12-03T09:00:23.414795Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -144,7 +144,7 @@
       "expected": "13:01",
       "actual": "13:01",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -371,6 +371,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS670",
+      "expected": "05:40",
+      "actual": "05:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Calgary"
     }
   ],
   "departures": [
@@ -470,7 +479,7 @@
       "expected": "08:05",
       "actual": "08:05",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
