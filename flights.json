@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:45:16.414760Z",
+  "updated": "2026-12-03T16:00:34.896166Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -45,7 +45,7 @@
       "expected": "11:58",
       "actual": "11:39",
       "gate": "2A",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -88,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:15",
+      "actual": "13:30",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -470,7 +470,7 @@
       "expected": "11:25",
       "actual": "11:25",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -886,6 +886,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1727",
+      "expected": "12:55",
+      "actual": "12:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
     }
   ]
 }
