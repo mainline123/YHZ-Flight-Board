@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:30:19.841798Z",
+  "updated": "2026-12-03T22:45:17.231316Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -115,7 +115,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:50",
+      "actual": "23:03",
       "gate": "23",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -443,7 +443,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -461,7 +461,7 @@
       "expected": "18:25",
       "actual": "18:25",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
