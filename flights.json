@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-03T18:00:26.850350Z",
+  "updated": "2026-12-03T18:15:16.461725Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "13:01",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "12:46",
-      "gate": "16",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -36,7 +18,7 @@
       "expected": "14:08",
       "actual": "14:08",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -79,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:31",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
