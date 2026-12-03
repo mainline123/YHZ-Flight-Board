@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-03T15:15:27.156310Z",
+  "updated": "2026-12-03T15:30:26.499604Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8650",
-      "expected": "10:15",
-      "actual": "10:02",
-      "gate": "16",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC662",
@@ -54,7 +45,7 @@
       "expected": "11:22",
       "actual": "11:22",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YHU)"
     },
     {
@@ -162,7 +153,7 @@
       "expected": "15:55",
       "actual": "15:55",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -464,15 +455,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7665",
-      "expected": "10:15",
-      "actual": "10:15",
-      "gate": "57",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1478",
@@ -904,6 +886,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "12:15",
+      "actual": "12:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
