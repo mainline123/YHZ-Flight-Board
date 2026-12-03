@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:00:22.671061Z",
+  "updated": "2026-12-03T02:15:15.592842Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "22:02",
+      "actual": "22:00",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -52,7 +52,7 @@
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:50",
-      "actual": "23:50",
+      "actual": "23:40",
       "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -79,7 +79,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "01:42",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
