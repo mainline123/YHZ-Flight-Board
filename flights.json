@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T19:30:21.280204Z",
+  "updated": "2026-12-03T19:45:16.905912Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:31",
+      "actual": "15:34",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -79,7 +79,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:40",
+      "actual": "17:35",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
