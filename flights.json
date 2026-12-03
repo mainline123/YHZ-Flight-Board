@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:45:16.089370Z",
+  "updated": "2026-12-03T21:00:23.232163Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -45,7 +45,7 @@
       "expected": "17:03",
       "actual": "16:34",
       "gate": "2A",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Gander"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:47",
+      "actual": "17:48",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -267,8 +267,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
-      "expected": "11:13",
-      "actual": "11:13",
+      "expected": "11:16",
+      "actual": "11:16",
       "gate": "-",
       "status": "CANCELLED",
       "from": "Toronto (YYZ)"
@@ -416,6 +416,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD245",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8654",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -710,8 +737,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "12:10",
+      "expected": "12:13",
+      "actual": "12:13",
       "gate": "-",
       "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
@@ -820,7 +847,7 @@
       "flight": "AC7669",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "destination": "Boston"
     },
@@ -829,7 +856,7 @@
       "flight": "AC7678",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -841,6 +868,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2506",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7691",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
