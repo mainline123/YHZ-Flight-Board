@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-03T22:00:25.023953Z",
+  "updated": "2026-12-03T22:30:19.841798Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2428",
-      "expected": "17:02",
-      "actual": "17:02",
-      "gate": "6",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7695",
-      "expected": "17:03",
-      "actual": "16:34",
-      "gate": "2A",
-      "status": "EARLY",
-      "from": "Gander"
-    },
     {
       "carrier": "Porter",
       "flight": "PD245",
@@ -61,25 +43,25 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:43",
+      "actual": "19:21",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "19:23",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Deer Lake"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "19:54",
+      "actual": "19:55",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -434,18 +416,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Bermuda"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD209",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2051",
-      "expected": "16:50",
-      "actual": "16:50",
-      "gate": "18",
-      "status": "CANCELLED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2353",
@@ -470,7 +452,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -877,6 +859,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2065",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Bermuda Air",
+      "flight": "2T802",
+      "expected": "19:00",
+      "actual": "19:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Bermuda"
     }
   ]
 }
