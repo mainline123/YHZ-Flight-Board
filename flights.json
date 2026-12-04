@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:45:14.554382Z",
+  "updated": "2026-12-04T20:00:23.767602Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "15:55",
       "actual": "15:36",
       "gate": "20",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Montreal (YUL)"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:35",
+      "actual": "17:32",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -513,7 +513,7 @@
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
-      "actual": "17:10",
+      "actual": "17:20",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -922,6 +922,42 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8411",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8243",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
