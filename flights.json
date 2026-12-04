@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:15:15.060017Z",
+  "updated": "2026-12-04T22:30:22.826170Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T801",
       "expected": "18:01",
-      "actual": "19:15",
+      "actual": "19:45",
       "gate": "24",
       "status": "DELAYED",
       "from": "Bermuda"
@@ -52,7 +52,7 @@
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
-      "actual": "19:26",
+      "actual": "19:36",
       "gate": "10",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -88,9 +88,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "19:57",
+      "actual": "20:27",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -497,7 +497,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -506,7 +506,7 @@
       "expected": "18:25",
       "actual": "18:25",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -531,7 +531,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T802",
       "expected": "19:00",
-      "actual": "20:15",
+      "actual": "20:30",
       "gate": "24",
       "status": "DELAYED",
       "destination": "Bermuda"
@@ -940,6 +940,15 @@
       "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS981",
+      "expected": "19:20",
+      "actual": "19:20",
+      "gate": "24",
+      "status": "ON TIME",
+      "destination": "Calgary"
     }
   ]
 }
