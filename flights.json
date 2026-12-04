@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-04T18:15:16.668584Z",
+  "updated": "2026-12-04T18:30:18.517620Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "12:57",
-      "gate": "57",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD201",
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "16:03",
+      "actual": "15:54",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -196,9 +187,9 @@
       "carrier": "WestJet",
       "flight": "WS980",
       "expected": "21:10",
-      "actual": "21:10",
+      "actual": "20:46",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Calgary"
     },
     {
@@ -461,6 +452,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -477,9 +486,9 @@
       "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
-      "actual": "13:45",
+      "actual": "13:51",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -497,7 +506,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -922,6 +931,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "15:15",
+      "actual": "15:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
