@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T17:30:20.015712Z",
+  "updated": "2026-12-04T17:45:14.859004Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,7 +36,7 @@
       "expected": "13:40",
       "actual": "13:21",
       "gate": "10",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -482,24 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1122",
-      "expected": "12:30",
-      "actual": "12:11",
-      "gate": "7",
-      "status": "EARLY",
-      "destination": "Saint Pierre"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7696",
