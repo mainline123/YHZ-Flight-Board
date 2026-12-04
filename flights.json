@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T15:45:14.781720Z",
+  "updated": "2026-12-04T16:00:23.631926Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:54",
+      "actual": "11:53",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:27",
+      "actual": "13:22",
       "gate": "22",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -88,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:00",
+      "actual": "12:58",
       "gate": "57",
       "status": "EARLY",
       "from": "Newark"
@@ -97,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD201",
       "expected": "13:40",
-      "actual": "13:40",
+      "actual": "13:17",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -533,7 +533,7 @@
       "expected": "11:25",
       "actual": "11:25",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -1021,6 +1021,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1896",
+      "expected": "12:55",
+      "actual": "12:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Cancun"
     }
   ]
 }
