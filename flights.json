@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:00:24.282592Z",
+  "updated": "2026-12-04T19:15:14.671043Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "14:57",
+      "actual": "14:56",
       "gate": "2A",
       "status": "EARLY",
       "from": "St. John's"
@@ -52,9 +52,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "16:46",
+      "actual": "17:02",
       "gate": "6",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "St. John's"
     },
     {
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "17:47",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -124,9 +124,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "19:40",
+      "actual": "20:02",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -470,6 +470,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8410",
+      "expected": "15:55",
+      "actual": "15:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -922,6 +940,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
     }
   ]
 }
