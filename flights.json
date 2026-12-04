@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:15:14.063173Z",
+  "updated": "2026-12-04T09:30:21.442984Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:50",
+      "actual": "10:40",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
     {
@@ -468,7 +468,7 @@
       "carrier": "Air Canada",
       "flight": "AC603",
       "expected": "06:00",
-      "actual": "06:00",
+      "actual": "05:50",
       "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -904,6 +904,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS577",
+      "expected": "06:15",
+      "actual": "06:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Edmonton"
     }
   ]
 }
