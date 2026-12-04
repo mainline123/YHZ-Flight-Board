@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:15:15.400644Z",
+  "updated": "2026-12-04T04:30:17.711457Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:55",
-      "actual": "00:09",
+      "actual": "00:11",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
