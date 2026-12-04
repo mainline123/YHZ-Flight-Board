@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:30:32.592543Z",
+  "updated": "2026-12-04T00:45:38.744406Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,18 +34,18 @@
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "20:36",
+      "actual": "20:37",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC1479",
       "expected": "20:55",
-      "actual": "20:39",
+      "actual": "20:41",
       "gate": "22",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Montego Bay"
     },
     {
@@ -61,16 +61,16 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "21:32",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YHU)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:21",
+      "actual": "22:15",
       "gate": "20",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -461,6 +461,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -488,7 +497,7 @@
       "expected": "20:35",
       "actual": "20:35",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Goose Bay"
     },
     {
