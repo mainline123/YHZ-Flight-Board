@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:45:14.320343Z",
+  "updated": "2026-12-04T13:00:24.153794Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:27",
+      "actual": "08:45",
       "gate": "6",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -43,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:11",
+      "actual": "10:23",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
