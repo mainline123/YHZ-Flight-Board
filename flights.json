@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:15:15.450768Z",
+  "updated": "2026-12-04T08:30:25.428048Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -8,7 +8,7 @@
       "flight": "WS670",
       "expected": "05:40",
       "actual": "05:17",
-      "gate": "23",
+      "gate": "12",
       "status": "EARLY",
       "from": "Calgary"
     },
@@ -478,7 +478,7 @@
       "flight": "WS671",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "23",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Calgary"
     },
