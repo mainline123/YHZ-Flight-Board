@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-04T18:45:17.196004Z",
+  "updated": "2026-12-04T19:00:24.282592Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "13:40",
-      "actual": "13:21",
-      "gate": "10",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -470,34 +461,25 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "13:40",
-      "actual": "13:40",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "13:51",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
+      "flight": "AC8244",
+      "expected": "15:49",
+      "actual": "15:49",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:10",
       "actual": "14:10",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -515,7 +497,7 @@
       "expected": "14:50",
       "actual": "14:50",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
