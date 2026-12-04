@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:30:27.020942Z",
+  "updated": "2026-12-04T21:45:15.838484Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,23 +36,23 @@
       "expected": "17:39",
       "actual": "17:19",
       "gate": "3",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Deer Lake"
     },
     {
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:38",
+      "actual": "17:35",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:49",
+      "actual": "17:45",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,6 +479,15 @@
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS2175",
+      "expected": "18:30",
+      "actual": "18:30",
+      "gate": "24",
+      "status": "ON TIME",
+      "from": "Cancun"
     }
   ],
   "departures": [
@@ -488,7 +497,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Boston"
     },
     {
