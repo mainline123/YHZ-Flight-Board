@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:30:17.918629Z",
+  "updated": "2026-12-04T23:45:15.098867Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
-      "actual": "19:36",
+      "actual": "19:38",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -36,7 +36,7 @@
       "expected": "19:55",
       "actual": "19:22",
       "gate": "2A",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Deer Lake"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "21:11",
+      "actual": "21:09",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,9 +88,9 @@
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "21:31",
+      "actual": "21:09",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -464,15 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8655",
-      "expected": "18:25",
-      "actual": "18:25",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2496",
@@ -922,6 +913,33 @@
       "gate": "12",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS8995",
+      "expected": "20:30",
+      "actual": "20:30",
+      "gate": "16",
+      "status": "ON TIME",
+      "destination": "Quebec"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7682",
+      "expected": "20:30",
+      "actual": "20:30",
+      "gate": "2A",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7708",
+      "expected": "20:35",
+      "actual": "20:35",
+      "gate": "2C",
+      "status": "ON TIME",
+      "destination": "Goose Bay"
     }
   ]
 }
