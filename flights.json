@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:45:15.838484Z",
+  "updated": "2026-12-04T22:00:22.577412Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:45",
+      "actual": "17:47",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -488,27 +488,18 @@
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD209",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "57",
-      "status": "LATE",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7678",
-      "expected": "16:40",
-      "actual": "17:20",
-      "gate": "2C",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2051",
