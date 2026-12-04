@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-04T10:45:25.217845Z",
+  "updated": "2026-12-04T11:00:24.991361Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "WestJet",
-      "flight": "WS670",
-      "expected": "05:40",
-      "actual": "05:13",
-      "gate": "12",
-      "status": "EARLY",
-      "from": "Calgary"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:45",
+      "actual": "08:27",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -474,12 +465,21 @@
       "destination": "Ottawa"
     },
     {
+      "carrier": "Porter",
+      "flight": "PD490",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "22",
+      "status": "DEPARTED",
+      "destination": "Montreal (YHU)"
+    },
+    {
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:35",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
@@ -490,15 +490,6 @@
       "gate": "24",
       "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "22",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
     },
     {
       "carrier": "Air Canada",
