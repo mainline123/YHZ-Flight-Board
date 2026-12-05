@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-05T21:00:19.913422Z",
+  "updated": "2026-12-05T21:15:13.613731Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8410",
-      "expected": "15:55",
-      "actual": "15:35",
-      "gate": "18",
-      "status": "EARLY",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:45",
-      "gate": "57",
-      "status": "ARRIVED",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -36,7 +18,7 @@
       "expected": "17:03",
       "actual": "16:52",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Gander"
     },
     {
@@ -52,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:32",
+      "actual": "18:50",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -434,18 +416,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
@@ -479,7 +461,7 @@
       "expected": "16:50",
       "actual": "16:50",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -658,7 +640,7 @@
       "flight": "AC7672",
       "expected": "08:05",
       "actual": "08:05",
-      "gate": "2E",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -865,7 +847,7 @@
       "flight": "AC8243",
       "expected": "16:50",
       "actual": "16:50",
-      "gate": "-",
+      "gate": "23",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
