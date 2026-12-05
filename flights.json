@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:45:13.497795Z",
+  "updated": "2026-12-05T19:00:22.774970Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "14:58",
+      "actual": "14:56",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -34,16 +34,16 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "15:33",
+      "actual": "15:39",
       "gate": "12",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:43",
       "gate": "18",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -421,15 +421,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "13:45",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:10",
       "actual": "15:20",
@@ -443,7 +434,7 @@
       "expected": "14:10",
       "actual": "14:40",
       "gate": "58",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Newark"
     },
     {
