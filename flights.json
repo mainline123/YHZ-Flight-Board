@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-05T15:45:15.666123Z",
+  "updated": "2026-12-05T16:00:20.599985Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
       "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:16",
-      "gate": "20",
-      "status": "EARLY",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:46",
+      "actual": "11:48",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -54,16 +45,16 @@
       "expected": "11:58",
       "actual": "11:35",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:49",
+      "actual": "11:51",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "London (LHR)"
     },
     {
@@ -97,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:20",
+      "actual": "13:13",
       "gate": "58",
       "status": "ON TIME",
       "from": "Newark"
@@ -196,7 +187,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:30",
+      "actual": "18:34",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
