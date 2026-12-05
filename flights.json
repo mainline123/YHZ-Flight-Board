@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-05T23:30:22.565342Z",
+  "updated": "2026-12-05T23:45:12.680712Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "WestJet",
-      "flight": "WS2175",
-      "expected": "18:30",
-      "actual": "18:20",
-      "gate": "24",
-      "status": "ARRIVED",
-      "from": "Cancun"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
-      "actual": "19:36",
+      "actual": "19:35",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -27,7 +18,7 @@
       "expected": "19:48",
       "actual": "19:21",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -425,6 +416,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2497",
+      "expected": "20:21",
+      "actual": "20:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -850,6 +850,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7682",
+      "expected": "20:30",
+      "actual": "20:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7708",
+      "expected": "20:35",
+      "actual": "20:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Goose Bay"
     }
   ]
 }
