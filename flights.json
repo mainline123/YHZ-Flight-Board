@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:30:22.328196Z",
+  "updated": "2026-12-05T10:45:15.623924Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -432,9 +432,9 @@
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
-      "actual": "06:25",
+      "actual": "06:40",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -443,7 +443,7 @@
       "expected": "06:30",
       "actual": "06:30",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
@@ -452,7 +452,7 @@
       "expected": "06:30",
       "actual": "06:30",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YHU)"
     },
     {
