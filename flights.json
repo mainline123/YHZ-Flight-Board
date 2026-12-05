@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:15:21.403853Z",
+  "updated": "2026-12-05T22:30:19.003089Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:24",
+      "actual": "18:21",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
