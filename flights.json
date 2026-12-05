@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:15:13.613731Z",
+  "updated": "2026-12-05T21:30:15.844078Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:50",
+      "actual": "18:42",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -242,7 +242,7 @@
       "flight": "AC2056",
       "expected": "11:13",
       "actual": "11:13",
-      "gate": "22",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -386,7 +386,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -434,7 +434,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Boston"
     },
     {
@@ -443,7 +443,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "St. John's"
     },
     {
@@ -730,7 +730,7 @@
       "flight": "AC2067",
       "expected": "12:10",
       "actual": "12:10",
-      "gate": "22",
+      "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -868,6 +868,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8655",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
