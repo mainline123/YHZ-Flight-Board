@@ -1,31 +1,22 @@
 {
-  "updated": "2026-12-05T19:00:22.774970Z",
+  "updated": "2026-12-05T19:15:16.453797Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "15:00",
-      "gate": "6",
-      "status": "DELAYED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
       "actual": "14:56",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "14:55",
+      "actual": "14:58",
       "gate": "2A",
       "status": "EARLY",
       "from": "Ottawa"
@@ -416,6 +407,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8244",
+      "expected": "15:57",
+      "actual": "15:57",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -523,7 +532,7 @@
       "flight": "WS981",
       "expected": "19:20",
       "actual": "19:20",
-      "gate": "24",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Calgary"
     },
@@ -841,6 +850,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
     }
   ]
 }
