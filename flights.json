@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-05T17:15:16.000713Z",
+  "updated": "2026-12-05T17:30:18.831983Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7673",
@@ -25,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "14:26",
+      "actual": "14:20",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -36,25 +27,25 @@
       "expected": "13:24",
       "actual": "13:15",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:47",
+      "actual": "14:08",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "14:58",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -425,27 +416,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "13:00",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:15",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Porter",
       "flight": "PD242",
