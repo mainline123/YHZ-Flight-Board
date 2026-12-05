@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:45:13.741275Z",
+  "updated": "2026-12-05T18:00:22.197341Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
+      "actual": "15:00",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -124,7 +124,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:34",
+      "actual": "18:24",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
@@ -459,9 +459,9 @@
       "carrier": "United Airlines",
       "flight": "UA3471",
       "expected": "14:10",
-      "actual": "14:10",
+      "actual": "15:00",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Newark"
     },
     {
@@ -859,6 +859,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
