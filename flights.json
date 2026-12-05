@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-05T18:00:22.197341Z",
+  "updated": "2026-12-05T18:15:20.777836Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:48",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "14:20",
-      "gate": "20",
-      "status": "DELAYED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -124,7 +106,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:24",
+      "actual": "18:32",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
@@ -428,15 +410,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1896",
-      "expected": "12:55",
-      "actual": "12:55",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Cancun"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7689",
