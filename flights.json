@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-05T22:45:13.865224Z",
+  "updated": "2026-12-05T23:00:20.268661Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD2493",
-      "expected": "17:41",
-      "actual": "17:24",
-      "gate": "3",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:42",
+      "actual": "18:44",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -88,9 +79,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "22:10",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
     {
@@ -416,27 +407,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7692",
+      "expected": "19:48",
+      "actual": "19:48",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7691",
-      "expected": "17:45",
-      "actual": "17:45",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2506",
-      "expected": "17:45",
-      "actual": "17:45",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2065",
@@ -459,9 +441,9 @@
       "carrier": "Porter",
       "flight": "PD210",
       "expected": "19:50",
-      "actual": "19:50",
+      "actual": "20:27",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -549,9 +531,9 @@
       "carrier": "Porter",
       "flight": "PD200",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "12:55",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -847,6 +829,15 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD210",
+      "expected": "19:50",
+      "actual": "19:50",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
