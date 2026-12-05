@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-05T02:15:14.244469Z",
+  "updated": "2026-12-05T02:30:17.970764Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "21:22",
-      "gate": "57",
-      "status": "LATE",
-      "from": "Boston"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS980",
-      "expected": "21:10",
-      "actual": "20:55",
-      "gate": "18",
-      "status": "EARLY",
-      "from": "Calgary"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8652",
@@ -70,7 +52,7 @@
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:50",
-      "actual": "23:50",
+      "actual": "23:37",
       "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -115,7 +97,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:05",
+      "actual": "04:52",
       "gate": "28",
       "status": "ON TIME",
       "from": "Edmonton"
@@ -447,15 +429,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:05",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
       "carrier": "Flair Airlines",
       "flight": "F8653",
       "expected": "22:05",
@@ -739,7 +712,7 @@
       "flight": "PD2494",
       "expected": "15:15",
       "actual": "15:15",
-      "gate": "3",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -865,7 +838,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     }
