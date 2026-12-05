@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:00:22.306164Z",
+  "updated": "2026-12-05T12:15:14.523237Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:35",
+      "actual": "10:26",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -152,7 +152,7 @@
       "flight": "PD2327",
       "expected": "14:08",
       "actual": "14:08",
-      "gate": "2E",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -392,24 +392,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2061",
-      "expected": "07:00",
-      "actual": "06:50",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS2174",
-      "expected": "07:00",
-      "actual": "07:00",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Cancun"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7685",
@@ -757,7 +739,7 @@
       "flight": "PD2490",
       "expected": "06:20",
       "actual": "06:20",
-      "gate": "2E",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
