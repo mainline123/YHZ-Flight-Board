@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:15:16.270781Z",
+  "updated": "2026-12-05T11:30:19.059598Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -383,15 +383,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS577",
-      "expected": "06:15",
-      "actual": "06:13",
-      "gate": "28",
-      "status": "DEPARTED",
-      "destination": "Edmonton"
-    },
     {
       "carrier": "Porter",
       "flight": "PD240",
