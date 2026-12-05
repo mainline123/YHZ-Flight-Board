@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-05T00:00:25.692358Z",
+  "updated": "2026-12-05T00:15:12.827835Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD209",
-      "expected": "18:55",
-      "actual": "19:38",
-      "gate": "10",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8408",
@@ -25,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:11",
+      "actual": "20:03",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -52,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "20:03",
+      "actual": "20:05",
       "gate": "6",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -115,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "22:55",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -464,24 +455,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2065",
-      "expected": "18:55",
-      "actual": "18:55",
-      "gate": "22",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Bermuda Air",
-      "flight": "2T802",
-      "expected": "19:00",
-      "actual": "21:00",
-      "gate": "24",
-      "status": "DELAYED",
-      "destination": "Bermuda"
-    },
     {
       "carrier": "Porter",
       "flight": "PD210",
@@ -931,6 +904,15 @@
       "gate": "2C",
       "status": "ON TIME",
       "destination": "Goose Bay"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2429",
+      "expected": "21:05",
+      "actual": "21:05",
+      "gate": "6",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
