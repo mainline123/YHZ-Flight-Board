@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:31:30.573782Z",
+  "updated": "2026-12-05T18:45:13.497795Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "15:43",
+      "actual": "15:33",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YUL)"
     },
     {
@@ -441,7 +441,7 @@
       "carrier": "United Airlines",
       "flight": "UA3471",
       "expected": "14:10",
-      "actual": "15:00",
+      "actual": "14:40",
       "gate": "58",
       "status": "DELAYED",
       "destination": "Newark"
