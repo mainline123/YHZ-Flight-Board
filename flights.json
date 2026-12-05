@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-05T23:00:20.268661Z",
+  "updated": "2026-12-05T23:15:15.119827Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2060",
-      "expected": "17:58",
-      "actual": "18:44",
-      "gate": "20",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS2175",
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "20:09",
+      "actual": "20:05",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -404,7 +395,7 @@
       "flight": "PD209",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -416,6 +407,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7705",
+      "expected": "19:55",
+      "actual": "19:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
     }
   ],
   "departures": [
@@ -811,7 +811,7 @@
       "flight": "F8655",
       "expected": "18:25",
       "actual": "18:25",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -820,7 +820,7 @@
       "flight": "PD2496",
       "expected": "18:40",
       "actual": "18:40",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -829,7 +829,7 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
