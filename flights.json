@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:30:16.845229Z",
+  "updated": "2026-12-05T00:45:14.548459Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:09",
+      "actual": "21:27",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Boston"
     },
     {
@@ -97,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "21:26",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YHU)"
     },
     {
@@ -461,6 +461,15 @@
       "gate": "57",
       "status": "ON TIME",
       "from": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "2A",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -470,7 +479,7 @@
       "expected": "19:50",
       "actual": "20:30",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -479,7 +488,7 @@
       "expected": "20:25",
       "actual": "20:25",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Kitchener-Waterloo"
     },
     {
@@ -488,7 +497,7 @@
       "expected": "20:30",
       "actual": "20:30",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -586,7 +595,7 @@
       "flight": "PD490",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "16",
+      "gate": "27",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
     },
@@ -613,7 +622,7 @@
       "flight": "WS2174",
       "expected": "07:00",
       "actual": "07:00",
-      "gate": "27",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Cancun"
     },
