@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-05T01:15:15.905305Z",
+  "updated": "2026-12-05T01:28:12.590817Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2062",
-      "expected": "20:08",
-      "actual": "20:11",
-      "gate": "23",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2497",
@@ -25,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:27",
+      "actual": "21:22",
       "gate": "57",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Boston"
     },
     {
@@ -45,7 +36,7 @@
       "expected": "21:20",
       "actual": "21:09",
       "gate": "16",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -54,7 +45,7 @@
       "expected": "21:31",
       "actual": "21:06",
       "gate": "2A",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
