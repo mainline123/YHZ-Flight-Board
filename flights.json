@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-05T20:30:20.947477Z",
+  "updated": "2026-12-05T20:45:13.483254Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7677",
-      "expected": "15:21",
-      "actual": "14:56",
-      "gate": "2C",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7690",
-      "expected": "15:23",
-      "actual": "14:58",
-      "gate": "2A",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC8244",
@@ -97,9 +79,9 @@
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
-      "actual": "18:55",
+      "actual": "19:22",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -470,7 +452,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Kitchener-Waterloo"
     },
     {
