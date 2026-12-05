@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:15:15.654698Z",
+  "updated": "2026-12-05T03:30:17.255924Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "22:38",
       "actual": "23:12",
       "gate": "22",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -25,7 +25,7 @@
       "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:51",
-      "actual": "00:38",
+      "actual": "00:45",
       "gate": "3",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -428,15 +428,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8653",
-      "expected": "22:05",
-      "actual": "22:05",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2057",
