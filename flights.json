@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:15:16.453797Z",
+  "updated": "2026-12-05T19:30:18.706414Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:03",
+      "actual": "16:52",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Gander"
@@ -429,30 +429,12 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2063",
-      "expected": "14:10",
-      "actual": "15:20",
-      "gate": "20",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:40",
-      "gate": "58",
-      "status": "LATE",
-      "destination": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "15:15",
       "actual": "15:15",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
