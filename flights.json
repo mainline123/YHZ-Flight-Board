@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:30:18.376251Z",
+  "updated": "2026-12-05T15:45:15.666123Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:21",
-      "actual": "11:42",
+      "actual": "11:37",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Hamilton"
     },
     {
@@ -45,7 +45,7 @@
       "expected": "11:34",
       "actual": "11:22",
       "gate": "12",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -54,7 +54,7 @@
       "expected": "11:58",
       "actual": "11:35",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -97,9 +97,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:58",
+      "actual": "13:20",
       "gate": "58",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
@@ -466,24 +466,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC607",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2080",
       "expected": "11:00",
       "actual": "11:00",
@@ -506,7 +488,7 @@
       "expected": "11:25",
       "actual": "11:25",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -922,6 +904,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD242",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
