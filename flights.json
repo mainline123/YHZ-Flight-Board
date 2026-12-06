@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:15:16.651765Z",
+  "updated": "2026-12-06T18:30:20.654895Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:57",
-      "actual": "15:57",
+      "actual": "15:45",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:47",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -411,15 +411,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC1780",
-      "expected": "13:05",
-      "actual": "13:05",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Punta Cana"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
@@ -452,7 +443,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
