@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:15:15.241256Z",
+  "updated": "2026-12-06T13:30:22.775864Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,23 +18,23 @@
       "expected": "09:07",
       "actual": "08:47",
       "gate": "27",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Goose Bay"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "09:11",
+      "actual": "09:14",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC600",
       "expected": "09:32",
-      "actual": "09:16",
+      "actual": "09:18",
       "gate": "22",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -43,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:15",
+      "actual": "10:09",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -434,18 +434,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8650",
+      "expected": "10:15",
+      "actual": "10:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7672",
-      "expected": "08:05",
-      "actual": "09:30",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2328",
@@ -850,6 +850,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7665",
+      "expected": "10:15",
+      "actual": "10:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
