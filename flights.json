@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-06T17:00:22.122738Z",
+  "updated": "2026-12-06T17:15:15.815019Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7688",
-      "expected": "11:58",
-      "actual": "11:53",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2081",
-      "expected": "12:00",
-      "actual": "11:33",
-      "gate": "24",
-      "status": "EARLY",
-      "from": "London (LHR)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD201",
@@ -479,7 +461,7 @@
       "expected": "13:05",
       "actual": "13:05",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Punta Cana"
     },
     {
