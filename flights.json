@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-06T22:45:15.887181Z",
+  "updated": "2026-12-06T23:00:22.380111Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2196",
-      "expected": "17:39",
-      "actual": "17:39",
-      "gate": "3",
-      "status": "CANCELLED",
-      "from": "Deer Lake"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD245",
-      "expected": "17:39",
-      "actual": "17:17",
-      "gate": "10",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8654",
-      "expected": "17:40",
-      "actual": "17:36",
-      "gate": "16",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2060",
@@ -52,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:33",
+      "actual": "20:22",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -124,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:59",
+      "actual": "22:38",
       "gate": "23",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -434,27 +407,36 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8408",
+      "expected": "19:40",
+      "actual": "19:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7692",
+      "expected": "19:48",
+      "actual": "19:48",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7705",
+      "expected": "19:55",
+      "actual": "19:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7691",
-      "expected": "17:45",
-      "actual": "17:45",
-      "gate": "2E",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2506",
-      "expected": "17:45",
-      "actual": "17:45",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8655",
@@ -874,6 +856,15 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD210",
+      "expected": "19:50",
+      "actual": "19:50",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
