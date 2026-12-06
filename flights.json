@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:15:24.627817Z",
+  "updated": "2026-12-06T21:30:19.762729Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:14",
+      "actual": "17:17",
       "gate": "10",
       "status": "EARLY",
       "from": "Ottawa"
@@ -443,7 +443,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Boston"
     },
     {
