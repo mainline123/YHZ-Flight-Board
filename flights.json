@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:15:13.191431Z",
+  "updated": "2026-12-06T03:30:24.997930Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:40",
+      "actual": "05:30",
       "gate": "22",
       "status": "ON TIME",
       "from": "Calgary"
