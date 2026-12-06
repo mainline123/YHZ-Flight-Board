@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:00:21.453918Z",
+  "updated": "2026-12-06T12:15:22.640115Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:15",
+      "actual": "10:07",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:35",
+      "actual": "10:21",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC604",
       "expected": "11:13",
-      "actual": "11:13",
+      "actual": "10:57",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -133,9 +133,9 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "13:01",
+      "actual": "13:46",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
@@ -398,18 +398,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7707",
+      "expected": "09:07",
+      "actual": "09:07",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2061",
-      "expected": "07:00",
-      "actual": "07:00",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7685",
@@ -423,9 +423,9 @@
       "carrier": "Air Canada",
       "flight": "AC7672",
       "expected": "08:05",
-      "actual": "08:05",
+      "actual": "09:00",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -443,7 +443,7 @@
       "expected": "09:30",
       "actual": "09:30",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Hamilton"
     },
     {
