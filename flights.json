@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:00:20.933731Z",
+  "updated": "2026-12-06T02:15:13.950182Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -437,15 +437,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:05",
-      "gate": "3",
-      "status": "EARLY",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC601",
