@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-06T02:15:13.950182Z",
+  "updated": "2026-12-06T02:30:16.155487Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "21:03",
-      "gate": "57",
-      "status": "ARRIVED",
-      "from": "Boston"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7681",
@@ -79,7 +70,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "01:52",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
