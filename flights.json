@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-06T05:15:15.986609Z",
+  "updated": "2026-12-06T05:30:17.748429Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2050",
-      "expected": "00:05",
-      "actual": "00:10",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1897",
-      "expected": "00:10",
-      "actual": "01:35",
-      "gate": "26",
-      "status": "DELAYED",
-      "from": "Cancun"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS800",
