@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-06T20:15:22.391426Z",
+  "updated": "2026-12-06T20:30:23.945140Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7677",
-      "expected": "15:21",
-      "actual": "15:30",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7690",
-      "expected": "15:23",
-      "actual": "15:27",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC8244",
@@ -79,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:05",
+      "actual": "18:09",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
