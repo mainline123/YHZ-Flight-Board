@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:30:18.049553Z",
+  "updated": "2026-12-06T12:45:15.586017Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:07",
+      "actual": "10:15",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC604",
       "expected": "11:13",
-      "actual": "10:57",
+      "actual": "11:02",
       "gate": "23",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -407,6 +407,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Goose Bay"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7671",
+      "expected": "09:26",
+      "actual": "09:26",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air St. Pierre",
+      "flight": "PJ1121",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Saint Pierre"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC600",
+      "expected": "09:32",
+      "actual": "09:32",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -414,7 +441,7 @@
       "carrier": "Air Canada",
       "flight": "AC7672",
       "expected": "08:05",
-      "actual": "09:00",
+      "actual": "09:30",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -434,7 +461,7 @@
       "expected": "09:30",
       "actual": "09:30",
       "gate": "6",
-      "status": "EARLY",
+      "status": "ON TIME",
       "destination": "Hamilton"
     },
     {
@@ -796,6 +823,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2328",
+      "expected": "09:25",
+      "actual": "09:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2426",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Hamilton"
     }
   ]
 }
