@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:15:16.082737Z",
+  "updated": "2026-12-06T23:29:24.218867Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "21:31",
+      "actual": "21:00",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
