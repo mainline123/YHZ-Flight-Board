@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-06T01:00:20.155765Z",
+  "updated": "2026-12-06T01:15:13.092771Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "19:48",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
@@ -25,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:05",
+      "actual": "21:03",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Boston"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:40",
+      "actual": "22:36",
       "gate": "24",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -438,15 +429,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD210",
-      "expected": "19:50",
-      "actual": "20:27",
-      "gate": "12",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "WestJet",
       "flight": "WS8995",
       "expected": "20:30",
@@ -479,7 +461,7 @@
       "expected": "21:05",
       "actual": "21:05",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "St. John's"
     },
     {
