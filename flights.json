@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-07T18:15:16.334831Z",
+  "updated": "2026-12-07T18:30:23.813524Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "12:53",
-      "gate": "56",
-      "status": "EARLY",
-      "from": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
+      "actual": "14:18",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -52,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:55",
+      "actual": "16:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Newark"
     },
     {
@@ -62,7 +53,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "20:29",
-      "gate": "3",
+      "gate": "6",
       "status": "DELAYED",
       "from": "St. John's"
     },
@@ -161,7 +152,7 @@
       "flight": "PD2497",
       "expected": "20:21",
       "actual": "20:21",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -470,6 +461,24 @@
       "gate": "-",
       "status": "CANCELLED",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -488,7 +497,7 @@
       "expected": "13:45",
       "actual": "13:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -497,7 +506,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -506,7 +515,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -640,7 +649,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     },
