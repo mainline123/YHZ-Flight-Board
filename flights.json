@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-07T05:00:23.786930Z",
+  "updated": "2026-12-07T05:15:14.865797Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "23:50",
-      "actual": "00:40",
-      "gate": "16",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "23:51",
-      "actual": "01:23",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC670",
-      "expected": "23:55",
-      "actual": "23:42",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC620",
@@ -43,9 +16,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:25",
+      "actual": "05:28",
       "gate": "26",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Calgary"
     },
     {
@@ -450,8 +423,26 @@
       "expected": "01:38",
       "actual": "01:38",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS800",
+      "expected": "01:55",
+      "actual": "01:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -569,7 +560,7 @@
       "expected": "09:50",
       "actual": "09:50",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
