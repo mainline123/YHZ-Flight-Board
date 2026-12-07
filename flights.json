@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:15:15.318995Z",
+  "updated": "2026-12-07T22:30:17.657385Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "19:44",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Deer Lake"
