@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:30:20.952986Z",
+  "updated": "2026-12-07T17:45:14.504399Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:23",
+      "actual": "15:03",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -80,7 +80,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "20:29",
-      "gate": "6",
+      "gate": "3",
       "status": "DELAYED",
       "from": "St. John's"
     },
@@ -152,7 +152,7 @@
       "flight": "AC7692",
       "expected": "19:48",
       "actual": "19:48",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -161,7 +161,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "19:55",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -483,24 +483,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:40",
-      "gate": "12",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1122",
-      "expected": "12:30",
-      "actual": "12:38",
-      "gate": "7",
-      "status": "DEPARTED",
-      "destination": "Saint Pierre"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
@@ -515,7 +497,7 @@
       "expected": "12:55",
       "actual": "13:20",
       "gate": "57",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Orlando"
     },
     {
@@ -603,7 +585,7 @@
       "carrier": "Porter",
       "flight": "PD2506",
       "expected": "17:45",
-      "actual": "19:46",
+      "actual": "21:05",
       "gate": "6",
       "status": "DELAYED",
       "destination": "Montreal (YHU)"
