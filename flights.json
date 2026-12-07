@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:15:13.965747Z",
+  "updated": "2026-12-07T00:30:23.195104Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:21",
+      "actual": "20:19",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -36,7 +36,7 @@
       "expected": "20:21",
       "actual": "20:21",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:21",
+      "actual": "22:26",
       "gate": "22",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -434,6 +434,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7668",
+      "expected": "21:09",
+      "actual": "21:09",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Boston"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8652",
+      "expected": "21:20",
+      "actual": "21:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
