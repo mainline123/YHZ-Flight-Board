@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-07T16:30:25.504156Z",
+  "updated": "2026-12-07T16:45:15.079253Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:21",
-      "actual": "15:07",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Hamilton"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "11:44",
-      "gate": "6",
-      "status": "LATE",
-      "from": "Montreal (YHU)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD241",
-      "expected": "11:34",
-      "actual": "11:50",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -52,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "12:37",
+      "actual": "12:39",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -70,7 +43,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:50",
+      "actual": "12:53",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -259,9 +232,9 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "21:44",
+      "actual": "22:04",
       "gate": "54",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Orlando"
     },
     {
@@ -506,18 +479,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "11:25",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7190",
@@ -576,9 +549,9 @@
       "carrier": "Air Canada",
       "flight": "AC1727",
       "expected": "12:55",
-      "actual": "12:55",
+      "actual": "13:20",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Orlando"
     },
     {
