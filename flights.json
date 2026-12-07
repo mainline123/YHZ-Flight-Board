@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:45:14.738880Z",
+  "updated": "2026-12-07T00:00:26.604527Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -446,15 +446,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2496",
-      "expected": "18:40",
-      "actual": "20:15",
-      "gate": "3",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2065",
