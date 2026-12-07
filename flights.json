@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:45:14.504399Z",
+  "updated": "2026-12-07T18:00:25.812371Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:23",
       "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:55",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -142,7 +142,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "19:40",
+      "actual": "19:46",
       "gate": "16",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -484,15 +484,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Gander"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC1727",
       "expected": "12:55",
       "actual": "13:20",
@@ -506,7 +497,7 @@
       "expected": "13:40",
       "actual": "13:40",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Deer Lake"
     },
     {
@@ -949,6 +940,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
