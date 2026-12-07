@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-07T18:00:25.812371Z",
+  "updated": "2026-12-07T18:15:16.334831Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:39",
-      "gate": "2C",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "13:07",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -479,18 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1943",
+      "expected": "15:01",
+      "actual": "15:01",
+      "gate": "-",
+      "status": "CANCELLED",
+      "from": "St. John's"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1727",
-      "expected": "12:55",
-      "actual": "13:20",
-      "gate": "57",
-      "status": "LATE",
-      "destination": "Orlando"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2195",
