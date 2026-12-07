@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:30:18.013055Z",
+  "updated": "2026-12-07T11:45:16.763943Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC600",
       "expected": "09:32",
-      "actual": "09:18",
+      "actual": "09:28",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -447,42 +447,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD240",
-      "expected": "06:25",
-      "actual": "06:25",
-      "gate": "10",
-      "status": "ON TIME",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "06:32",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "Calgary"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2061",
       "expected": "07:00",
@@ -593,8 +557,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC7190",
-      "expected": "12:00",
-      "actual": "12:00",
+      "expected": "12:01",
+      "actual": "12:01",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Muskoka"
