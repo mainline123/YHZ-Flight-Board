@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-08T04:15:13.884317Z",
+  "updated": "2026-12-08T04:30:18.775630Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2497",
-      "expected": "23:15",
-      "actual": "01:04",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2068",
@@ -43,9 +34,9 @@
       "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:51",
-      "actual": "00:15",
+      "actual": "00:16",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -88,18 +79,18 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "01:43",
+      "actual": "01:45",
       "gate": "24",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "04:51",
+      "actual": "04:48",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Edmonton"
     },
     {
@@ -125,7 +116,7 @@
       "flight": "AC7707",
       "expected": "09:07",
       "actual": "09:07",
-      "gate": "27",
+      "gate": "28",
       "status": "ON TIME",
       "from": "Goose Bay"
     },
@@ -531,9 +522,9 @@
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
-      "actual": "06:25",
-      "gate": "10",
-      "status": "ON TIME",
+      "actual": "09:00",
+      "gate": "27",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -631,7 +622,7 @@
       "flight": "AC7665",
       "expected": "10:15",
       "actual": "10:15",
-      "gate": "57",
+      "gate": "58",
       "status": "ON TIME",
       "destination": "Newark"
     },
