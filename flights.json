@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:30:19.295682Z",
+  "updated": "2026-12-08T15:45:17.389657Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -45,7 +45,7 @@
       "expected": "11:35",
       "actual": "11:35",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Hamilton"
     },
     {
@@ -79,8 +79,8 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "13:15",
-      "gate": "2C",
+      "actual": "13:14",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -97,7 +97,7 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "13:15",
-      "actual": "13:07",
+      "actual": "13:08",
       "gate": "16",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -106,7 +106,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:42",
+      "actual": "13:59",
       "gate": "56",
       "status": "DELAYED",
       "from": "Newark"
@@ -143,7 +143,7 @@
       "flight": "AC7690",
       "expected": "15:23",
       "actual": "15:23",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -269,7 +269,7 @@
       "flight": "AC7681",
       "expected": "21:31",
       "actual": "21:31",
-      "gate": "2A",
+      "gate": "2E",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -484,24 +484,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "12:00",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC607",
-      "expected": "10:30",
-      "actual": "10:45",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2080",
       "expected": "11:00",
       "actual": "11:00",
@@ -524,7 +506,7 @@
       "expected": "11:25",
       "actual": "11:25",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -559,7 +541,7 @@
       "flight": "AC7696",
       "expected": "12:35",
       "actual": "12:35",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Gander"
     },
@@ -578,7 +560,7 @@
       "expected": "13:45",
       "actual": "13:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
@@ -949,6 +931,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD242",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air St. Pierre",
+      "flight": "PJ1122",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Saint Pierre"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7696",
+      "expected": "12:35",
+      "actual": "12:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
