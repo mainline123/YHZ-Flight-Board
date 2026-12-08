@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:45:19.449200Z",
+  "updated": "2026-12-08T20:00:23.717115Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:51",
+      "actual": "15:49",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -461,6 +461,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7834",
+      "expected": "16:45",
+      "actual": "16:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
     }
   ],
   "departures": [
@@ -904,6 +913,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2051",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
