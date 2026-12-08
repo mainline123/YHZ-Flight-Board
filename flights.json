@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:15:15.135684Z",
+  "updated": "2026-12-08T11:30:19.279780Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -402,24 +402,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2047",
-      "expected": "06:05",
-      "actual": "05:55",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS577",
-      "expected": "06:15",
-      "actual": "06:08",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "Edmonton"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
@@ -586,7 +568,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:15",
-      "gate": "6",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "St. John's"
     },
