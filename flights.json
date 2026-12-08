@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:30:18.775630Z",
+  "updated": "2026-12-08T04:44:58.718626Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,7 +88,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "04:48",
+      "actual": "04:49",
       "gate": "26",
       "status": "EARLY",
       "from": "Edmonton"
@@ -532,7 +532,7 @@
       "flight": "PD200",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "12",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -541,7 +541,7 @@
       "flight": "PD490",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "27",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
     },
@@ -612,9 +612,9 @@
       "carrier": "Porter",
       "flight": "PD202",
       "expected": "10:00",
-      "actual": "10:00",
+      "actual": "13:00",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
