@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:30:19.802407Z",
+  "updated": "2026-12-08T00:45:17.014283Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -38,15 +38,6 @@
       "gate": "18",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2497",
-      "expected": "20:21",
-      "actual": "20:39",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
@@ -88,9 +79,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "21:35",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YHU)"
     },
     {
@@ -103,10 +94,19 @@
       "from": "Toronto (YYZ)"
     },
     {
+      "carrier": "Porter",
+      "flight": "PD2497",
+      "expected": "23:15",
+      "actual": "23:15",
+      "gate": "3",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
       "carrier": "Air Canada",
       "flight": "AC2068",
-      "expected": "23:48",
-      "actual": "23:48",
+      "expected": "23:47",
+      "actual": "23:47",
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -150,8 +150,8 @@
     {
       "carrier": "Flair Airlines",
       "flight": "F8408",
-      "expected": "00:20",
-      "actual": "00:20",
+      "expected": "01:35",
+      "actual": "01:35",
       "gate": "-",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -497,6 +497,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -513,7 +522,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8409",
       "expected": "20:25",
-      "actual": "20:50",
+      "actual": "22:20",
       "gate": "20",
       "status": "DELAYED",
       "destination": "Kitchener-Waterloo"
