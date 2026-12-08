@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-08T06:45:16.147144Z",
+  "updated": "2026-12-08T07:00:22.678726Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8408",
-      "expected": "01:35",
-      "actual": "01:35",
-      "gate": "-",
-      "status": "CANCELLED",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1944",
-      "expected": "01:38",
-      "actual": "01:38",
-      "gate": "-",
-      "status": "ON TIME",
-      "from": "Ottawa"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS800",
