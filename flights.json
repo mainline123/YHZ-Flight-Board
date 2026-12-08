@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:15:13.669361Z",
+  "updated": "2026-12-08T03:30:16.717936Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,9 +52,9 @@
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:50",
-      "actual": "23:50",
+      "actual": "00:53",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -263,6 +263,15 @@
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F89000",
+      "expected": "13:15",
+      "actual": "13:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Kitchener-Waterloo"
     },
     {
       "carrier": "United Airlines",
@@ -491,15 +500,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8653",
-      "expected": "22:05",
-      "actual": "22:05",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2057",
