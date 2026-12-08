@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:00:33.443078Z",
+  "updated": "2026-12-08T11:15:15.135684Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -89,7 +89,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "11:35",
-      "gate": "6",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Hamilton"
     },
@@ -106,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "11:55",
       "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -403,24 +403,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC2059",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2047",
       "expected": "06:05",
       "actual": "05:55",
@@ -479,7 +461,7 @@
       "expected": "07:00",
       "actual": "06:50",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -886,6 +868,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7672",
+      "expected": "08:05",
+      "actual": "08:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
