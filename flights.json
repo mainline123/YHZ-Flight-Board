@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-08T17:15:23.687583Z",
+  "updated": "2026-12-08T17:30:20.795963Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:25",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "13:14",
+      "actual": "13:12",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -45,7 +36,7 @@
       "expected": "13:24",
       "actual": "13:08",
       "gate": "56",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -70,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:17",
       "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
@@ -88,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:43",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -443,27 +434,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:15",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Porter",
       "flight": "PD242",
