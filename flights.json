@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-08T02:30:17.899859Z",
+  "updated": "2026-12-08T02:45:13.579181Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8652",
-      "expected": "21:20",
-      "actual": "21:10",
-      "gate": "16",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7681",
-      "expected": "21:31",
-      "actual": "21:31",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "from": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1726",
@@ -52,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:25",
+      "actual": "22:26",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -117,7 +99,7 @@
       "expected": "01:35",
       "actual": "01:35",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -160,9 +142,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:40",
+      "actual": "05:24",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Calgary"
     },
     {
