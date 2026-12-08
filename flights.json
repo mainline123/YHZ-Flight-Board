@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-08T04:45:15.254121Z",
+  "updated": "2026-12-08T05:00:21.486688Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2068",
-      "expected": "23:47",
-      "actual": "23:47",
-      "gate": "-",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2070",
-      "expected": "23:48",
-      "actual": "23:48",
-      "gate": "23",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD211",
@@ -97,7 +79,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:24",
+      "actual": "05:18",
       "gate": "22",
       "status": "EARLY",
       "from": "Calgary"
@@ -314,7 +296,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -323,7 +305,7 @@
       "flight": "AC7695",
       "expected": "17:03",
       "actual": "17:03",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Gander"
     },
@@ -332,7 +314,7 @@
       "flight": "PD245",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -341,7 +323,7 @@
       "flight": "AC2060",
       "expected": "17:58",
       "actual": "17:58",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -350,7 +332,7 @@
       "flight": "2T801",
       "expected": "18:01",
       "actual": "18:01",
-      "gate": "-",
+      "gate": "24",
       "status": "ON TIME",
       "from": "Bermuda"
     },
@@ -359,7 +341,7 @@
       "flight": "PD209",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -368,7 +350,7 @@
       "flight": "AC7692",
       "expected": "19:48",
       "actual": "19:48",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -377,7 +359,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "19:55",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -386,7 +368,7 @@
       "flight": "AC2062",
       "expected": "20:08",
       "actual": "20:08",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -395,7 +377,7 @@
       "flight": "PD2497",
       "expected": "20:21",
       "actual": "20:21",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -404,7 +386,7 @@
       "flight": "AC7668",
       "expected": "21:09",
       "actual": "21:09",
-      "gate": "-",
+      "gate": "56",
       "status": "ON TIME",
       "from": "Boston"
     },
@@ -413,7 +395,7 @@
       "flight": "AC7681",
       "expected": "21:31",
       "actual": "21:31",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -422,7 +404,7 @@
       "flight": "PD493",
       "expected": "21:50",
       "actual": "21:50",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
     },
@@ -431,7 +413,7 @@
       "flight": "AC618",
       "expected": "22:38",
       "actual": "22:38",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -470,6 +452,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Cancun"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1944",
+      "expected": "01:38",
+      "actual": "01:38",
+      "gate": "-",
+      "status": "CANCELLED",
+      "from": "Ottawa"
     }
   ],
   "departures": [
