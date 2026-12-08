@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-08T21:00:25.945632Z",
+  "updated": "2026-12-08T21:15:20.941413Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2046",
-      "expected": "15:55",
-      "actual": "15:49",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:34",
-      "gate": "57",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2428",
@@ -34,18 +16,18 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:13",
+      "actual": "17:07",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Gander"
     },
     {
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "18:14",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -115,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:09",
+      "actual": "21:00",
       "gate": "56",
       "status": "ON TIME",
       "from": "Boston"
@@ -479,43 +461,34 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1945",
-      "expected": "16:01",
-      "actual": "16:01",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
       "actual": "16:40",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
       "expected": "16:40",
-      "actual": "16:40",
+      "actual": "17:20",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Boston"
     },
     {
