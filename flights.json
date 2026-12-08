@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-08T16:30:21.136351Z",
+  "updated": "2026-12-08T16:45:25.587840Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "11:22",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YHU)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD241",
-      "expected": "11:34",
-      "actual": "12:57",
-      "gate": "12",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:35",
-      "actual": "11:35",
-      "gate": "18",
-      "status": "ARRIVED",
-      "from": "Hamilton"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -79,7 +52,7 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "13:15",
-      "actual": "13:07",
+      "actual": "13:06",
       "gate": "16",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -479,25 +452,25 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "11:25",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2067",
       "expected": "12:10",
       "actual": "12:10",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -506,7 +479,7 @@
       "expected": "12:15",
       "actual": "12:15",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -949,6 +922,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2195",
+      "expected": "13:40",
+      "actual": "13:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
     }
   ]
 }
