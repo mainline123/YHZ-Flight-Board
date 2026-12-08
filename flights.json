@@ -1,42 +1,24 @@
 {
-  "updated": "2026-12-08T23:00:23.348276Z",
+  "updated": "2026-12-08T23:15:14.824534Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2060",
-      "expected": "17:58",
-      "actual": "18:12",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Bermuda Air",
-      "flight": "2T801",
-      "expected": "18:01",
-      "actual": "18:01",
-      "gate": "24",
-      "status": "ON TIME",
-      "from": "Bermuda"
-    },
     {
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
       "actual": "19:05",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:09",
+      "actual": "19:07",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -486,7 +468,7 @@
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
-      "actual": "19:25",
+      "actual": "21:20",
       "gate": "22",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
