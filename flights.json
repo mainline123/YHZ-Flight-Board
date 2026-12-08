@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-08T18:15:17.889275Z",
+  "updated": "2026-12-08T18:30:21.539891Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F89000",
-      "expected": "13:15",
-      "actual": "13:02",
-      "gate": "16",
-      "status": "EARLY",
-      "from": "Kitchener-Waterloo"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -461,7 +452,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -470,7 +461,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
