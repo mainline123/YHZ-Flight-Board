@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-09T06:45:15.619494Z",
+  "updated": "2026-12-09T07:00:23.327953Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1944",
-      "expected": "01:38",
-      "actual": "01:38",
-      "gate": "-",
-      "status": "CANCELLED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC620",
