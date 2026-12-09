@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-09T15:45:17.851486Z",
+  "updated": "2026-12-09T16:00:25.263196Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:56",
-      "gate": "20",
-      "status": "LATE",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -25,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
-      "actual": "11:45",
+      "actual": "11:44",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YHU)"
     },
     {
@@ -35,7 +26,7 @@
       "flight": "PD241",
       "expected": "11:34",
       "actual": "11:24",
-      "gate": "16",
+      "gate": "10",
       "status": "ARRIVED",
       "from": "Ottawa"
     },
@@ -45,7 +36,7 @@
       "expected": "11:35",
       "actual": "11:35",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Hamilton"
     },
     {
@@ -63,7 +54,7 @@
       "expected": "12:00",
       "actual": "11:48",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "London (LHR)"
     },
     {
@@ -493,20 +484,11 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7201",
-      "expected": "10:40",
-      "actual": "10:40",
-      "gate": "2E",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7833",
       "expected": "11:00",
-      "actual": "11:20",
+      "actual": "11:50",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Goose Bay"
     },
     {
@@ -549,9 +531,9 @@
       "carrier": "Air Canada",
       "flight": "AC2067",
       "expected": "12:10",
-      "actual": "12:10",
+      "actual": "12:30",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -568,7 +550,7 @@
       "flight": "PD242",
       "expected": "12:30",
       "actual": "12:30",
-      "gate": "16",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
