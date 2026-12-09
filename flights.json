@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:45:16.152919Z",
+  "updated": "2026-12-09T15:00:26.810599Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7190",
       "expected": "10:30",
-      "actual": "10:42",
+      "actual": "10:43",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "10:45",
+      "actual": "10:48",
       "gate": "22",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "12:23",
+      "actual": "12:48",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -484,29 +484,20 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC1942",
-      "expected": "09:50",
-      "actual": "09:50",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7665",
       "expected": "10:15",
       "actual": "10:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7202",
       "expected": "10:20",
-      "actual": "10:20",
+      "actual": "10:45",
       "gate": "2E",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -524,7 +515,7 @@
       "expected": "10:30",
       "actual": "10:30",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
