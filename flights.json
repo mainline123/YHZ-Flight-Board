@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-09T17:00:24.841182Z",
+  "updated": "2026-12-09T17:15:16.917261Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7688",
-      "expected": "11:58",
-      "actual": "12:29",
-      "gate": "2A",
-      "status": "LATE",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2081",
-      "expected": "12:00",
-      "actual": "11:48",
-      "gate": "26",
-      "status": "ARRIVED",
-      "from": "London (LHR)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7673",
@@ -45,7 +27,7 @@
       "expected": "13:24",
       "actual": "12:51",
       "gate": "58",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -123,9 +105,9 @@
     {
       "carrier": "Air Canada",
       "flight": "AC7832",
-      "expected": "16:23",
-      "actual": "16:23",
-      "gate": "23",
+      "expected": "16:24",
+      "actual": "16:24",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -134,7 +116,7 @@
       "flight": "AC7834",
       "expected": "16:45",
       "actual": "16:45",
-      "gate": "16",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Goose Bay"
     },
@@ -486,9 +468,9 @@
       "carrier": "Air Canada",
       "flight": "AC2067",
       "expected": "12:10",
-      "actual": "12:40",
+      "actual": "12:55",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -513,9 +495,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1122",
       "expected": "12:30",
-      "actual": "12:30",
+      "actual": "12:44",
       "gate": "7",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Saint Pierre"
     },
     {
@@ -630,8 +612,8 @@
       "carrier": "Air Canada",
       "flight": "AC7193",
       "expected": "17:00",
-      "actual": "17:15",
-      "gate": "16",
+      "actual": "17:16",
+      "gate": "-",
       "status": "DELAYED",
       "destination": "Montreal (YUL)"
     },
@@ -958,6 +940,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2063",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3471",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
