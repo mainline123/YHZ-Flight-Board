@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-09T21:00:22.526442Z",
+  "updated": "2026-12-09T21:15:16.249856Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2046",
-      "expected": "15:55",
-      "actual": "16:04",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:32",
-      "gate": "57",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS668",
@@ -54,7 +36,7 @@
       "expected": "17:02",
       "actual": "17:02",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -97,16 +79,16 @@
       "carrier": "Porter",
       "flight": "PD209",
       "expected": "18:55",
-      "actual": "18:55",
+      "actual": "18:40",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:43",
+      "actual": "19:50",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -124,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "20:08",
+      "actual": "19:58",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,27 +461,18 @@
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "22",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1945",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
