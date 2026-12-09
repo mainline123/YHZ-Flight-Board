@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-09T21:15:16.249856Z",
+  "updated": "2026-12-09T21:30:18.250248Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "WestJet",
-      "flight": "WS668",
-      "expected": "16:20",
-      "actual": "15:58",
-      "gate": "18",
-      "status": "EARLY",
-      "from": "Calgary"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7832",
-      "expected": "16:24",
-      "actual": "16:24",
-      "gate": "-",
-      "status": "ON TIME",
-      "from": "Deer Lake"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7834",
       "expected": "16:45",
-      "actual": "17:15",
+      "actual": "17:17",
       "gate": "-",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Goose Bay"
     },
     {
@@ -52,7 +34,7 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:13",
+      "actual": "17:15",
       "gate": "12",
       "status": "EARLY",
       "from": "Ottawa"
@@ -61,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:19",
+      "actual": "17:25",
       "gate": "3",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Deer Lake"
     },
     {
@@ -497,7 +479,7 @@
       "expected": "16:50",
       "actual": "16:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
