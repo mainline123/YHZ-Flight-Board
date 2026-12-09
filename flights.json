@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-09T01:00:20.523159Z",
+  "updated": "2026-12-09T01:15:14.961687Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "19:47",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
@@ -43,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7681",
       "expected": "21:31",
-      "actual": "21:08",
+      "actual": "21:03",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -483,21 +474,12 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD210",
-      "expected": "19:50",
-      "actual": "20:20",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7682",
       "expected": "20:30",
       "actual": "20:30",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -506,7 +488,7 @@
       "expected": "20:35",
       "actual": "20:35",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Goose Bay"
     },
     {
