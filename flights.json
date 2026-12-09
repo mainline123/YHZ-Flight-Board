@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:00:26.810599Z",
+  "updated": "2026-12-09T15:15:25.694250Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:55",
+      "actual": "10:56",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "12:48",
+      "actual": "12:28",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:03",
+      "actual": "12:59",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,6 +479,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7688",
+      "expected": "11:58",
+      "actual": "11:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2081",
+      "expected": "12:00",
+      "actual": "12:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "London (LHR)"
     }
   ],
   "departures": [
@@ -497,7 +515,7 @@
       "expected": "10:20",
       "actual": "10:45",
       "gate": "2E",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "St. John's"
     },
     {
@@ -560,7 +578,7 @@
       "expected": "11:00",
       "actual": "11:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "London (LHR)"
     },
     {
