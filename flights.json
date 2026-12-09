@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:00:33.965476Z",
+  "updated": "2026-12-09T19:15:17.080776Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -479,6 +479,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -506,7 +515,7 @@
       "expected": "14:50",
       "actual": "14:50",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -910,6 +919,24 @@
       "flight": "PD2494",
       "expected": "14:50",
       "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1945",
+      "expected": "16:00",
+      "actual": "16:00",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
