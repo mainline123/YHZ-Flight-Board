@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:15:15.685268Z",
+  "updated": "2026-12-09T23:30:19.620898Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "20:51",
+      "actual": "20:50",
       "gate": "3",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -438,15 +438,6 @@
   ],
   "departures": [
     {
-      "carrier": "WestJet",
-      "flight": "WS669",
-      "expected": "18:20",
-      "actual": "18:29",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Calgary"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2496",
       "expected": "18:40",
@@ -496,7 +487,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "00:15",
-      "gate": "3",
+      "gate": "6",
       "status": "DELAYED",
       "destination": "St. John's"
     },
