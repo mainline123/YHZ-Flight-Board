@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:00:25.263196Z",
+  "updated": "2026-12-09T16:15:15.737276Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -479,52 +479,34 @@
       "gate": "-",
       "status": "CANCELLED",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7833",
-      "expected": "11:00",
-      "actual": "11:50",
-      "gate": "23",
-      "status": "LATE",
-      "destination": "Goose Bay"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7831",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2080",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "London (LHR)"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC663",
       "expected": "11:25",
       "actual": "11:45",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -976,6 +958,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1780",
+      "expected": "13:05",
+      "actual": "13:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
     }
   ]
 }
