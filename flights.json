@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:00:20.391181Z",
+  "updated": "2026-12-09T04:15:16.751154Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "00:10",
-      "actual": "00:05",
+      "actual": "00:06",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Cancun"
     },
     {
@@ -178,9 +178,9 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:58",
+      "actual": "12:13",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -711,9 +711,9 @@
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "12:35",
+      "actual": "12:50",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Gander"
     },
     {
