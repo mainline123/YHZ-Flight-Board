@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:15:18.116186Z",
+  "updated": "2026-12-09T13:30:19.467953Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "09:12",
+      "actual": "09:13",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -45,14 +45,14 @@
       "expected": "09:32",
       "actual": "09:24",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:13",
+      "actual": "10:12",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7190",
       "expected": "10:30",
-      "actual": "10:31",
+      "actual": "10:39",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "10:50",
+      "actual": "10:45",
       "gate": "22",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -470,18 +470,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8650",
+      "expected": "10:15",
+      "actual": "10:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7672",
-      "expected": "08:05",
-      "actual": "08:05",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2328",
@@ -497,7 +497,7 @@
       "expected": "09:30",
       "actual": "09:30",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Hamilton"
     },
     {
@@ -958,6 +958,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7665",
+      "expected": "10:15",
+      "actual": "10:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
