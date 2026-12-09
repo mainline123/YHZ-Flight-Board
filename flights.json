@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:15:24.452373Z",
+  "updated": "2026-12-09T22:30:18.858429Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "20:08",
-      "actual": "19:58",
+      "actual": "19:59",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -514,7 +514,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -622,7 +622,7 @@
       "flight": "PD2328",
       "expected": "09:25",
       "actual": "09:25",
-      "gate": "3",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
