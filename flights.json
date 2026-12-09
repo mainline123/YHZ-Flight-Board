@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:30:20.493501Z",
+  "updated": "2026-12-09T19:45:16.506658Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:31",
+      "actual": "15:32",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -79,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC7834",
       "expected": "16:45",
-      "actual": "16:45",
+      "actual": "17:15",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Goose Bay"
     },
     {
@@ -558,9 +558,9 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "19:00",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
