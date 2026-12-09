@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:00:25.809192Z",
+  "updated": "2026-12-09T13:15:18.116186Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "09:07",
       "actual": "09:02",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Goose Bay"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7190",
       "expected": "10:30",
-      "actual": "10:25",
+      "actual": "10:31",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:58",
+      "actual": "11:08",
       "gate": "20",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -79,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:17",
+      "actual": "10:50",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
