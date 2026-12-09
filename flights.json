@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:15:17.738160Z",
+  "updated": "2026-12-09T12:30:21.613997Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7190",
       "expected": "10:30",
-      "actual": "10:30",
+      "actual": "10:25",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -457,15 +457,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "07:15",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7672",
       "expected": "08:05",
       "actual": "08:05",
@@ -630,7 +621,7 @@
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "12:50",
+      "actual": "13:40",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Gander"
@@ -720,9 +711,9 @@
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
-      "actual": "16:40",
+      "actual": "18:20",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -922,6 +913,15 @@
       "gate": "2C",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2328",
+      "expected": "09:25",
+      "actual": "09:25",
+      "gate": "3",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
