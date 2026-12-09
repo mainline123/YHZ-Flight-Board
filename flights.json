@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:15:17.093148Z",
+  "updated": "2026-12-09T20:30:20.226070Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:50",
+      "actual": "17:48",
       "gate": "2C",
       "status": "DELAYED",
       "from": "Gander"
@@ -493,21 +493,21 @@
   "departures": [
     {
       "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "2A",
+      "status": "DEPARTED",
+      "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
       "flight": "AC1945",
       "expected": "16:00",
       "actual": "16:00",
       "gate": "-",
       "status": "CANCELLED",
       "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "ON TIME",
-      "destination": "Deer Lake"
     },
     {
       "carrier": "Air Canada",
