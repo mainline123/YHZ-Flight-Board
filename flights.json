@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:07:29.925744Z",
+  "updated": "2026-12-10T21:15:17.669891Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,9 +97,9 @@
       "carrier": "Air Canada",
       "flight": "AC1479",
       "expected": "20:55",
-      "actual": "21:14",
+      "actual": "21:09",
       "gate": "26",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Montego Bay"
     },
     {
@@ -434,27 +434,18 @@
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Bermuda Air",
+      "flight": "2T801",
+      "expected": "18:01",
+      "actual": "18:01",
+      "gate": "24",
+      "status": "ON TIME",
+      "from": "Bermuda"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1945",
-      "expected": "16:01",
-      "actual": "16:01",
-      "gate": "22",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7191",
