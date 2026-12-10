@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-10T15:45:16.127088Z",
+  "updated": "2026-12-10T16:00:27.139628Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:27",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -88,18 +79,18 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:07",
+      "actual": "13:35",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:11",
+      "actual": "13:02",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -171,7 +162,7 @@
       "expected": "15:58",
       "actual": "15:58",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Newark"
     },
     {
@@ -268,9 +259,9 @@
       "carrier": "Air Canada",
       "flight": "AC1479",
       "expected": "20:55",
-      "actual": "20:55",
+      "actual": "21:20",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montego Bay"
     },
     {
@@ -576,9 +567,9 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:10",
-      "actual": "14:10",
+      "actual": "14:30",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -931,6 +922,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Saint Pierre"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1727",
+      "expected": "12:55",
+      "actual": "12:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
     }
   ]
 }
