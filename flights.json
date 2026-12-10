@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:15:17.982857Z",
+  "updated": "2026-12-10T11:30:19.503240Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -412,21 +412,21 @@
     },
     {
       "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
       "actual": "06:30",
       "gate": "12",
       "status": "DEPARTED",
       "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD200",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "16",
+      "status": "DEPARTED",
+      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "WestJet",
