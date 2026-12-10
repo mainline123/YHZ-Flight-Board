@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:45:18.420110Z",
+  "updated": "2026-12-10T18:00:21.680822Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:48",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -886,6 +886,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
