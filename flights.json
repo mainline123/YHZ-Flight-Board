@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:30:19.431648Z",
+  "updated": "2026-12-10T17:45:18.420110Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:35",
+      "actual": "13:27",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7192",
       "expected": "15:16",
-      "actual": "14:54",
+      "actual": "14:51",
       "gate": "-",
       "status": "EARLY",
       "from": "Montreal (YUL)"
@@ -79,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:23",
+      "actual": "15:07",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -447,30 +447,12 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Gander"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC1780",
       "expected": "13:05",
       "actual": "13:05",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Punta Cana"
     },
     {
