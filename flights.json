@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-10T20:00:25.308639Z",
+  "updated": "2026-12-10T20:15:26.044443Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1943",
-      "expected": "15:02",
-      "actual": "15:02",
-      "gate": "22",
-      "status": "CANCELLED",
-      "from": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7192",
@@ -88,9 +79,9 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "17:16",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -106,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:30",
+      "actual": "19:05",
       "gate": "22",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -452,18 +443,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "14:50",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7704",
@@ -485,10 +476,10 @@
     {
       "carrier": "Air Canada",
       "flight": "AC7191",
-      "expected": "16:16",
-      "actual": "16:16",
+      "expected": "16:15",
+      "actual": "16:15",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Montreal (YUL)"
     },
     {
