@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:45:15.924156Z",
+  "updated": "2026-12-10T06:00:22.600018Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:43",
+      "actual": "01:41",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
