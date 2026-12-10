@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-10T14:00:24.107372Z",
+  "updated": "2026-12-10T14:15:17.302224Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7707",
-      "expected": "09:07",
-      "actual": "08:32",
-      "gate": "27",
-      "status": "ARRIVED",
-      "from": "Goose Bay"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7671",
@@ -70,9 +61,9 @@
       "carrier": "Porter",
       "flight": "PD241",
       "expected": "11:34",
-      "actual": "11:34",
+      "actual": "11:12",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -124,7 +115,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:03",
+      "actual": "12:49",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -886,6 +877,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8651",
+      "expected": "11:00",
+      "actual": "11:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2080",
+      "expected": "11:00",
+      "actual": "11:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "London (LHR)"
     }
   ]
 }
