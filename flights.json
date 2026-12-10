@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:00:25.237791Z",
+  "updated": "2026-12-10T13:15:16.726606Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:23",
+      "actual": "08:45",
       "gate": "6",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -18,7 +18,7 @@
       "expected": "09:07",
       "actual": "08:32",
       "gate": "27",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Goose Bay"
     },
     {
@@ -43,16 +43,16 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:03",
+      "actual": "10:41",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:35",
+      "actual": "10:39",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -378,7 +378,7 @@
       "expected": "01:38",
       "actual": "01:38",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Ottawa"
     },
     {
@@ -438,15 +438,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7672",
-      "expected": "08:05",
-      "actual": "08:05",
-      "gate": "2C",
-      "status": "CANCELLED",
-      "destination": "St. John's"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2328",
       "expected": "09:25",
@@ -504,9 +495,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8651",
       "expected": "11:00",
-      "actual": "11:00",
+      "actual": "11:15",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -638,8 +629,8 @@
     {
       "carrier": "Air Canada",
       "flight": "AC7191",
-      "expected": "16:15",
-      "actual": "16:15",
+      "expected": "16:16",
+      "actual": "16:16",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
@@ -841,6 +832,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1942",
+      "expected": "09:50",
+      "actual": "09:50",
+      "gate": "-",
+      "status": "CANCELLED",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
