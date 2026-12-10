@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:00:22.121844Z",
+  "updated": "2026-12-10T11:15:17.982857Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "09:07",
+      "actual": "08:30",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Goose Bay"
     },
     {
@@ -402,33 +402,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC603",
-      "expected": "06:00",
-      "actual": "06:00",
-      "gate": "-",
-      "status": "ON TIME",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "06:18",
-      "gate": "20",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2069",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
@@ -470,7 +443,7 @@
       "expected": "07:00",
       "actual": "06:50",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -859,6 +832,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7672",
+      "expected": "08:05",
+      "actual": "08:05",
+      "gate": "2E",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
