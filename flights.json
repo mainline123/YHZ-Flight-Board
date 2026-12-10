@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:30:24.214008Z",
+  "updated": "2026-12-10T15:45:16.127088Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
-      "actual": "11:40",
+      "actual": "11:39",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Montreal (YHU)"
     },
     {
@@ -43,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:35",
-      "actual": "11:25",
+      "actual": "11:35",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Hamilton"
     },
     {
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "12:49",
+      "actual": "13:07",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -97,9 +97,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:56",
+      "actual": "13:11",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
@@ -483,30 +483,12 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1478",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Montego Bay"
-    },
-    {
       "carrier": "Flair Airlines",
       "flight": "F8651",
       "expected": "11:00",
       "actual": "11:15",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -524,7 +506,7 @@
       "expected": "11:25",
       "actual": "11:25",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -931,6 +913,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD242",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air St. Pierre",
+      "flight": "PJ1122",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Saint Pierre"
     }
   ]
 }
