@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T12:15:24.641826Z",
+  "updated": "2026-12-10T12:30:20.835599Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -407,18 +407,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7707",
+      "expected": "09:07",
+      "actual": "09:07",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "07:15",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7672",
