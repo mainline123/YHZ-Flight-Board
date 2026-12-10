@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:45:16.353855Z",
+  "updated": "2026-12-10T02:00:23.213293Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "21:50",
       "actual": "21:38",
       "gate": "12",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Montreal (YHU)"
     },
     {
@@ -434,6 +434,24 @@
       "gate": "10",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC618",
+      "expected": "22:38",
+      "actual": "22:38",
+      "gate": "23",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1781",
+      "expected": "22:50",
+      "actual": "22:50",
+      "gate": "24",
+      "status": "ON TIME",
+      "from": "Punta Cana"
     }
   ],
   "departures": [
