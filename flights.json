@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:15:15.538584Z",
+  "updated": "2026-12-10T03:30:20.536812Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -79,7 +79,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:40",
+      "actual": "05:32",
       "gate": "18",
       "status": "ON TIME",
       "from": "Calgary"
@@ -207,7 +207,7 @@
       "expected": "13:01",
       "actual": "13:01",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -349,9 +349,9 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
+      "actual": "20:35",
       "gate": "2E",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -542,7 +542,7 @@
       "expected": "08:05",
       "actual": "08:05",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
@@ -684,9 +684,9 @@
       "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
-      "actual": "13:45",
+      "actual": "16:00",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
