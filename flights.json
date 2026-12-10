@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-10T14:30:21.110745Z",
+  "updated": "2026-12-10T14:45:15.304988Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7671",
-      "expected": "09:26",
-      "actual": "09:12",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC600",
-      "expected": "09:32",
-      "actual": "09:50",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8650",
@@ -34,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:22",
+      "actual": "10:27",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -71,7 +53,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "11:25",
-      "gate": "6",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Hamilton"
     },
@@ -79,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:58",
+      "actual": "12:02",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -88,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:04",
+      "actual": "11:58",
       "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -443,27 +425,36 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2505",
+      "expected": "11:22",
+      "actual": "11:22",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD241",
+      "expected": "11:34",
+      "actual": "11:34",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "11:35",
+      "actual": "11:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Hamilton"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2328",
-      "expected": "09:25",
-      "actual": "09:25",
-      "gate": "3",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2426",
-      "expected": "09:30",
-      "actual": "09:30",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Hamilton"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1942",
@@ -479,7 +470,7 @@
       "expected": "10:15",
       "actual": "10:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -541,7 +532,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:15",
-      "gate": "6",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -904,6 +895,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "London (LHR)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC663",
+      "expected": "11:25",
+      "actual": "11:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
