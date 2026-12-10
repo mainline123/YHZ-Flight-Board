@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-10T03:30:20.536812Z",
+  "updated": "2026-12-10T03:45:14.779505Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
       "carrier": "Air Canada",
-      "flight": "AC2068",
-      "expected": "22:38",
-      "actual": "22:24",
-      "gate": "22",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC618",
-      "expected": "22:38",
-      "actual": "22:38",
-      "gate": "20",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "23:50",
+      "actual": "23:44",
       "gate": "26",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Punta Cana"
     },
     {
@@ -61,16 +43,16 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:41",
+      "actual": "01:39",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "01:50",
+      "actual": "01:55",
       "gate": "24",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -260,7 +242,7 @@
       "flight": "AC7677",
       "expected": "15:21",
       "actual": "15:21",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -269,7 +251,7 @@
       "flight": "AC7690",
       "expected": "15:23",
       "actual": "15:23",
-      "gate": "2E",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -368,7 +350,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "19:55",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -721,7 +703,7 @@
       "flight": "AC7704",
       "expected": "16:00",
       "actual": "16:00",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
@@ -775,7 +757,7 @@
       "flight": "AC7691",
       "expected": "17:45",
       "actual": "17:45",
-      "gate": "2E",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
