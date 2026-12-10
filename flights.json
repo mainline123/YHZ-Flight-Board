@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T15:00:22.791357Z",
+  "updated": "2026-12-10T15:15:15.533102Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -452,18 +452,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7688",
+      "expected": "11:58",
+      "actual": "11:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2081",
+      "expected": "12:00",
+      "actual": "12:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "London (LHR)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1942",
-      "expected": "09:51",
-      "actual": "09:51",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7665",
@@ -488,7 +497,7 @@
       "expected": "10:30",
       "actual": "10:30",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montego Bay"
     },
     {
@@ -506,7 +515,7 @@
       "expected": "11:00",
       "actual": "11:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "London (LHR)"
     },
     {
