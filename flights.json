@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:15:15.842894Z",
+  "updated": "2026-12-11T12:30:28.640386Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -17,7 +17,7 @@
       "flight": "PD2426",
       "expected": "08:45",
       "actual": "09:19",
-      "gate": "3",
+      "gate": "16",
       "status": "DELAYED",
       "from": "St. John's"
     },
@@ -26,7 +26,7 @@
       "flight": "AC7707",
       "expected": "09:07",
       "actual": "09:03",
-      "gate": "2C",
+      "gate": "23",
       "status": "ON TIME",
       "from": "Goose Bay"
     },
@@ -52,7 +52,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:12",
+      "actual": "10:09",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:35",
+      "actual": "10:22",
       "gate": "16",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC604",
       "expected": "11:13",
-      "actual": "11:13",
+      "actual": "11:02",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -470,18 +470,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7707",
+      "expected": "09:07",
+      "actual": "09:07",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "07:45",
-      "gate": "6",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7672",
@@ -505,7 +505,7 @@
       "flight": "PD2426",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "3",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Hamilton"
     },
@@ -550,7 +550,7 @@
       "flight": "AC7674",
       "expected": "10:30",
       "actual": "10:30",
-      "gate": "2C",
+      "gate": "23",
       "status": "ON TIME",
       "destination": "St. John's"
     },
