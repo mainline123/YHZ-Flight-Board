@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-11T14:15:17.393944Z",
+  "updated": "2026-12-11T14:30:21.877141Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7707",
-      "expected": "09:07",
-      "actual": "09:04",
-      "gate": "23",
-      "status": "ARRIVED",
-      "from": "Goose Bay"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
       "actual": "09:41",
       "gate": "27",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -43,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:46",
+      "actual": "10:45",
       "gate": "22",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -88,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:58",
+      "actual": "12:06",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -106,7 +97,7 @@
       "carrier": "Porter",
       "flight": "PD201",
       "expected": "12:10",
-      "actual": "12:10",
+      "actual": "11:58",
       "gate": "10",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -142,9 +133,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:24",
+      "actual": "13:00",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -342,7 +333,7 @@
       "expected": "21:31",
       "actual": "21:31",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -497,6 +488,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC604",
+      "expected": "11:13",
+      "actual": "11:13",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -722,7 +722,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
