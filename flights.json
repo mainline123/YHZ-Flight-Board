@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:30:24.028189Z",
+  "updated": "2026-12-11T10:45:22.074330Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -488,7 +488,7 @@
       "expected": "06:25",
       "actual": "06:25",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
