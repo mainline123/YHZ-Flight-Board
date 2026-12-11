@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:30:21.239627Z",
+  "updated": "2026-12-11T11:45:14.175747Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Air Canada",
       "flight": "AC7201",
       "expected": "07:45",
-      "actual": "07:17",
+      "actual": "07:30",
       "gate": "16",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -464,42 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD240",
-      "expected": "06:25",
-      "actual": "06:25",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "07:18",
-      "gate": "23",
-      "status": "LATE",
-      "destination": "Calgary"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2061",
