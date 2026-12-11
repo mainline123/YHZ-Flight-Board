@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:15:17.814748Z",
+  "updated": "2026-12-11T18:30:20.906120Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -506,7 +506,7 @@
       "expected": "14:05",
       "actual": "14:05",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -958,6 +958,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "15:15",
+      "actual": "15:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
