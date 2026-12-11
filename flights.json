@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:00:23.446191Z",
+  "updated": "2026-12-11T15:15:16.946988Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "11:49",
+      "actual": "11:50",
       "gate": "28",
       "status": "ON TIME",
       "from": "London (LHR)"
@@ -115,9 +115,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:00",
+      "actual": "13:33",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
@@ -506,27 +506,36 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
-    }
-  ],
-  "departures": [
+    },
     {
       "carrier": "Air Canada",
-      "flight": "AC1942",
-      "expected": "09:51",
-      "actual": "09:51",
+      "flight": "AC7688",
+      "expected": "11:58",
+      "actual": "11:58",
       "gate": "-",
       "status": "ON TIME",
-      "destination": "St. John's"
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2081",
+      "expected": "12:00",
+      "actual": "12:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "London (LHR)"
     },
     {
       "carrier": "Porter",
-      "flight": "PD202",
-      "expected": "10:00",
-      "actual": "10:00",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
+      "flight": "PD201",
+      "expected": "12:10",
+      "actual": "12:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC7665",
@@ -569,7 +578,7 @@
       "expected": "11:00",
       "actual": "11:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "London (LHR)"
     },
     {
