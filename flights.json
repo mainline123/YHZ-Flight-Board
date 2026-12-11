@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:30:26.922910Z",
+  "updated": "2026-12-11T21:45:14.734449Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "17:39",
       "actual": "17:23",
       "gate": "12",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -488,6 +488,15 @@
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS2175",
+      "expected": "18:30",
+      "actual": "18:30",
+      "gate": "24",
+      "status": "ON TIME",
+      "from": "Cancun"
     }
   ],
   "departures": [
