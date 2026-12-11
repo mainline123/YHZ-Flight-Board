@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-11T22:45:25.252339Z",
+  "updated": "2026-12-11T23:00:22.600476Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8654",
-      "expected": "17:40",
-      "actual": "17:32",
-      "gate": "23",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC612",
@@ -70,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "20:03",
       "gate": "20",
       "status": "ON TIME",
       "from": "Deer Lake"
@@ -124,7 +115,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "21:45",
+      "actual": "21:53",
       "gate": "57",
       "status": "ON TIME",
       "from": "Orlando"
@@ -479,27 +470,18 @@
       "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2506",
-      "expected": "17:45",
-      "actual": "19:00",
-      "gate": "20",
-      "status": "DELAYED",
-      "destination": "Montreal (YHU)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7691",
-      "expected": "17:45",
-      "actual": "20:05",
-      "gate": "23",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
+      "flight": "AC7692",
+      "expected": "19:48",
+      "actual": "19:48",
+      "gate": "2C",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Flair Airlines",
       "flight": "F8655",
@@ -515,7 +497,7 @@
       "expected": "18:40",
       "actual": "18:40",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -560,7 +542,7 @@
       "expected": "20:30",
       "actual": "20:30",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
@@ -958,6 +940,15 @@
       "gate": "24",
       "status": "ON TIME",
       "destination": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD210",
+      "expected": "19:50",
+      "actual": "19:50",
+      "gate": "10",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
