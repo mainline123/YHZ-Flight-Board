@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-11T18:00:25.374180Z",
+  "updated": "2026-12-11T18:15:17.814748Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:29",
-      "gate": "20",
-      "status": "EARLY",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "13:05",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -35,7 +17,7 @@
       "flight": "PD2327",
       "expected": "14:08",
       "actual": "14:45",
-      "gate": "16",
+      "gate": "3",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
@@ -61,8 +43,8 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:23",
-      "gate": "23",
+      "actual": "15:37",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -107,7 +89,7 @@
       "flight": "PD2196",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "20",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -124,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC612",
       "expected": "17:58",
-      "actual": "18:25",
+      "actual": "18:27",
       "gate": "22",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -161,7 +143,7 @@
       "flight": "AC7692",
       "expected": "19:48",
       "actual": "19:30",
-      "gate": "20",
+      "gate": "23",
       "status": "EARLY",
       "from": "Ottawa"
     },
@@ -179,7 +161,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "19:55",
-      "gate": "18",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -188,7 +170,7 @@
       "flight": "PD2497",
       "expected": "20:21",
       "actual": "20:21",
-      "gate": "26",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -479,18 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1943",
+      "expected": "15:01",
+      "actual": "15:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1727",
-      "expected": "12:55",
-      "actual": "12:55",
-      "gate": "58",
-      "status": "LATE",
-      "destination": "Orlando"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2071",
@@ -533,7 +515,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -541,7 +523,7 @@
       "flight": "PD2494",
       "expected": "14:50",
       "actual": "15:20",
-      "gate": "16",
+      "gate": "3",
       "status": "DELAYED",
       "destination": "Ottawa"
     },
@@ -604,7 +586,7 @@
       "flight": "AC7691",
       "expected": "17:45",
       "actual": "20:05",
-      "gate": "18",
+      "gate": "23",
       "status": "DELAYED",
       "destination": "Ottawa"
     },
@@ -622,7 +604,7 @@
       "flight": "PD2496",
       "expected": "18:40",
       "actual": "18:40",
-      "gate": "20",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -667,7 +649,7 @@
       "flight": "AC7682",
       "expected": "20:30",
       "actual": "20:30",
-      "gate": "18",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -676,7 +658,7 @@
       "flight": "AC7708",
       "expected": "20:35",
       "actual": "20:35",
-      "gate": "20",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Goose Bay"
     },
@@ -685,7 +667,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "26",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     },
