@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:30:17.644132Z",
+  "updated": "2026-12-11T20:45:15.885880Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,14 +18,14 @@
       "expected": "15:58",
       "actual": "16:10",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "LATE",
       "from": "Newark"
     },
     {
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:36",
+      "actual": "18:06",
       "gate": "16",
       "status": "DELAYED",
       "from": "St. John's"
@@ -43,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:19",
+      "actual": "17:39",
       "gate": "3",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Deer Lake"
     },
     {
@@ -576,8 +576,8 @@
       "carrier": "Air Canada",
       "flight": "AC619",
       "expected": "18:55",
-      "actual": "21:20",
-      "gate": "22",
+      "actual": "21:10",
+      "gate": "24",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
@@ -955,7 +955,7 @@
       "flight": "AC7669",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "destination": "Boston"
     },
@@ -964,7 +964,7 @@
       "flight": "F8411",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Kitchener-Waterloo"
     },
@@ -973,7 +973,7 @@
       "flight": "AC2051",
       "expected": "16:50",
       "actual": "16:50",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     }
