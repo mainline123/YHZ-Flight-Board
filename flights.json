@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:00:31.481311Z",
+  "updated": "2026-12-11T19:15:15.028055Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:45",
+      "actual": "14:52",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -456,10 +456,10 @@
     {
       "carrier": "Air Canada",
       "flight": "AC1943",
-      "expected": "15:01",
-      "actual": "15:01",
+      "expected": "15:02",
+      "actual": "15:02",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -479,6 +479,33 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2046",
+      "expected": "15:55",
+      "actual": "15:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8410",
+      "expected": "15:55",
+      "actual": "15:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -948,6 +975,24 @@
       "actual": "15:15",
       "gate": "-",
       "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1945",
+      "expected": "16:01",
+      "actual": "16:01",
+      "gate": "-",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     }
   ]
