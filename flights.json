@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:45:16.090000Z",
+  "updated": "2026-12-11T17:00:22.576736Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -45,7 +45,7 @@
       "expected": "13:01",
       "actual": "12:29",
       "gate": "20",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:29",
+      "actual": "13:33",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -540,9 +540,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1122",
       "expected": "12:30",
-      "actual": "12:30",
+      "actual": "12:11",
       "gate": "7",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Saint Pierre"
     },
     {
@@ -1012,6 +1012,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Cancun"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
