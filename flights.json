@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T14:45:16.048555Z",
+  "updated": "2026-12-11T15:00:23.446191Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC662",
       "expected": "10:35",
-      "actual": "10:45",
+      "actual": "10:49",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -97,9 +97,9 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "13:01",
+      "actual": "12:30",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
