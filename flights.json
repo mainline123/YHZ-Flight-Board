@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:45:17.017850Z",
+  "updated": "2026-12-11T03:00:21.057742Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:50",
+      "actual": "22:43",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -459,6 +459,15 @@
       "expected": "22:38",
       "actual": "22:38",
       "gate": "24",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD211",
+      "expected": "23:50",
+      "actual": "23:50",
+      "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     }
