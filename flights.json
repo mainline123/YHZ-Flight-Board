@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:45:18.849521Z",
+  "updated": "2026-12-11T18:00:25.374180Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,9 +88,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:02",
+      "actual": "17:36",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
@@ -506,7 +506,7 @@
       "expected": "13:40",
       "actual": "13:40",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Deer Lake"
     },
     {
@@ -540,9 +540,9 @@
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:50",
-      "actual": "14:50",
+      "actual": "15:20",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
