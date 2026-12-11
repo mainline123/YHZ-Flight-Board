@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:15:16.139715Z",
+  "updated": "2026-12-11T04:30:17.492901Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -766,7 +766,7 @@
       "flight": "AC7678",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "2C",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -793,7 +793,7 @@
       "flight": "AC7691",
       "expected": "17:45",
       "actual": "17:45",
-      "gate": "6",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
