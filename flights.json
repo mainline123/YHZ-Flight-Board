@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-11T17:15:16.746647Z",
+  "updated": "2026-12-11T17:30:19.484733Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2068",
-      "expected": "12:13",
-      "actual": "12:13",
-      "gate": "22",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7673",
@@ -88,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:49",
       "gate": "22",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -501,24 +483,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC609",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "23",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:45",
-      "gate": "26",
-      "status": "LATE",
-      "destination": "St. John's"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD242",
       "expected": "12:30",
@@ -542,14 +506,14 @@
       "expected": "12:55",
       "actual": "12:55",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Orlando"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2071",
-      "expected": "13:20",
-      "actual": "13:20",
+      "expected": "13:21",
+      "actual": "13:21",
       "gate": "22",
       "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
@@ -568,7 +532,7 @@
       "flight": "AC7689",
       "expected": "13:45",
       "actual": "13:45",
-      "gate": "20",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -1021,6 +985,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3471",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
