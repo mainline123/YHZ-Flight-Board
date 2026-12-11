@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-11T02:15:15.104354Z",
+  "updated": "2026-12-11T02:30:17.821840Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "22:31",
-      "gate": "58",
-      "status": "DELAYED",
-      "from": "Boston"
-    },
     {
       "carrier": "Porter",
       "flight": "PD493",
@@ -473,15 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:05",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC601",
