@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:30:17.821840Z",
+  "updated": "2026-12-11T02:45:17.017850Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "21:50",
       "actual": "22:29",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YHU)"
     },
     {
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:16",
+      "actual": "22:26",
       "gate": "27",
       "status": "EARLY",
       "from": "Punta Cana"
