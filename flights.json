@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-12T19:15:14.680783Z",
+  "updated": "2026-12-12T19:21:04.167740Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "14:19",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1943",
@@ -36,7 +27,7 @@
       "expected": "15:23",
       "actual": "15:04",
       "gate": "16",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "17:09",
+      "actual": "17:02",
       "gate": "18",
       "status": "DELAYED",
       "from": "Kitchener-Waterloo"
@@ -143,7 +134,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "19:55",
-      "gate": "16",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -340,9 +331,9 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "12:41",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "London (LHR)"
     },
     {
@@ -419,24 +410,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2063",
-      "expected": "14:05",
-      "actual": "14:05",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:50",
-      "gate": "58",
-      "status": "LATE",
-      "destination": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2494",
