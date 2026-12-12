@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:15:15.261259Z",
+  "updated": "2026-12-12T18:30:18.089047Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
+      "actual": "14:19",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -407,14 +407,14 @@
       "expected": "14:05",
       "actual": "14:05",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
       "flight": "UA3471",
       "expected": "14:10",
-      "actual": "15:01",
+      "actual": "14:50",
       "gate": "58",
       "status": "DELAYED",
       "destination": "Newark"
