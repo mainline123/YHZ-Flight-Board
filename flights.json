@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:45:16.825872Z",
+  "updated": "2026-12-12T13:00:26.476044Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "08:51",
+      "actual": "08:52",
       "gate": "28",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -43,9 +43,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:29",
+      "actual": "10:30",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -225,7 +225,7 @@
       "expected": "17:03",
       "actual": "17:03",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Gander"
     },
     {
@@ -542,7 +542,7 @@
       "expected": "12:35",
       "actual": "12:35",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Gander"
     },
     {
