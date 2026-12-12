@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-12T18:30:18.089047Z",
+  "updated": "2026-12-12T18:45:15.653261Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:08",
-      "gate": "58",
-      "status": "ARRIVED",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC2046",
       "expected": "15:55",
-      "actual": "15:46",
+      "actual": "15:41",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -205,9 +196,9 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "00:10",
-      "actual": "00:10",
+      "actual": "00:35",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Cancun"
     },
     {
@@ -389,6 +380,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -398,7 +407,7 @@
       "expected": "13:45",
       "actual": "13:45",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -416,7 +425,7 @@
       "expected": "14:10",
       "actual": "14:50",
       "gate": "58",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Newark"
     },
     {
@@ -433,7 +442,7 @@
       "flight": "AC7704",
       "expected": "16:00",
       "actual": "16:00",
-      "gate": "2A",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
