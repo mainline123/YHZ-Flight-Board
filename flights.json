@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-12T21:00:23.064347Z",
+  "updated": "2026-12-12T21:15:13.638327Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2046",
-      "expected": "15:55",
-      "actual": "15:39",
-      "gate": "20",
-      "status": "EARLY",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8410",
-      "expected": "15:55",
-      "actual": "17:10",
-      "gate": "18",
-      "status": "DELAYED",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:32",
-      "gate": "57",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2428",
@@ -61,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC612",
       "expected": "17:58",
-      "actual": "18:33",
+      "actual": "18:25",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -88,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
+      "actual": "19:43",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -425,27 +398,18 @@
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC612",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "22",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:40",
-      "gate": "16",
-      "status": "DELAYED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1945",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "-",
-      "status": "ON TIME",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
