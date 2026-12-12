@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:45:15.494068Z",
+  "updated": "2026-12-12T21:00:23.064347Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC612",
       "expected": "17:58",
-      "actual": "18:38",
+      "actual": "18:33",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "19:53",
+      "actual": "19:42",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -398,6 +398,33 @@
       "gate": "2A",
       "status": "ON TIME",
       "from": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD245",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "6",
+      "status": "ON TIME",
+      "from": "Deer Lake"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8654",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "18",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -443,7 +470,7 @@
       "expected": "16:50",
       "actual": "16:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -805,6 +832,33 @@
       "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS636",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "24",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7691",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "2A",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2506",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "3",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
     }
   ]
 }
