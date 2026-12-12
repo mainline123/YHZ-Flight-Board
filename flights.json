@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:45:16.297031Z",
+  "updated": "2026-12-12T22:00:20.955489Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "17:41",
       "actual": "17:41",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -133,7 +133,7 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "00:10",
-      "actual": "00:35",
+      "actual": "00:33",
       "gate": "26",
       "status": "DELAYED",
       "from": "Cancun"
@@ -412,33 +412,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "57",
-      "status": "CANCELLED",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8411",
-      "expected": "16:40",
-      "actual": "17:45",
-      "gate": "18",
-      "status": "DELAYED",
-      "destination": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2051",
-      "expected": "16:50",
-      "actual": "16:50",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
       "actual": "17:45",
@@ -452,7 +425,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -841,6 +814,15 @@
       "gate": "6",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC619",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "22",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
