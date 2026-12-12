@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:45:23.104855Z",
+  "updated": "2026-12-12T20:00:19.669866Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,7 +36,7 @@
       "expected": "15:55",
       "actual": "15:39",
       "gate": "20",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Montreal (YUL)"
     },
     {
@@ -814,6 +814,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2051",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
