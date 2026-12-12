@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-12T01:00:19.196251Z",
+  "updated": "2026-12-12T01:15:14.755208Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "20:13",
-      "gate": "2A",
-      "status": "LATE",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2497",
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "21:50",
+      "actual": "21:47",
       "gate": "57",
       "status": "ON TIME",
       "from": "Orlando"
@@ -486,7 +477,7 @@
       "carrier": "Air Canada",
       "flight": "AC7708",
       "expected": "20:35",
-      "actual": "20:50",
+      "actual": "21:10",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Goose Bay"
