@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:30:19.018113Z",
+  "updated": "2026-12-12T10:45:20.955101Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -434,16 +434,16 @@
       "expected": "06:25",
       "actual": "06:25",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:33",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
