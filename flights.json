@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:15:23.282168Z",
+  "updated": "2026-12-12T09:30:18.547730Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:46",
+      "actual": "05:39",
       "gate": "28",
       "status": "DELAYED",
       "from": "Edmonton"
@@ -16,7 +16,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:32",
+      "actual": "05:31",
       "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
@@ -144,7 +144,7 @@
       "expected": "13:01",
       "actual": "13:01",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -407,14 +407,14 @@
       "expected": "05:00",
       "actual": "04:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC603",
       "expected": "06:00",
-      "actual": "06:00",
+      "actual": "05:50",
       "gate": "23",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -432,7 +432,7 @@
       "carrier": "Air Canada",
       "flight": "AC2047",
       "expected": "06:05",
-      "actual": "06:05",
+      "actual": "05:55",
       "gate": "24",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
@@ -513,9 +513,9 @@
       "carrier": "Air Canada",
       "flight": "AC7672",
       "expected": "08:05",
-      "actual": "08:05",
+      "actual": "09:50",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -832,6 +832,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2490",
+      "expected": "06:20",
+      "actual": "06:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
