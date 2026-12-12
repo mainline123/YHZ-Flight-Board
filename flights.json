@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-12T22:00:20.955489Z",
+  "updated": "2026-12-12T22:15:15.809049Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2428",
-      "expected": "17:02",
-      "actual": "17:02",
-      "gate": "6",
-      "status": "CANCELLED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7695",
-      "expected": "17:03",
-      "actual": "17:03",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "from": "Gander"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2493",
@@ -43,7 +25,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:29",
+      "actual": "18:22",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
@@ -407,6 +389,15 @@
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD209",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "10",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -416,7 +407,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
