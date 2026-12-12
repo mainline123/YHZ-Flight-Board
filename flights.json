@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-12T02:00:20.820326Z",
+  "updated": "2026-12-12T02:15:23.598943Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "22:25",
-      "gate": "58",
-      "status": "DELAYED",
-      "from": "Boston"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS980",
@@ -88,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:05",
-      "actual": "00:01",
+      "actual": "00:56",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -106,7 +97,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "02:03",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -455,15 +446,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:55",
-      "gate": "3",
-      "status": "DELAYED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8653",
