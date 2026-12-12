@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T14:45:21.110713Z",
+  "updated": "2026-12-12T15:00:24.269556Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -425,6 +425,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS71",
+      "expected": "11:45",
+      "actual": "11:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
