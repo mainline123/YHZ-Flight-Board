@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:45:15.886031Z",
+  "updated": "2026-12-12T18:00:21.143333Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,9 +88,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:33",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -133,7 +133,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "18:30",
-      "actual": "18:31",
+      "actual": "18:24",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
@@ -412,20 +412,11 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2C",
-      "status": "CANCELLED",
-      "destination": "Gander"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC1896",
       "expected": "12:55",
       "actual": "13:15",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Cancun"
     },
     {
@@ -450,9 +441,9 @@
       "carrier": "United Airlines",
       "flight": "UA3471",
       "expected": "14:10",
-      "actual": "14:10",
+      "actual": "15:01",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Newark"
     },
     {
@@ -823,6 +814,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
