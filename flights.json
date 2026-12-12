@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-12T06:45:15.040966Z",
+  "updated": "2026-12-12T07:00:26.275435Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1944",
-      "expected": "01:38",
-      "actual": "01:38",
-      "gate": "-",
-      "status": "ON TIME",
-      "from": "Ottawa"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS800",
