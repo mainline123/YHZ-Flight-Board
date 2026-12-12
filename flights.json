@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:15:17.160965Z",
+  "updated": "2026-12-12T03:30:18.343392Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -26,8 +26,8 @@
       "flight": "PD2499",
       "expected": "23:51",
       "actual": "02:51",
-      "gate": "3",
-      "status": "EARLY",
+      "gate": "6",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -416,18 +416,18 @@
       "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1897",
+      "expected": "00:10",
+      "actual": "00:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Cancun"
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8653",
-      "expected": "22:05",
-      "actual": "22:05",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2067",
@@ -550,7 +550,7 @@
       "flight": "PD2328",
       "expected": "09:25",
       "actual": "09:25",
-      "gate": "3",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -559,7 +559,7 @@
       "flight": "PD2426",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Hamilton"
     },
