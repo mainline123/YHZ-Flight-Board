@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-13T18:00:20.712855Z",
+  "updated": "2026-12-13T18:15:19.040507Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "12:51",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -461,7 +452,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
