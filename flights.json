@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T14:15:17.542792Z",
+  "updated": "2026-12-13T14:30:19.416711Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -79,9 +79,9 @@
       "carrier": "Air Transat",
       "flight": "TS71",
       "expected": "11:45",
-      "actual": "11:45",
+      "actual": "11:17",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montreal (YUL)"
     },
     {
@@ -124,9 +124,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:24",
+      "actual": "13:01",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -279,7 +279,7 @@
       "expected": "21:09",
       "actual": "21:09",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Boston"
     },
     {
@@ -434,6 +434,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2056",
+      "expected": "11:13",
+      "actual": "11:13",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2505",
+      "expected": "11:22",
+      "actual": "11:22",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
@@ -461,7 +479,7 @@
       "expected": "10:00",
       "actual": "10:00",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -895,6 +913,15 @@
       "gate": "26",
       "status": "ON TIME",
       "destination": "London (LHR)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8245",
+      "expected": "11:15",
+      "actual": "11:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
