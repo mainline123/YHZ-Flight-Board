@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:45:16.007141Z",
+  "updated": "2026-12-13T19:00:21.069010Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:02",
+      "actual": "14:55",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -43,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "16:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Newark"
     },
     {
@@ -80,7 +80,7 @@
       "flight": "PD2196",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "6",
+      "gate": "16",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -420,24 +420,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "13:40",
-      "actual": "13:40",
-      "gate": "3",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "13:45",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:05",
@@ -541,7 +523,7 @@
       "flight": "PD2496",
       "expected": "18:40",
       "actual": "18:40",
-      "gate": "6",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
