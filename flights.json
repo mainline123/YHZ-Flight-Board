@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:00:23.273952Z",
+  "updated": "2026-12-13T16:15:14.852695Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "11:22",
       "actual": "11:48",
       "gate": "6",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Montreal (YHU)"
     },
     {
@@ -461,27 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC2080",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "London (LHR)"
-    },
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -812,7 +803,7 @@
       "expected": "09:30",
       "actual": "09:30",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Hamilton"
     },
     {
@@ -922,6 +913,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1727",
+      "expected": "12:55",
+      "actual": "12:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
     }
   ]
 }
