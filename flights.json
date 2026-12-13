@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-13T16:30:19.709773Z",
+  "updated": "2026-12-13T16:45:14.319016Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "11:48",
-      "gate": "6",
-      "status": "LATE",
-      "from": "Montreal (YHU)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD241",
-      "expected": "11:34",
-      "actual": "12:06",
-      "gate": "12",
-      "status": "LATE",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2427",
@@ -52,18 +34,18 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:26",
+      "actual": "12:30",
       "gate": "26",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "London (LHR)"
     },
     {
       "carrier": "Porter",
       "flight": "PD201",
       "expected": "12:10",
-      "actual": "12:26",
+      "actual": "12:27",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -461,25 +443,25 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "11:25",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC609",
       "expected": "12:10",
-      "actual": "12:10",
+      "actual": "12:40",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
