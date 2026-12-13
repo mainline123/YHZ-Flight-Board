@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:15:17.093640Z",
+  "updated": "2026-12-13T00:30:18.329282Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -398,6 +398,15 @@
       "gate": "6",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7668",
+      "expected": "21:09",
+      "actual": "21:09",
+      "gate": "57",
+      "status": "ON TIME",
+      "from": "Boston"
     }
   ],
   "departures": [
