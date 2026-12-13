@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:15:22.185739Z",
+  "updated": "2026-12-13T01:30:18.068575Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -416,7 +416,7 @@
       "expected": "21:05",
       "actual": "21:05",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
