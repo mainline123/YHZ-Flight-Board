@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:30:17.408519Z",
+  "updated": "2026-12-13T21:45:20.777888Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "17:02",
       "actual": "17:25",
       "gate": "3",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -34,9 +34,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:12",
+      "actual": "17:39",
       "gate": "16",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Deer Lake"
     },
     {
@@ -479,7 +479,7 @@
       "expected": "17:40",
       "actual": "17:40",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Punta Cana"
     },
     {
@@ -667,8 +667,8 @@
       "flight": "PD2426",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "-",
-      "status": "EARLY",
+      "gate": "6",
+      "status": "ON TIME",
       "destination": "Hamilton"
     },
     {
@@ -886,6 +886,15 @@
       "gate": "6",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8655",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
