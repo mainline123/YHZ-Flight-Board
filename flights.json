@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-13T10:45:13.950942Z",
+  "updated": "2026-12-13T11:00:21.810884Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS670",
-      "expected": "05:40",
-      "actual": "05:58",
-      "gate": "28",
-      "status": "LATE",
-      "from": "Calgary"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2426",
@@ -71,7 +62,7 @@
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:47",
-      "gate": "3",
+      "gate": "6",
       "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
@@ -89,7 +80,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "11:35",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Hamilton"
     },
@@ -393,20 +384,20 @@
   ],
   "departures": [
     {
-      "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "05:52",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "06:00",
       "actual": "05:55",
       "gate": "24",
+      "status": "DEPARTED",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS801",
+      "expected": "06:00",
+      "actual": "05:52",
+      "gate": "18",
       "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
