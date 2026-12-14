@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:15:18.005378Z",
+  "updated": "2026-12-14T22:30:20.363717Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "20:03",
+      "actual": "20:02",
       "gate": "18",
       "status": "DELAYED",
       "from": "Kitchener-Waterloo"
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "19:58",
+      "actual": "19:46",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,9 +88,9 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "19:34",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Deer Lake"
     },
     {
@@ -133,9 +133,9 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "21:44",
+      "actual": "22:00",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Orlando"
     },
     {
@@ -515,7 +515,7 @@
       "expected": "18:25",
       "actual": "18:25",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
