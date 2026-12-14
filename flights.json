@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:00:27.331542Z",
+  "updated": "2026-12-14T08:15:17.060687Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -425,6 +425,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS576",
+      "expected": "05:05",
+      "actual": "05:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Edmonton"
     }
   ],
   "departures": [
@@ -432,7 +441,7 @@
       "carrier": "Air Canada",
       "flight": "AC2057",
       "expected": "05:00",
-      "actual": "05:00",
+      "actual": "04:55",
       "gate": "22",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -830,6 +839,15 @@
       "expected": "22:05",
       "actual": "22:05",
       "gate": "18",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2057",
+      "expected": "05:00",
+      "actual": "05:00",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     }
