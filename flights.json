@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:15:14.180091Z",
+  "updated": "2026-12-14T23:30:20.831305Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8408",
       "expected": "19:40",
-      "actual": "20:02",
+      "actual": "20:03",
       "gate": "18",
       "status": "DELAYED",
       "from": "Kitchener-Waterloo"
@@ -70,7 +70,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "21:20",
+      "actual": "21:09",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "22:00",
+      "actual": "22:12",
       "gate": "56",
       "status": "DELAYED",
       "from": "Orlando"
@@ -324,7 +324,7 @@
       "expected": "13:03",
       "actual": "13:03",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -470,6 +470,15 @@
       "gate": "2A",
       "status": "ON TIME",
       "from": "Deer Lake"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2497",
+      "expected": "20:21",
+      "actual": "20:21",
+      "gate": "6",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -821,7 +830,7 @@
       "expected": "14:05",
       "actual": "14:05",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
     },
     {
