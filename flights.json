@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:00:38.896336Z",
+  "updated": "2026-12-14T13:15:19.563116Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "09:07",
       "actual": "08:48",
       "gate": "28",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Goose Bay"
     },
     {
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:22",
+      "actual": "11:42",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -473,15 +473,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Transat",
-      "flight": "TS634",
-      "expected": "08:00",
-      "actual": "08:00",
-      "gate": "24",
-      "status": "EARLY",
-      "destination": "Punta Cana"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2328",
@@ -913,6 +904,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
