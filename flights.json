@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:45:22.935725Z",
+  "updated": "2026-12-14T06:00:23.257663Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Transat",
       "flight": "TS637",
       "expected": "03:30",
-      "actual": "02:44",
+      "actual": "02:42",
       "gate": "24",
       "status": "EARLY",
       "from": "Punta Cana"
