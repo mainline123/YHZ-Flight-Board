@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:15:25.466239Z",
+  "updated": "2026-12-14T12:30:19.459799Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,16 +52,16 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "09:59",
+      "actual": "10:01",
       "gate": "20",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "10:37",
-      "actual": "11:22",
+      "actual": "11:15",
       "gate": "23",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:13",
+      "actual": "11:07",
       "gate": "24",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -446,15 +446,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "07:15",
-      "gate": "27",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Transat",
       "flight": "TS634",
