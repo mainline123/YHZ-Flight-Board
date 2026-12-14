@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-14T00:45:15.288089Z",
+  "updated": "2026-12-14T01:00:30.019888Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7692",
-      "expected": "19:48",
-      "actual": "19:40",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2062",
-      "expected": "19:53",
-      "actual": "19:53",
-      "gate": "23",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7705",
@@ -196,9 +178,9 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "10:37",
-      "actual": "10:37",
+      "actual": "11:22",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -308,6 +290,15 @@
       "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7203",
+      "expected": "15:45",
+      "actual": "15:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
@@ -461,6 +452,24 @@
       "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1726",
+      "expected": "21:44",
+      "actual": "21:44",
+      "gate": "56",
+      "status": "ON TIME",
+      "from": "Orlando"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD493",
+      "expected": "21:50",
+      "actual": "21:50",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
@@ -666,9 +675,9 @@
       "carrier": "Air Canada",
       "flight": "AC8245",
       "expected": "11:15",
-      "actual": "11:15",
+      "actual": "12:00",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YUL)"
     },
     {
