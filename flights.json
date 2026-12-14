@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-14T17:15:27.022735Z",
+  "updated": "2026-12-14T17:30:19.586039Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:10",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2058",
@@ -27,7 +18,7 @@
       "expected": "13:24",
       "actual": "13:09",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -43,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:06",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -470,27 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2067",
-      "expected": "12:10",
-      "actual": "12:50",
-      "gate": "24",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "12:15",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Porter",
       "flight": "PD242",
@@ -524,7 +506,7 @@
       "expected": "12:40",
       "actual": "13:25",
       "gate": "2A",
-      "status": "DEPARTED",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
