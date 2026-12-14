@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:45:15.368274Z",
+  "updated": "2026-12-14T08:00:27.331542Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -133,9 +133,9 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "11:38",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "London (LHR)"
     },
     {
