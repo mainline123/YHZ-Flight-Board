@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:45:23.566171Z",
+  "updated": "2026-12-14T20:00:23.977513Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:41",
+      "actual": "15:51",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -79,9 +79,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:29",
+      "actual": "17:25",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -482,15 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "14:50",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7704",
@@ -913,6 +904,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
