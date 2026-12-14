@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-14T07:00:22.682149Z",
+  "updated": "2026-12-14T07:15:22.283175Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2064",
-      "expected": "01:58",
-      "actual": "01:50",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Transat",
       "flight": "TS637",
