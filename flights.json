@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-14T20:30:20.444624Z",
+  "updated": "2026-12-14T20:45:15.350847Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7677",
-      "expected": "15:21",
-      "actual": "15:06",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7690",
-      "expected": "15:23",
-      "actual": "14:59",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7203",
@@ -63,7 +45,7 @@
       "expected": "17:39",
       "actual": "17:39",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Deer Lake"
     },
     {
@@ -79,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8654",
       "expected": "17:40",
-      "actual": "17:31",
+      "actual": "17:29",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "18:00",
+      "actual": "18:07",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -97,9 +79,9 @@
       "carrier": "Air Transat",
       "flight": "TS635",
       "expected": "18:00",
-      "actual": "18:08",
+      "actual": "17:23",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Punta Cana"
     },
     {
@@ -297,7 +279,7 @@
       "expected": "09:26",
       "actual": "09:26",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -313,9 +295,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1821",
       "expected": "09:30",
-      "actual": "09:30",
+      "actual": "09:31",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Saint Pierre"
     },
     {
@@ -482,6 +464,15 @@
     },
     {
       "carrier": "Porter",
+      "flight": "PD1196",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
+    },
+    {
+      "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
@@ -497,6 +488,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD245",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -560,7 +560,7 @@
       "expected": "18:40",
       "actual": "18:40",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
@@ -792,9 +792,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1822",
       "expected": "10:30",
-      "actual": "10:30",
+      "actual": "10:31",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Saint Pierre"
     },
     {
