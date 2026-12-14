@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-14T22:45:16.124126Z",
+  "updated": "2026-12-14T23:00:22.386517Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2196",
-      "expected": "17:39",
-      "actual": "17:39",
-      "gate": "3",
-      "status": "CANCELLED",
-      "from": "Deer Lake"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD245",
-      "expected": "17:39",
-      "actual": "17:25",
-      "gate": "10",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8654",
-      "expected": "17:40",
-      "actual": "17:29",
-      "gate": "18",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2060",
@@ -488,27 +461,18 @@
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2506",
-      "expected": "17:45",
-      "actual": "17:45",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Montreal (YHU)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7691",
-      "expected": "17:45",
-      "actual": "18:05",
-      "gate": "6",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
+      "flight": "AC7692",
+      "expected": "19:48",
+      "actual": "19:48",
+      "gate": "2C",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Flair Airlines",
       "flight": "F8655",
@@ -958,6 +922,15 @@
       "gate": "24",
       "status": "ON TIME",
       "destination": "Bermuda"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD210",
+      "expected": "19:50",
+      "actual": "19:50",
+      "gate": "10",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
