@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:00:30.005894Z",
+  "updated": "2026-12-15T13:15:16.967259Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -877,6 +877,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "16",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
