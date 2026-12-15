@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T19:15:16.170968Z",
+  "updated": "2026-12-15T19:30:20.433393Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "17:06",
-      "gate": "10",
-      "status": "CANCELLED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8650",
@@ -34,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:20",
+      "actual": "15:19",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "16:15",
+      "actual": "16:06",
       "gate": "18",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -70,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD1196",
       "expected": "16:00",
-      "actual": "16:30",
+      "actual": "16:26",
       "gate": "6",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -88,9 +79,9 @@
       "carrier": "Air Canada",
       "flight": "AC2416",
       "expected": "16:55",
-      "actual": "16:48",
+      "actual": "17:18",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -488,36 +479,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS668",
+      "expected": "16:20",
+      "actual": "16:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Calgary"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2063",
-      "expected": "14:05",
-      "actual": "17:05",
-      "gate": "16",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC613",
-      "expected": "14:05",
-      "actual": "14:05",
-      "gate": "20",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:10",
-      "gate": "57",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2494",
@@ -724,6 +697,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7201",
+      "expected": "06:45",
+      "actual": "06:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7657",
+      "expected": "06:45",
+      "actual": "06:45",
+      "gate": "-",
+      "status": "CANCELLED",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7657",
+      "expected": "06:45",
+      "actual": "06:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     },
     {
       "carrier": "Air Canada",
