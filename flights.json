@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:30:18.989378Z",
+  "updated": "2026-12-15T00:45:16.661240Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "22:43",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -479,6 +479,24 @@
       "gate": "57",
       "status": "ON TIME",
       "from": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC668",
+      "expected": "21:25",
+      "actual": "22:55",
+      "gate": "20",
+      "status": "DELAYED",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "2C",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -495,9 +513,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8409",
       "expected": "20:25",
-      "actual": "20:25",
+      "actual": "20:40",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Kitchener-Waterloo"
     },
     {
