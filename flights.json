@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:30:20.433393Z",
+  "updated": "2026-12-15T19:45:26.245510Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:15",
+      "actual": "15:23",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7172",
       "expected": "16:40",
-      "actual": "16:40",
+      "actual": "16:47",
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -551,7 +551,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
@@ -949,6 +949,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
