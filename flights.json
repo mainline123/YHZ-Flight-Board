@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T02:15:15.636597Z",
+  "updated": "2026-12-15T02:30:26.244600Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "20:51",
-      "gate": "57",
-      "status": "ARRIVED",
-      "from": "Boston"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8652",
@@ -34,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "21:44",
-      "actual": "22:12",
+      "actual": "22:23",
       "gate": "56",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Orlando"
     },
     {
@@ -115,7 +106,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:40",
+      "actual": "05:32",
       "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
