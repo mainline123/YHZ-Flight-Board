@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:00:24.676256Z",
+  "updated": "2026-12-15T09:15:17.528890Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -425,7 +425,7 @@
       "expected": "05:00",
       "actual": "04:50",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -441,7 +441,7 @@
       "carrier": "Air Canada",
       "flight": "AC2059",
       "expected": "06:00",
-      "actual": "06:00",
+      "actual": "05:50",
       "gate": "23",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -839,6 +839,24 @@
       "expected": "05:10",
       "actual": "05:10",
       "gate": "20",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2059",
+      "expected": "06:00",
+      "actual": "06:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2047",
+      "expected": "06:05",
+      "actual": "06:05",
+      "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     }
