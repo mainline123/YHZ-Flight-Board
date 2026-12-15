@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-15T21:45:16.510170Z",
+  "updated": "2026-12-15T22:00:22.346960Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7172",
-      "expected": "16:40",
-      "actual": "17:01",
-      "gate": "23",
-      "status": "LATE",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2416",
       "expected": "16:55",
       "actual": "17:16",
       "gate": "28",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -27,7 +18,7 @@
       "expected": "17:02",
       "actual": "17:28",
       "gate": "6",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "19:41",
+      "actual": "19:29",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -449,7 +440,7 @@
       "flight": "PD2196",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -458,7 +449,7 @@
       "flight": "PD245",
       "expected": "17:39",
       "actual": "17:39",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -473,24 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "17:00",
-      "gate": "57",
-      "status": "DELAYED",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7678",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "2A",
-      "status": "LATE",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC8243",
@@ -967,6 +940,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2496",
+      "expected": "18:40",
+      "actual": "18:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2065",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
