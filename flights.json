@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T16:15:16.429079Z",
+  "updated": "2026-12-15T16:30:24.361851Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2056",
-      "expected": "11:13",
-      "actual": "15:13",
-      "gate": "22",
-      "status": "DELAYED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2505",
@@ -342,7 +333,7 @@
       "expected": "00:10",
       "actual": "00:10",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Cancun"
     },
     {
@@ -578,7 +569,7 @@
       "expected": "12:55",
       "actual": "13:10",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "CANCELLED",
       "destination": "Cancun"
     },
     {
