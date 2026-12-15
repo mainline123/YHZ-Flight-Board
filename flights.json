@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-15T18:00:24.807135Z",
+  "updated": "2026-12-15T18:15:18.708507Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "16:13",
-      "gate": "16",
-      "status": "DELAYED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC610",
-      "expected": "13:03",
-      "actual": "13:03",
-      "gate": "20",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -484,20 +466,11 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC1896",
-      "expected": "12:55",
-      "actual": "13:10",
-      "gate": "24",
-      "status": "CANCELLED",
-      "destination": "Cancun"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
-      "actual": "13:45",
+      "actual": "14:05",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
