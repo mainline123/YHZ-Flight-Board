@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:15:18.708507Z",
+  "updated": "2026-12-15T18:30:20.666394Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2416",
       "expected": "16:55",
-      "actual": "16:58",
+      "actual": "16:48",
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -497,7 +497,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
