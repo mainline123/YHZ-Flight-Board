@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:30:21.863847Z",
+  "updated": "2026-12-15T11:45:22.105943Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -402,42 +402,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD240",
-      "expected": "06:25",
-      "actual": "06:25",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "06:44",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Calgary"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2061",
       "expected": "07:00",
@@ -452,7 +416,7 @@
       "expected": "07:15",
       "actual": "07:15",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
