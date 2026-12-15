@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T18:30:20.666394Z",
+  "updated": "2026-12-15T18:45:18.515642Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:03",
-      "gate": "57",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -133,7 +124,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "19:28",
+      "actual": "19:21",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -461,6 +452,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
@@ -470,7 +479,7 @@
       "expected": "13:45",
       "actual": "14:05",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Ottawa"
     },
     {
