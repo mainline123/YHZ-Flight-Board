@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-15T16:45:15.892856Z",
+  "updated": "2026-12-15T17:00:24.107433Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:35",
-      "actual": "11:35",
-      "gate": "23",
-      "status": "ARRIVED",
-      "from": "Hamilton"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD241",
-      "expected": "11:40",
-      "actual": "14:15",
-      "gate": "12",
-      "status": "CANCELLED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -88,9 +70,9 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
-      "gate": "12",
-      "status": "ON TIME",
+      "actual": "17:06",
+      "gate": "10",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -116,7 +98,7 @@
       "flight": "AC7677",
       "expected": "15:21",
       "actual": "15:21",
-      "gate": "2A",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -158,9 +140,18 @@
     },
     {
       "carrier": "Air Canada",
+      "flight": "AC7172",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
       "flight": "AC2416",
       "expected": "16:55",
-      "actual": "16:55",
+      "actual": "16:58",
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -180,7 +171,7 @@
       "expected": "17:03",
       "actual": "17:03",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Gander"
     },
     {
@@ -703,7 +694,7 @@
       "flight": "PD210",
       "expected": "19:50",
       "actual": "19:50",
-      "gate": "10",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -985,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
