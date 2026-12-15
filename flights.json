@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T10:45:16.193911Z",
+  "updated": "2026-12-15T11:00:35.077790Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS670",
-      "expected": "05:40",
-      "actual": "05:30",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Calgary"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2426",
@@ -41,19 +32,19 @@
     },
     {
       "carrier": "Air St. Pierre",
-      "flight": "PJ1821",
+      "flight": "PJ1221",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "-",
+      "gate": "7",
       "status": "ON TIME",
       "from": "Saint Pierre"
     },
     {
       "carrier": "Air St. Pierre",
-      "flight": "PJ1221",
-      "expected": "09:31",
-      "actual": "09:31",
-      "gate": "7",
+      "flight": "PJ1821",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Saint Pierre"
     },
@@ -459,9 +450,9 @@
       "carrier": "WestJet",
       "flight": "WS671",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:44",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Calgary"
     },
     {
@@ -556,19 +547,19 @@
     },
     {
       "carrier": "Air St. Pierre",
-      "flight": "PJ1822",
+      "flight": "PJ1222",
       "expected": "10:30",
       "actual": "10:30",
-      "gate": "-",
+      "gate": "7",
       "status": "ON TIME",
       "destination": "Saint Pierre"
     },
     {
       "carrier": "Air St. Pierre",
-      "flight": "PJ1222",
-      "expected": "10:31",
-      "actual": "10:31",
-      "gate": "7",
+      "flight": "PJ1822",
+      "expected": "10:30",
+      "actual": "10:30",
+      "gate": "-",
       "status": "ON TIME",
       "destination": "Saint Pierre"
     },
