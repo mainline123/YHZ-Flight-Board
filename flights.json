@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-15T00:45:16.661240Z",
+  "updated": "2026-12-15T01:00:21.733505Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8408",
-      "expected": "19:40",
-      "actual": "20:01",
-      "gate": "18",
-      "status": "LATE",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7692",
-      "expected": "19:48",
-      "actual": "20:00",
-      "gate": "2A",
-      "status": "LATE",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2062",
-      "expected": "19:53",
-      "actual": "19:44",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7705",
@@ -52,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "20:48",
+      "actual": "20:51",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Boston"
     },
     {
@@ -88,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "21:40",
       "gate": "12",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
@@ -97,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:43",
+      "actual": "22:44",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -497,18 +470,18 @@
       "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD493",
+      "expected": "21:50",
+      "actual": "21:50",
+      "gate": "10",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD210",
-      "expected": "19:50",
-      "actual": "19:50",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8409",
@@ -524,7 +497,7 @@
       "expected": "20:30",
       "actual": "20:30",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -533,7 +506,7 @@
       "expected": "20:35",
       "actual": "20:35",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Goose Bay"
     },
     {
