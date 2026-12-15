@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:30:20.353191Z",
+  "updated": "2026-12-15T15:45:18.657031Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,10 +34,19 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:35",
-      "actual": "11:20",
+      "actual": "11:35",
       "gate": "23",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD241",
+      "expected": "11:40",
+      "actual": "11:40",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
@@ -97,9 +106,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:46",
+      "actual": "13:14",
       "gate": "57",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
@@ -110,15 +119,6 @@
       "gate": "12",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD241",
-      "expected": "14:15",
-      "actual": "11:35",
-      "gate": "12",
-      "status": "EARLY",
-      "from": "Ottawa"
     },
     {
       "carrier": "Flair Airlines",
@@ -133,7 +133,7 @@
       "carrier": "Air Canada",
       "flight": "AC2081",
       "expected": "15:16",
-      "actual": "15:16",
+      "actual": "15:30",
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -518,42 +518,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2031",
-      "expected": "10:30",
-      "actual": "12:00",
-      "gate": "18",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1222",
-      "expected": "10:30",
-      "actual": "10:27",
-      "gate": "7",
-      "status": "DEPARTED",
-      "destination": "Saint Pierre"
-    },
-    {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1822",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "-",
-      "status": "ON TIME",
-      "destination": "Saint Pierre"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8651",
@@ -994,6 +958,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air St. Pierre",
+      "flight": "PJ1122",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Saint Pierre"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD242",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7696",
+      "expected": "12:35",
+      "actual": "12:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
