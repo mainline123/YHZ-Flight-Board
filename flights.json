@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-15T16:30:24.361851Z",
+  "updated": "2026-12-15T16:45:15.892856Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "11:22",
-      "gate": "6",
-      "status": "ARRIVED",
-      "from": "Montreal (YHU)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2427",
@@ -27,7 +18,7 @@
       "expected": "11:40",
       "actual": "14:15",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "CANCELLED",
       "from": "Ottawa"
     },
     {
@@ -70,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "15:08",
+      "actual": "16:13",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -515,18 +506,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC663",
-      "expected": "11:25",
-      "actual": "11:25",
-      "gate": "20",
-      "status": "CANCELLED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2067",
@@ -542,7 +533,7 @@
       "expected": "12:15",
       "actual": "12:15",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -551,7 +542,7 @@
       "expected": "12:30",
       "actual": "12:30",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
@@ -560,7 +551,7 @@
       "expected": "12:35",
       "actual": "12:35",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Gander"
     },
     {
@@ -585,7 +576,7 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:05",
-      "actual": "16:00",
+      "actual": "17:05",
       "gate": "16",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
@@ -985,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2195",
+      "expected": "13:40",
+      "actual": "13:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
     }
   ]
 }
