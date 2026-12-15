@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:00:27.976013Z",
+  "updated": "2026-12-15T16:15:16.429079Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -97,7 +97,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:09",
+      "actual": "13:03",
       "gate": "57",
       "status": "EARLY",
       "from": "Newark"
@@ -506,27 +506,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "16",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC2080",
-      "expected": "11:00",
-      "actual": "12:30",
-      "gate": "26",
-      "status": "DELAYED",
-      "destination": "London (LHR)"
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -985,6 +985,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1780",
+      "expected": "13:05",
+      "actual": "13:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
     }
   ]
 }
