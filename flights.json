@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:00:35.077790Z",
+  "updated": "2026-12-15T11:15:23.467191Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:45",
+      "actual": "08:33",
       "gate": "12",
       "status": "ON TIME",
       "from": "St. John's"
@@ -402,24 +402,6 @@
   ],
   "departures": [
     {
-      "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "05:58",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2059",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2047",
       "expected": "06:05",
@@ -457,15 +439,6 @@
     },
     {
       "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:30",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
       "actual": "06:30",
@@ -474,12 +447,21 @@
       "destination": "Montreal (YHU)"
     },
     {
+      "carrier": "Porter",
+      "flight": "PD200",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "16",
+      "status": "DEPARTED",
+      "destination": "Toronto (YYZ)"
+    },
+    {
       "carrier": "Air Canada",
       "flight": "AC2061",
       "expected": "07:00",
       "actual": "06:50",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -886,6 +868,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7672",
+      "expected": "08:05",
+      "actual": "08:05",
+      "gate": "2C",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
