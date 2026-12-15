@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:30:19.022822Z",
+  "updated": "2026-12-15T17:45:24.919656Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,7 +36,7 @@
       "expected": "14:08",
       "actual": "17:06",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -54,7 +54,7 @@
       "expected": "15:16",
       "actual": "15:30",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "16:14",
+      "actual": "16:04",
       "gate": "18",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -482,24 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "12",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "destination": "Gander"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1896",
