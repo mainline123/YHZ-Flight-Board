@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-15T21:00:32.129919Z",
+  "updated": "2026-12-15T21:15:17.493950Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "15:58",
-      "gate": "58",
-      "status": "CANCELLED",
-      "from": "Newark"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD1196",
-      "expected": "16:00",
-      "actual": "16:38",
-      "gate": "12",
-      "status": "LATE",
-      "from": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7172",
       "expected": "16:40",
-      "actual": "17:00",
+      "actual": "17:01",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -115,9 +97,9 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "20:25",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Deer Lake"
     },
     {
@@ -479,18 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:20",
-      "gate": "6",
-      "status": "DELAYED",
-      "destination": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
@@ -585,9 +567,9 @@
       "carrier": "Air Canada",
       "flight": "AC7682",
       "expected": "20:30",
-      "actual": "20:30",
+      "actual": "21:00",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
