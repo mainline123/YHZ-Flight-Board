@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:30:30.201895Z",
+  "updated": "2026-12-15T01:45:20.741969Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -88,7 +88,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "01:42",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -464,24 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8409",
-      "expected": "20:25",
-      "actual": "20:25",
-      "gate": "18",
-      "status": "LATE",
-      "destination": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7682",
-      "expected": "20:30",
-      "actual": "20:30",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7708",
