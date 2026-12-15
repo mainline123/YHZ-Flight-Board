@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:30:24.269206Z",
+  "updated": "2026-12-15T21:45:16.510170Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:02",
+      "actual": "17:28",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -45,7 +45,7 @@
       "expected": "17:39",
       "actual": "17:25",
       "gate": "18",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -488,7 +488,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "St. John's"
     },
     {
