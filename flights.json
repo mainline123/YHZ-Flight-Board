@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:45:24.715731Z",
+  "updated": "2026-12-15T15:00:24.832547Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -26,7 +26,7 @@
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:22",
-      "gate": "3",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
     },
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "14:13",
+      "actual": "15:08",
       "gate": "18",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -126,7 +126,7 @@
       "expected": "15:15",
       "actual": "15:15",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -205,9 +205,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "19:28",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -477,7 +477,7 @@
       "carrier": "Air Canada",
       "flight": "AC7665",
       "expected": "10:15",
-      "actual": "10:40",
+      "actual": "10:55",
       "gate": "57",
       "status": "DELAYED",
       "destination": "Newark"
@@ -603,9 +603,9 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:05",
-      "actual": "14:05",
+      "actual": "16:00",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
