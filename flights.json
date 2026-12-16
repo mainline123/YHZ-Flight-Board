@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:45:20.109542Z",
+  "updated": "2026-12-16T20:00:25.806974Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:38",
+      "actual": "15:43",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "19:13",
+      "actual": "19:58",
       "gate": "3",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -214,7 +214,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "00:45",
+      "actual": "01:15",
       "gate": "26",
       "status": "DELAYED",
       "from": "Punta Cana"
@@ -234,7 +234,7 @@
       "expected": "23:51",
       "actual": "23:51",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Ottawa"
     },
     {
@@ -501,15 +501,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "19:40",
-      "gate": "3",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7704",
       "expected": "16:00",
@@ -578,7 +569,7 @@
       "expected": "18:40",
       "actual": "18:40",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Ottawa"
     },
     {
@@ -976,6 +967,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8411",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8243",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
