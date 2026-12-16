@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:30:18.747850Z",
+  "updated": "2026-12-16T00:45:14.879226Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "19:55",
       "actual": "20:24",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Deer Lake"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "22:07",
+      "actual": "22:22",
       "gate": "10",
       "status": "DELAYED",
       "from": "Montreal (YHU)"
@@ -479,6 +479,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2048",
+      "expected": "21:25",
+      "actual": "21:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
