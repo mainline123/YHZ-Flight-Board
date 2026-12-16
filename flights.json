@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:45:26.862026Z",
+  "updated": "2026-12-16T12:00:26.219455Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -479,45 +479,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2426",
+      "expected": "08:45",
+      "actual": "08:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7659",
-      "expected": "06:45",
-      "actual": "06:45",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7657",
-      "expected": "06:45",
-      "actual": "06:45",
-      "gate": "-",
-      "status": "CANCELLED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7657",
-      "expected": "06:45",
-      "actual": "06:45",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7201",
-      "expected": "06:46",
-      "actual": "06:46",
-      "gate": "-",
-      "status": "ON TIME",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2061",
