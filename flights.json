@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:15:18.422785Z",
+  "updated": "2026-12-16T09:30:17.758640Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -151,9 +151,9 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "12:30",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -513,7 +513,7 @@
       "carrier": "Air Canada",
       "flight": "AC2047",
       "expected": "06:05",
-      "actual": "06:05",
+      "actual": "05:55",
       "gate": "23",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
@@ -565,15 +565,6 @@
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7201",
-      "expected": "06:45",
-      "actual": "06:45",
-      "gate": "-",
-      "status": "ON TIME",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7657",
       "expected": "06:45",
       "actual": "06:45",
@@ -589,6 +580,15 @@
       "gate": "2A",
       "status": "CANCELLED",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7201",
+      "expected": "06:46",
+      "actual": "06:46",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     },
     {
       "carrier": "Air Canada",
@@ -640,7 +640,7 @@
       "flight": "PD202",
       "expected": "10:00",
       "actual": "10:00",
-      "gate": "16",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -994,6 +994,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS577",
+      "expected": "06:15",
+      "actual": "06:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Edmonton"
     }
   ]
 }
