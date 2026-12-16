@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:15:17.191143Z",
+  "updated": "2026-12-16T08:30:22.600985Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -958,6 +958,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS688",
+      "expected": "05:20",
+      "actual": "05:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Cancun"
     }
   ]
 }
