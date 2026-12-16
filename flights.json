@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-16T10:45:18.417231Z",
+  "updated": "2026-12-16T11:00:26.272125Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "WestJet",
-      "flight": "WS670",
-      "expected": "05:40",
-      "actual": "05:57",
-      "gate": "18",
-      "status": "LATE",
-      "from": "Calgary"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:45",
+      "actual": "08:29",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "St. John's"
     },
     {
@@ -403,9 +394,9 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "22:50",
-      "actual": "22:50",
+      "actual": "00:45",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Punta Cana"
     },
     {
@@ -506,7 +497,7 @@
       "expected": "06:25",
       "actual": "06:25",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -524,7 +515,7 @@
       "expected": "06:30",
       "actual": "06:30",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -533,7 +524,7 @@
       "expected": "06:30",
       "actual": "06:30",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -747,9 +738,9 @@
       "carrier": "Air Canada",
       "flight": "AC1780",
       "expected": "13:05",
-      "actual": "13:05",
+      "actual": "15:00",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Punta Cana"
     },
     {
