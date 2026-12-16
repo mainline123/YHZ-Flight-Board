@@ -1,33 +1,15 @@
 {
-  "updated": "2026-12-16T02:30:17.835473Z",
+  "updated": "2026-12-16T02:45:16.694539Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC668",
-      "expected": "21:25",
-      "actual": "22:46",
-      "gate": "20",
-      "status": "DELAYED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7681",
-      "expected": "21:31",
-      "actual": "21:40",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "22:23",
+      "actual": "22:30",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Montreal (YHU)"
     },
     {
