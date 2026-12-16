@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:45:24.043187Z",
+  "updated": "2026-12-16T19:00:21.314442Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "17:57",
+      "actual": "18:28",
       "gate": "2C",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -34,18 +34,18 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "16:03",
+      "actual": "16:28",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:55",
+      "actual": "16:13",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Newark"
     },
     {
@@ -470,27 +470,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "13:40",
-      "actual": "16:00",
-      "gate": "3",
-      "status": "DELAYED",
-      "destination": "Deer Lake"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "14:15",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
+      "flight": "AC8244",
+      "expected": "15:49",
+      "actual": "15:49",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC2063",
@@ -558,9 +549,9 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "18:25",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
