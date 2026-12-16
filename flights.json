@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-16T16:15:16.034853Z",
+  "updated": "2026-12-16T16:30:20.331772Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2056",
-      "expected": "11:13",
-      "actual": "11:06",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2505",
-      "expected": "11:22",
-      "actual": "11:22",
-      "gate": "6",
-      "status": "ARRIVED",
-      "from": "Montreal (YHU)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD241",
@@ -34,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:35",
-      "actual": "12:05",
+      "actual": "12:11",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Hamilton"
     },
     {
@@ -88,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "14:33",
+      "actual": "14:53",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -242,7 +224,7 @@
       "flight": "AC7705",
       "expected": "19:55",
       "actual": "20:10",
-      "gate": "2C",
+      "gate": "6",
       "status": "DELAYED",
       "from": "Deer Lake"
     },
@@ -533,6 +515,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3531",
+      "expected": "13:24",
+      "actual": "13:24",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -551,7 +542,7 @@
       "expected": "12:10",
       "actual": "12:10",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -559,7 +550,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:40",
-      "gate": "2A",
+      "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
     },
@@ -640,7 +631,7 @@
       "flight": "AC7689",
       "expected": "13:45",
       "actual": "13:45",
-      "gate": "2C",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -1075,6 +1066,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD555",
+      "expected": "13:10",
+      "actual": "13:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Fort Lauderdale"
     }
   ]
 }
