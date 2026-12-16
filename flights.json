@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-16T21:00:25.901915Z",
+  "updated": "2026-12-16T21:15:17.773541Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC664",
-      "expected": "15:55",
-      "actual": "16:41",
-      "gate": "24",
-      "status": "LATE",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "16:12",
-      "gate": "57",
-      "status": "LATE",
-      "from": "Newark"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS668",
@@ -43,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "18:40",
+      "actual": "18:39",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -506,18 +488,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC664",
+      "expected": "18:00",
+      "actual": "18:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:40",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7669",
@@ -1000,7 +991,7 @@
       "flight": "AC8243",
       "expected": "16:50",
       "actual": "16:50",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
