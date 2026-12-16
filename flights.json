@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-16T17:00:23.369146Z",
+  "updated": "2026-12-16T17:15:17.175706Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7688",
-      "expected": "11:58",
-      "actual": "12:40",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2081",
-      "expected": "12:00",
-      "actual": "13:55",
-      "gate": "23",
-      "status": "DELAYED",
-      "from": "London (LHR)"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F89000",
-      "expected": "12:00",
-      "actual": "12:55",
-      "gate": "16",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD201",
@@ -549,7 +522,7 @@
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "13:10",
+      "actual": "13:40",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Gander"
@@ -595,7 +568,7 @@
       "flight": "PD2195",
       "expected": "13:40",
       "actual": "13:40",
-      "gate": "6",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
@@ -703,7 +676,7 @@
       "flight": "PD2496",
       "expected": "18:40",
       "actual": "18:40",
-      "gate": "3",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -1057,6 +1030,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2063",
+      "expected": "14:05",
+      "actual": "14:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "United Airlines",
+      "flight": "UA3471",
+      "expected": "14:10",
+      "actual": "14:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Newark"
     }
   ]
 }
