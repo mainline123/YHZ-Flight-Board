@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:15:17.987585Z",
+  "updated": "2026-12-16T10:30:21.408261Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2030",
       "expected": "09:32",
-      "actual": "09:32",
+      "actual": "09:25",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -484,15 +484,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC661",
-      "expected": "05:10",
-      "actual": "05:10",
-      "gate": "20",
-      "status": "CANCELLED",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC2059",
       "expected": "06:00",
       "actual": "05:50",
@@ -506,7 +497,7 @@
       "expected": "06:05",
       "actual": "05:55",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -1048,6 +1039,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7685",
+      "expected": "07:15",
+      "actual": "07:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
