@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-16T18:15:16.715215Z",
+  "updated": "2026-12-16T18:30:19.003722Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:01",
-      "gate": "56",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -34,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:51",
+      "actual": "15:38",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -43,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "15:48",
+      "actual": "16:03",
       "gate": "24",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:55",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -461,27 +452,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1780",
-      "expected": "13:05",
-      "actual": "15:00",
-      "gate": "23",
-      "status": "DELAYED",
-      "destination": "Punta Cana"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD1496",
-      "expected": "13:05",
-      "actual": "13:20",
-      "gate": "10",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2195",
