@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:00:25.806974Z",
+  "updated": "2026-12-16T20:15:18.345069Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:31",
+      "actual": "16:30",
       "gate": "16",
       "status": "ON TIME",
       "from": "Calgary"
@@ -52,7 +52,7 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:35",
+      "actual": "17:58",
       "gate": "6",
       "status": "DELAYED",
       "from": "St. John's"
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "18:09",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -497,6 +497,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
     }
   ],
   "departures": [
@@ -785,7 +803,7 @@
       "expected": "09:30",
       "actual": "09:30",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Hamilton"
     },
     {
@@ -819,7 +837,7 @@
       "carrier": "Air Canada",
       "flight": "AC1478",
       "expected": "10:30",
-      "actual": "10:30",
+      "actual": "10:29",
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montego Bay"
