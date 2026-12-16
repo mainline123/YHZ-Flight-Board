@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:00:29.055838Z",
+  "updated": "2026-12-16T10:15:17.987585Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:58",
+      "actual": "05:57",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Calgary"
     },
     {
@@ -36,7 +36,7 @@
       "expected": "09:26",
       "actual": "09:26",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "St. John's"
     },
     {
@@ -484,15 +484,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC2057",
-      "expected": "05:00",
-      "actual": "04:50",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC661",
       "expected": "05:10",
       "actual": "05:10",
@@ -506,7 +497,7 @@
       "expected": "06:00",
       "actual": "05:50",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -659,7 +650,7 @@
       "expected": "10:30",
       "actual": "10:30",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "St. John's"
     },
     {
@@ -1039,6 +1030,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2061",
+      "expected": "07:00",
+      "actual": "07:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7656",
+      "expected": "07:00",
+      "actual": "07:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
