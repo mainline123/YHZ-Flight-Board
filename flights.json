@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:45:22.553815Z",
+  "updated": "2026-12-16T13:00:27.494346Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD2426",
       "expected": "08:45",
-      "actual": "08:29",
+      "actual": "08:45",
       "gate": "16",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -34,9 +34,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1121",
       "expected": "09:30",
-      "actual": "09:30",
+      "actual": "10:00",
       "gate": "46",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Saint Pierre"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:16",
+      "actual": "10:17",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -169,9 +169,9 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:03",
+      "actual": "14:25",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -711,9 +711,9 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:05",
-      "actual": "14:05",
+      "actual": "15:20",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
