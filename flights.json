@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-16T23:30:24.621320Z",
+  "updated": "2026-12-16T23:45:18.810508Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD1499",
-      "expected": "18:25",
-      "actual": "18:10",
-      "gate": "10",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Porter",
       "flight": "PD209",
@@ -79,7 +70,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "21:21",
+      "actual": "21:19",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -115,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "22:34",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -510,15 +501,6 @@
   ],
   "departures": [
     {
-      "carrier": "WestJet",
-      "flight": "WS669",
-      "expected": "18:20",
-      "actual": "18:24",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Calgary"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2496",
       "expected": "18:40",
@@ -549,7 +531,7 @@
       "carrier": "Air Canada",
       "flight": "AC7682",
       "expected": "20:30",
-      "actual": "21:40",
+      "actual": "21:55",
       "gate": "6",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -1003,6 +985,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7682",
+      "expected": "20:30",
+      "actual": "20:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7708",
+      "expected": "20:35",
+      "actual": "20:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Goose Bay"
     }
   ]
 }
