@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:15:16.601259Z",
+  "updated": "2026-12-16T22:30:21.309877Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "17:39",
       "actual": "17:58",
       "gate": "18",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -34,9 +34,9 @@
       "carrier": "Porter",
       "flight": "PD1499",
       "expected": "18:25",
-      "actual": "18:25",
+      "actual": "18:10",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
+      "actual": "19:50",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -585,9 +585,9 @@
       "carrier": "Porter",
       "flight": "PD2429",
       "expected": "21:05",
-      "actual": "21:05",
+      "actual": "21:30",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
