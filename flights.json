@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:30:24.783769Z",
+  "updated": "2026-12-16T15:43:17.880647Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -44,7 +44,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "12:05",
-      "gate": "3",
+      "gate": "2A",
       "status": "DELAYED",
       "from": "Hamilton"
     },
@@ -70,7 +70,7 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "12:00",
-      "actual": "12:53",
+      "actual": "12:54",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -106,7 +106,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:05",
+      "actual": "12:52",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:48",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -160,7 +160,7 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:25",
+      "actual": "16:29",
       "gate": "16",
       "status": "ON TIME",
       "from": "Calgary"
@@ -528,48 +528,12 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2A",
-      "status": "CANCELLED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC607",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "22",
-      "status": "CANCELLED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2031",
-      "expected": "10:30",
-      "actual": "10:55",
-      "gate": "23",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7796",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
       "carrier": "Flair Airlines",
       "flight": "F8651",
       "expected": "11:00",
-      "actual": "11:00",
+      "actual": "11:30",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -595,7 +559,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:40",
-      "gate": "3",
+      "gate": "2A",
       "status": "DELAYED",
       "destination": "St. John's"
     },
@@ -684,7 +648,7 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "14:05",
-      "actual": "14:25",
+      "actual": "15:10",
       "gate": "20",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
@@ -1093,6 +1057,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD559",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7696",
+      "expected": "12:35",
+      "actual": "12:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
