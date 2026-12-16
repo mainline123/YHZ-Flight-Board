@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:30:20.927721Z",
+  "updated": "2026-12-16T17:45:16.000901Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "15:08",
+      "actual": "15:00",
       "gate": "20",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -61,8 +61,8 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "15:48",
-      "gate": "20",
+      "actual": "16:03",
+      "gate": "24",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -97,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:33",
+      "actual": "17:53",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -106,9 +106,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "19:13",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Deer Lake"
     },
     {
@@ -483,28 +483,10 @@
   ],
   "departures": [
     {
-      "carrier": "Air St. Pierre",
-      "flight": "PJ1122",
-      "expected": "12:30",
-      "actual": "12:22",
-      "gate": "7",
-      "status": "DEPARTED",
-      "destination": "Saint Pierre"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD242",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "13:40",
+      "actual": "14:00",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Gander"
@@ -549,9 +531,9 @@
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
-      "actual": "13:40",
+      "actual": "16:00",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Deer Lake"
     },
     {
@@ -622,7 +604,7 @@
       "flight": "AC667",
       "expected": "17:00",
       "actual": "17:00",
-      "gate": "20",
+      "gate": "24",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
