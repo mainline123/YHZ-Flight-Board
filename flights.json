@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:00:28.422735Z",
+  "updated": "2026-12-16T15:15:18.053798Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:05",
+      "actual": "11:06",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -61,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:58",
+      "actual": "12:35",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "12:00",
-      "actual": "12:49",
+      "actual": "12:51",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -88,9 +88,9 @@
       "carrier": "Porter",
       "flight": "PD201",
       "expected": "12:10",
-      "actual": "12:10",
+      "actual": "12:30",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -515,18 +515,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7688",
+      "expected": "11:58",
+      "actual": "11:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD202",
-      "expected": "10:00",
-      "actual": "10:00",
-      "gate": "12",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7665",
@@ -1075,6 +1075,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2492",
+      "expected": "12:05",
+      "actual": "12:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
