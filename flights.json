@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:00:23.447191Z",
+  "updated": "2026-12-16T16:15:16.034853Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -35,7 +35,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "12:05",
-      "gate": "2A",
+      "gate": "2C",
       "status": "DELAYED",
       "from": "Hamilton"
     },
@@ -44,7 +44,7 @@
       "flight": "AC7688",
       "expected": "11:58",
       "actual": "12:35",
-      "gate": "2A",
+      "gate": "2C",
       "status": "DELAYED",
       "from": "Ottawa"
     },
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F89000",
       "expected": "12:00",
-      "actual": "12:54",
+      "actual": "12:55",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -97,7 +97,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:07",
+      "actual": "13:01",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -106,7 +106,7 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "15:17",
+      "actual": "16:17",
       "gate": "3",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -515,18 +515,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:30",
-      "gate": "18",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -657,7 +666,7 @@
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:50",
-      "actual": "15:50",
+      "actual": "16:20",
       "gate": "3",
       "status": "DELAYED",
       "destination": "Ottawa"
