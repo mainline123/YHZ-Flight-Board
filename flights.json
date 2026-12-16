@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:30:19.617267Z",
+  "updated": "2026-12-16T20:45:15.873373Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "15:55",
-      "actual": "16:40",
+      "actual": "16:41",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -25,9 +25,9 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:30",
+      "actual": "16:29",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Calgary"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD245",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "17:50",
       "gate": "18",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -367,9 +367,9 @@
       "carrier": "Air Canada",
       "flight": "AC7657",
       "expected": "11:35",
-      "actual": "11:35",
+      "actual": "12:40",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Gander"
     },
     {
@@ -403,9 +403,9 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "13:01",
+      "actual": "19:16",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
