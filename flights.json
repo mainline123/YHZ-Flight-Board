@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:45:14.952097Z",
+  "updated": "2026-12-17T06:00:27.567363Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "01:13",
       "actual": "01:37",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
