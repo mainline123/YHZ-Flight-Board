@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:15:16.883259Z",
+  "updated": "2026-12-17T20:30:26.353526Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -170,7 +170,7 @@
       "flight": "PD560",
       "expected": "21:19",
       "actual": "21:19",
-      "gate": "56",
+      "gate": "54",
       "status": "ON TIME",
       "from": "Orlando"
     },
@@ -299,6 +299,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7200",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air St. Pierre",
@@ -703,7 +712,7 @@
       "flight": "PD200",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "-",
+      "gate": "24",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -747,9 +756,9 @@
       "carrier": "Air Canada",
       "flight": "AC7685",
       "expected": "07:15",
-      "actual": "07:15",
+      "actual": "10:10",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
