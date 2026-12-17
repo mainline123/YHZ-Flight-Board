@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:30:27.968044Z",
+  "updated": "2026-12-17T18:45:16.109759Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -53,7 +53,7 @@
       "flight": "AC7664",
       "expected": "15:58",
       "actual": "15:43",
-      "gate": "57",
+      "gate": "58",
       "status": "EARLY",
       "from": "Newark"
     },
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:45",
+      "actual": "18:38",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -465,15 +465,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Transat",
-      "flight": "TS1",
-      "expected": "13:31",
-      "actual": "13:31",
-      "gate": "18",
-      "status": "ON TIME",
-      "destination": "Cancun"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
@@ -488,7 +479,7 @@
       "expected": "14:05",
       "actual": "14:05",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -497,7 +488,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "56",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -523,7 +514,7 @@
       "flight": "AC7669",
       "expected": "16:40",
       "actual": "16:40",
-      "gate": "57",
+      "gate": "58",
       "status": "ON TIME",
       "destination": "Boston"
     },
@@ -549,7 +540,7 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "18:20",
+      "actual": "19:00",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Ottawa"
