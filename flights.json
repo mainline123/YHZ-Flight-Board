@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-17T03:45:15.007374Z",
+  "updated": "2026-12-17T04:00:21.416097Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1781",
-      "expected": "22:50",
-      "actual": "00:59",
-      "gate": "26",
-      "status": "DELAYED",
-      "from": "Punta Cana"
-    },
     {
       "carrier": "Porter",
       "flight": "PD211",
@@ -34,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:05",
-      "actual": "00:24",
+      "actual": "00:20",
       "gate": "24",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -43,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC650",
       "expected": "01:13",
-      "actual": "01:40",
+      "actual": "01:37",
       "gate": "23",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -61,16 +52,16 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "01:58",
+      "actual": "02:24",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "04:59",
+      "actual": "05:19",
       "gate": "28",
       "status": "ON TIME",
       "from": "Edmonton"
@@ -196,9 +187,9 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "11:58",
+      "actual": "13:15",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -304,9 +295,9 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:03",
+      "actual": "17:58",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Gander"
     },
     {
@@ -395,7 +386,7 @@
       "flight": "AC1479",
       "expected": "20:55",
       "actual": "20:55",
-      "gate": "-",
+      "gate": "23",
       "status": "ON TIME",
       "from": "Montego Bay"
     },
@@ -404,7 +395,7 @@
       "flight": "AC7668",
       "expected": "21:09",
       "actual": "21:09",
-      "gate": "-",
+      "gate": "58",
       "status": "ON TIME",
       "from": "Boston"
     },
@@ -413,7 +404,7 @@
       "flight": "PD560",
       "expected": "21:19",
       "actual": "21:19",
-      "gate": "-",
+      "gate": "56",
       "status": "ON TIME",
       "from": "Orlando"
     },
@@ -431,7 +422,7 @@
       "flight": "PD493",
       "expected": "21:50",
       "actual": "21:50",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
     },
@@ -756,9 +747,9 @@
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "12:35",
+      "actual": "13:50",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Gander"
     },
     {
@@ -919,7 +910,7 @@
       "flight": "PD2429",
       "expected": "21:05",
       "actual": "21:05",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -928,7 +919,7 @@
       "flight": "AC7201",
       "expected": "21:15",
       "actual": "21:15",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     }
