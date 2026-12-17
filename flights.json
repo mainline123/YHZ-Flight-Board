@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:30:19.072869Z",
+  "updated": "2026-12-17T17:45:17.024624Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:21",
+      "actual": "15:19",
       "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
@@ -241,9 +241,9 @@
       "carrier": "Porter",
       "flight": "PD556",
       "expected": "22:20",
-      "actual": "22:20",
+      "actual": "23:51",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Fort Lauderdale"
     },
     {
@@ -464,15 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD559",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "58",
-      "status": "LATE",
-      "destination": "Orlando"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7696",
