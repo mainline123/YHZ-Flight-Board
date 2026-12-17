@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:30:25.684840Z",
+  "updated": "2026-12-17T19:45:16.267671Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,9 +34,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:44",
+      "actual": "15:40",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -53,7 +53,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:34",
-      "gate": "10",
+      "gate": "3",
       "status": "DELAYED",
       "from": "St. John's"
     },
@@ -71,7 +71,7 @@
       "flight": "PD2493",
       "expected": "17:16",
       "actual": "17:16",
-      "gate": "3",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "18:00",
-      "actual": "18:00",
+      "actual": "17:53",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
