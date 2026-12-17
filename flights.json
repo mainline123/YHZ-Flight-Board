@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-17T16:00:26.551667Z",
+  "updated": "2026-12-17T16:15:25.499697Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD1499",
-      "expected": "11:00",
-      "actual": "10:46",
-      "gate": "10",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -25,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD2505",
       "expected": "11:22",
-      "actual": "11:51",
+      "actual": "11:56",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YHU)"
     },
     {
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "13:15",
+      "actual": "13:19",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -97,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:03",
+      "actual": "13:07",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -497,27 +488,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC868",
-      "expected": "11:00",
-      "actual": "11:20",
-      "gate": "24",
-      "status": "LATE",
-      "destination": "London (LHR)"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -564,15 +555,6 @@
       "destination": "St. John's"
     },
     {
-      "carrier": "Air Transat",
-      "flight": "TS1",
-      "expected": "12:30",
-      "actual": "12:30",
-      "gate": "18",
-      "status": "ON TIME",
-      "destination": "Cancun"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD559",
       "expected": "12:30",
@@ -580,6 +562,15 @@
       "gate": "58",
       "status": "ON TIME",
       "destination": "Orlando"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS1",
+      "expected": "12:31",
+      "actual": "12:31",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
@@ -1003,6 +994,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD757",
+      "expected": "13:05",
+      "actual": "13:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Cancun"
     }
   ]
 }
