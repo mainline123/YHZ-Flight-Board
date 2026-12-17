@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:30:18.846905Z",
+  "updated": "2026-12-17T15:45:16.991835Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "11:13",
       "actual": "11:39",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -52,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC7657",
       "expected": "11:35",
-      "actual": "13:05",
+      "actual": "12:13",
       "gate": "2C",
       "status": "DELAYED",
       "from": "Gander"
@@ -62,7 +62,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "12:18",
-      "gate": "6",
+      "gate": "16",
       "status": "DELAYED",
       "from": "Hamilton"
     },
@@ -97,18 +97,18 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:23",
+      "actual": "13:14",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "12:53",
+      "actual": "13:13",
       "gate": "56",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
@@ -511,33 +511,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC1816",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "Barbados"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1478",
-      "expected": "10:30",
-      "actual": "10:29",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Montego Bay"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC868",
       "expected": "11:00",
       "actual": "11:20",
@@ -551,7 +524,7 @@
       "expected": "11:00",
       "actual": "11:00",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -576,7 +549,7 @@
       "carrier": "Porter",
       "flight": "PD2492",
       "expected": "12:05",
-      "actual": "12:25",
+      "actual": "12:26",
       "gate": "12",
       "status": "DELAYED",
       "destination": "Ottawa"
@@ -595,7 +568,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:53",
-      "gate": "6",
+      "gate": "16",
       "status": "DELAYED",
       "destination": "St. John's"
     },
@@ -1003,6 +976,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD559",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
+    },
+    {
+      "carrier": "Air St. Pierre",
+      "flight": "PJ1122",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Saint Pierre"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7696",
+      "expected": "12:35",
+      "actual": "12:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
