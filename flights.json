@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-17T16:45:17.630598Z",
+  "updated": "2026-12-17T17:00:25.337838Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7657",
-      "expected": "11:35",
-      "actual": "12:14",
-      "gate": "2C",
-      "status": "LATE",
-      "from": "Gander"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:35",
-      "actual": "12:12",
-      "gate": "16",
-      "status": "LATE",
-      "from": "Hamilton"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -994,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
