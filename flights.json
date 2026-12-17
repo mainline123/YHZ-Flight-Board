@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-17T18:15:17.518394Z",
+  "updated": "2026-12-17T18:30:27.968044Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:07",
-      "gate": "56",
-      "status": "EARLY",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
       "actual": "14:08",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:37",
+      "actual": "15:38",
       "gate": "16",
       "status": "EARLY",
       "from": "Kitchener-Waterloo"
@@ -61,9 +52,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:43",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
@@ -443,18 +434,36 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD207",
+      "expected": "15:25",
+      "actual": "15:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD555",
-      "expected": "13:10",
-      "actual": "14:30",
-      "gate": "57",
-      "status": "DELAYED",
-      "destination": "Fort Lauderdale"
-    },
     {
       "carrier": "Air Transat",
       "flight": "TS1",
@@ -468,7 +477,7 @@
       "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
-      "actual": "14:05",
+      "actual": "14:35",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "Ottawa"
