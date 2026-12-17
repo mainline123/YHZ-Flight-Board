@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-17T18:00:25.846105Z",
+  "updated": "2026-12-17T18:15:17.518394Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "19:16",
-      "gate": "2C",
-      "status": "DELAYED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "13:12",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -70,9 +52,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:43",
+      "actual": "15:37",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Kitchener-Waterloo"
     },
     {
