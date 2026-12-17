@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:00:29.070471Z",
+  "updated": "2026-12-17T20:11:04.414153Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "15:59",
+      "actual": "16:00",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YUL)"
     },
     {
@@ -52,7 +52,7 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:34",
+      "actual": "17:43",
       "gate": "3",
       "status": "DELAYED",
       "from": "St. John's"
@@ -70,9 +70,9 @@
       "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:16",
-      "actual": "17:16",
+      "actual": "17:36",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -152,7 +152,7 @@
       "flight": "AC1479",
       "expected": "20:55",
       "actual": "20:55",
-      "gate": "23",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Montego Bay"
     },
@@ -488,6 +488,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
     }
   ],
   "departures": [
@@ -958,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Nassau"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8243",
+      "expected": "17:00",
+      "actual": "17:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
