@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:45:17.024624Z",
+  "updated": "2026-12-17T18:00:25.846105Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:55",
+      "actual": "15:43",
       "gate": "16",
       "status": "ON TIME",
       "from": "Kitchener-Waterloo"
@@ -88,9 +88,9 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:02",
+      "actual": "17:34",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "St. John's"
     },
     {
@@ -465,19 +465,10 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "13:50",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "Gander"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD555",
       "expected": "13:10",
-      "actual": "13:55",
+      "actual": "14:30",
       "gate": "57",
       "status": "DELAYED",
       "destination": "Fort Lauderdale"
@@ -495,9 +486,9 @@
       "carrier": "Air Canada",
       "flight": "AC7689",
       "expected": "13:45",
-      "actual": "13:45",
+      "actual": "14:05",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -949,6 +940,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2494",
+      "expected": "14:50",
+      "actual": "14:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
