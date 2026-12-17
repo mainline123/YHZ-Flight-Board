@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:30:19.061138Z",
+  "updated": "2026-12-17T10:45:17.433906Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -468,18 +468,18 @@
       "carrier": "WestJet",
       "flight": "WS801",
       "expected": "06:00",
-      "actual": "06:15",
+      "actual": "06:26",
       "gate": "16",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "WestJet",
       "flight": "WS577",
       "expected": "06:15",
-      "actual": "06:15",
+      "actual": "06:30",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Edmonton"
     },
     {
