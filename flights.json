@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:15:21.090128Z",
+  "updated": "2026-12-17T21:30:25.550363Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "19:08",
+      "actual": "19:28",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:54",
+      "actual": "17:50",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -151,7 +151,7 @@
       "carrier": "Air Canada",
       "flight": "AC1817",
       "expected": "22:00",
-      "actual": "22:01",
+      "actual": "22:06",
       "gate": "27",
       "status": "ON TIME",
       "from": "Barbados"
@@ -458,7 +458,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "17:02",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -467,7 +467,7 @@
       "flight": "AC7695",
       "expected": "17:03",
       "actual": "17:03",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Gander"
     },
@@ -497,7 +497,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Boston"
     },
     {
@@ -522,7 +522,7 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "19:30",
+      "actual": "19:50",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Ottawa"
@@ -937,7 +937,7 @@
       "flight": "AC2087",
       "expected": "16:55",
       "actual": "16:55",
-      "gate": "-",
+      "gate": "26",
       "status": "ON TIME",
       "destination": "Nassau"
     },
@@ -946,7 +946,7 @@
       "flight": "AC8243",
       "expected": "17:00",
       "actual": "17:00",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -967,6 +967,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS669",
+      "expected": "18:20",
+      "actual": "18:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Calgary"
     }
   ]
 }
