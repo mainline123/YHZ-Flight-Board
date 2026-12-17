@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-17T17:00:25.337838Z",
+  "updated": "2026-12-17T17:15:39.552417Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7688",
-      "expected": "11:58",
-      "actual": "13:22",
-      "gate": "2A",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Porter",
       "flight": "PD201",
@@ -34,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:14",
+      "actual": "13:12",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -470,25 +461,25 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD1496",
-      "expected": "12:00",
-      "actual": "12:00",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2492",
       "expected": "12:05",
       "actual": "12:26",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Ottawa"
     },
     {
@@ -497,7 +488,7 @@
       "expected": "12:10",
       "actual": "12:35",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -515,17 +506,8 @@
       "expected": "12:30",
       "actual": "12:30",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Orlando"
-    },
-    {
-      "carrier": "Air Transat",
-      "flight": "TS1",
-      "expected": "12:31",
-      "actual": "12:31",
-      "gate": "18",
-      "status": "ON TIME",
-      "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
@@ -540,10 +522,19 @@
       "carrier": "Porter",
       "flight": "PD555",
       "expected": "13:10",
-      "actual": "13:10",
+      "actual": "13:55",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Fort Lauderdale"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS1",
+      "expected": "13:30",
+      "actual": "13:30",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
@@ -985,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2063",
+      "expected": "14:05",
+      "actual": "14:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
