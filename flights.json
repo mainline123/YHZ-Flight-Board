@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:00:28.002456Z",
+  "updated": "2026-12-17T15:15:17.693929Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -27,7 +27,7 @@
       "expected": "11:00",
       "actual": "10:46",
       "gate": "10",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -44,7 +44,7 @@
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:51",
-      "gate": "3",
+      "gate": "12",
       "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
@@ -106,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:01",
+      "actual": "13:16",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -488,25 +488,34 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Hamilton"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7688",
+      "expected": "11:58",
+      "actual": "11:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC869",
+      "expected": "12:00",
+      "actual": "12:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "London (LHR)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD202",
-      "expected": "10:00",
-      "actual": "10:00",
-      "gate": "10",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7665",
       "expected": "10:15",
       "actual": "10:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
@@ -540,9 +549,9 @@
       "carrier": "Air Canada",
       "flight": "AC868",
       "expected": "11:00",
-      "actual": "11:00",
+      "actual": "11:20",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "London (LHR)"
     },
     {
