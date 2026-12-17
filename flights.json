@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:00:21.231367Z",
+  "updated": "2026-12-17T13:15:16.429996Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,16 +9,16 @@
       "expected": "08:45",
       "actual": "08:45",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "08:54",
+      "actual": "08:55",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Goose Bay"
     },
     {
@@ -43,9 +43,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:30",
+      "actual": "10:28",
       "gate": "16",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -70,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:24",
+      "actual": "11:39",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -259,7 +259,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "18:20",
-      "actual": "18:20",
+      "actual": "18:10",
       "gate": "24",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -958,6 +958,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD202",
+      "expected": "10:00",
+      "actual": "10:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
