@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-17T13:45:15.584760Z",
+  "updated": "2026-12-17T14:00:23.230364Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2426",
-      "expected": "08:45",
-      "actual": "08:45",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7707",
@@ -34,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC600",
       "expected": "09:32",
-      "actual": "09:39",
+      "actual": "09:54",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -492,21 +483,12 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC1780",
-      "expected": "08:35",
-      "actual": "08:35",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Punta Cana"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2328",
       "expected": "09:25",
       "actual": "09:25",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
