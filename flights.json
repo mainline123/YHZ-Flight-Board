@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:45:15.281073Z",
+  "updated": "2026-12-17T13:00:21.231367Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,9 +43,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:26",
+      "actual": "10:30",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
