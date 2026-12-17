@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:45:17.121819Z",
+  "updated": "2026-12-17T22:00:20.094491Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "17:02",
       "actual": "17:43",
       "gate": "3",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -34,16 +34,16 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:50",
+      "actual": "17:52",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC664",
       "expected": "18:00",
-      "actual": "17:39",
+      "actual": "17:41",
       "gate": "20",
       "status": "EARLY",
       "from": "Montreal (YUL)"
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "19:55",
+      "actual": "19:42",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -488,36 +488,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD209",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "58",
-      "status": "DEPARTED",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8411",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC8243",
-      "expected": "16:50",
-      "actual": "16:50",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7691",
@@ -985,6 +967,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2065",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
