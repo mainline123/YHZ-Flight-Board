@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:00:28.402772Z",
+  "updated": "2026-12-17T11:15:15.303337Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -447,28 +447,10 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2059",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "06:26",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "WestJet",
       "flight": "WS577",
       "expected": "06:15",
-      "actual": "06:40",
+      "actual": "07:00",
       "gate": "28",
       "status": "DELAYED",
       "destination": "Edmonton"
@@ -483,6 +465,15 @@
       "destination": "Ottawa"
     },
     {
+      "carrier": "WestJet",
+      "flight": "WS671",
+      "expected": "06:30",
+      "actual": "07:15",
+      "gate": "23",
+      "status": "DELAYED",
+      "destination": "Calgary"
+    },
+    {
       "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
@@ -490,15 +481,6 @@
       "gate": "12",
       "status": "DEPARTED",
       "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "06:45",
-      "gate": "23",
-      "status": "DELAYED",
-      "destination": "Calgary"
     },
     {
       "carrier": "Porter",
@@ -515,7 +497,7 @@
       "expected": "07:00",
       "actual": "06:50",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -531,9 +513,9 @@
       "carrier": "Air Canada",
       "flight": "AC7685",
       "expected": "07:15",
-      "actual": "07:15",
+      "actual": "09:00",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -985,6 +967,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Orlando"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7672",
+      "expected": "08:05",
+      "actual": "08:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
