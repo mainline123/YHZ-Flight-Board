@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:15:15.303337Z",
+  "updated": "2026-12-17T11:30:21.379505Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -8,7 +8,7 @@
       "flight": "PD2426",
       "expected": "08:45",
       "actual": "08:45",
-      "gate": "6",
+      "gate": "12",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -447,15 +447,6 @@
   ],
   "departures": [
     {
-      "carrier": "WestJet",
-      "flight": "WS577",
-      "expected": "06:15",
-      "actual": "07:00",
-      "gate": "28",
-      "status": "DELAYED",
-      "destination": "Edmonton"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
@@ -544,6 +535,15 @@
       "gate": "3",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "2426A",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "12",
+      "status": "ON TIME",
+      "destination": "Hamilton"
     },
     {
       "carrier": "Porter",
