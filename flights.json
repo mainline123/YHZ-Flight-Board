@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:45:16.267671Z",
+  "updated": "2026-12-17T20:00:29.070471Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,16 +36,16 @@
       "expected": "15:55",
       "actual": "15:40",
       "gate": "16",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Kitchener-Waterloo"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:43",
+      "actual": "15:48",
       "gate": "58",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -124,9 +124,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "20:15",
+      "actual": "20:00",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -205,7 +205,7 @@
       "carrier": "Porter",
       "flight": "PD556",
       "expected": "22:20",
-      "actual": "23:51",
+      "actual": "00:31",
       "gate": "-",
       "status": "DELAYED",
       "from": "Fort Lauderdale"
@@ -492,15 +492,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "15:00",
-      "gate": "3",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Transat",
       "flight": "TS1",
       "expected": "15:31",
@@ -558,9 +549,9 @@
       "carrier": "Porter",
       "flight": "PD2506",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "18:05",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -949,6 +940,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2087",
+      "expected": "16:55",
+      "actual": "16:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Nassau"
     }
   ]
 }
