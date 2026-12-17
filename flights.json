@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-17T15:15:17.693929Z",
+  "updated": "2026-12-17T15:30:18.846905Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8650",
-      "expected": "10:15",
-      "actual": "10:25",
-      "gate": "16",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC662",
@@ -106,16 +97,16 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:16",
+      "actual": "13:23",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:01",
+      "actual": "12:53",
       "gate": "56",
       "status": "EARLY",
       "from": "Newark"
@@ -306,7 +297,7 @@
       "expected": "21:25",
       "actual": "21:25",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Montreal (YUL)"
     },
     {
@@ -506,18 +497,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "London (LHR)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD201",
+      "expected": "12:10",
+      "actual": "12:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7665",
-      "expected": "10:15",
-      "actual": "10:15",
-      "gate": "57",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1816",
@@ -994,6 +985,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2067",
+      "expected": "12:10",
+      "actual": "12:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2427",
+      "expected": "12:15",
+      "actual": "12:15",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
