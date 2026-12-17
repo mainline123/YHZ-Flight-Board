@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:45:16.109759Z",
+  "updated": "2026-12-17T19:00:31.756463Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "15:49",
+      "actual": "16:01",
       "gate": "18",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "18:38",
+      "actual": "19:08",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -461,18 +461,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8244",
+      "expected": "15:49",
+      "actual": "15:49",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "14:35",
-      "gate": "2C",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2063",
@@ -495,10 +495,19 @@
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "14:50",
-      "actual": "14:50",
+      "actual": "15:00",
       "gate": "3",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS1",
+      "expected": "15:30",
+      "actual": "15:30",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
@@ -540,7 +549,7 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "19:00",
+      "actual": "19:30",
       "gate": "2A",
       "status": "DELAYED",
       "destination": "Ottawa"
