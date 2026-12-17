@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:30:25.550363Z",
+  "updated": "2026-12-17T21:45:17.121819Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -106,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC1479",
       "expected": "20:55",
-      "actual": "20:52",
+      "actual": "20:40",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montego Bay"
     },
     {
@@ -151,7 +151,7 @@
       "carrier": "Air Canada",
       "flight": "AC1817",
       "expected": "22:00",
-      "actual": "22:06",
+      "actual": "22:00",
       "gate": "27",
       "status": "ON TIME",
       "from": "Barbados"
@@ -976,6 +976,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Calgary"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2496",
+      "expected": "18:40",
+      "actual": "18:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
