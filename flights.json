@@ -1,23 +1,14 @@
 {
-  "updated": "2026-12-17T19:00:31.756463Z",
+  "updated": "2026-12-17T19:15:22.600113Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "14:08",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "15:19",
-      "gate": "2A",
+      "actual": "15:18",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -34,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "16:01",
+      "actual": "15:59",
       "gate": "18",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -43,9 +34,9 @@
       "carrier": "Flair Airlines",
       "flight": "F8410",
       "expected": "15:55",
-      "actual": "15:38",
+      "actual": "15:44",
       "gate": "16",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -88,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "17:59",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -133,9 +124,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "19:53",
+      "actual": "20:15",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -470,6 +461,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1726",
+      "expected": "15:59",
+      "actual": "15:59",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Orlando"
     }
   ],
   "departures": [
@@ -503,8 +512,8 @@
     {
       "carrier": "Air Transat",
       "flight": "TS1",
-      "expected": "15:30",
-      "actual": "15:30",
+      "expected": "15:31",
+      "actual": "15:31",
       "gate": "18",
       "status": "ON TIME",
       "destination": "Cancun"
@@ -514,7 +523,7 @@
       "flight": "AC7704",
       "expected": "16:00",
       "actual": "16:00",
-      "gate": "2A",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
