@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:15:18.362168Z",
+  "updated": "2026-12-18T05:30:22.298274Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "Air Canada",
       "flight": "AC2066",
       "expected": "00:58",
-      "actual": "01:43",
+      "actual": "01:35",
       "gate": "23",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -34,7 +34,7 @@
       "carrier": "Air Transat",
       "flight": "TS689",
       "expected": "05:30",
-      "actual": "05:30",
+      "actual": "05:26",
       "gate": "26",
       "status": "ON TIME",
       "from": "Cancun"
