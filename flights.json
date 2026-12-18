@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:30:24.876473Z",
+  "updated": "2026-12-18T19:45:20.457852Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:03",
+      "actual": "17:08",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Gander"
