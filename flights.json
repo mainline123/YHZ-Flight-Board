@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T16:45:21.068720Z",
+  "updated": "2026-12-18T17:00:29.294654Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:35",
-      "actual": "12:06",
-      "gate": "10",
-      "status": "LATE",
-      "from": "Hamilton"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -43,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7673",
       "expected": "13:01",
-      "actual": "12:56",
+      "actual": "12:51",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -124,7 +115,7 @@
       "carrier": "Air Canada",
       "flight": "AC1726",
       "expected": "15:59",
-      "actual": "15:45",
+      "actual": "15:53",
       "gate": "56",
       "status": "ON TIME",
       "from": "Orlando"
@@ -160,9 +151,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "19:45",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Deer Lake"
     },
     {
@@ -549,9 +540,9 @@
       "carrier": "Air St. Pierre",
       "flight": "PJ1122",
       "expected": "12:30",
-      "actual": "12:30",
+      "actual": "12:25",
       "gate": "7",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Saint Pierre"
     },
     {
@@ -585,9 +576,9 @@
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
-      "actual": "13:40",
+      "actual": "14:10",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Deer Lake"
     },
     {
@@ -1039,6 +1030,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Fort Lauderdale"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
