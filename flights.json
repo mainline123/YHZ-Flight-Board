@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:45:22.870681Z",
+  "updated": "2026-12-18T18:00:28.090210Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -501,37 +501,28 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7696",
-      "expected": "12:35",
-      "actual": "12:35",
-      "gate": "2C",
-      "status": "LATE",
-      "destination": "Gander"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD757",
       "expected": "13:05",
       "actual": "13:05",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC665",
       "expected": "13:25",
-      "actual": "13:25",
+      "actual": "14:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
-      "actual": "16:05",
+      "actual": "16:50",
       "gate": "3",
       "status": "DELAYED",
       "destination": "Deer Lake"
