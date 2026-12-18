@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:00:29.808175Z",
+  "updated": "2026-12-18T19:15:20.351560Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "15:41",
+      "actual": "15:49",
       "gate": "18",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -106,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "17:55",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -151,9 +151,9 @@
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "19:53",
+      "actual": "20:09",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -497,6 +497,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8410",
+      "expected": "15:55",
+      "actual": "15:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Kitchener-Waterloo"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7664",
+      "expected": "15:58",
+      "actual": "15:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Newark"
     }
   ],
   "departures": [
@@ -576,9 +594,9 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "19:05",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -594,9 +612,9 @@
       "carrier": "Porter",
       "flight": "PD2496",
       "expected": "18:40",
-      "actual": "18:40",
+      "actual": "20:18",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -976,6 +994,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7704",
+      "expected": "16:00",
+      "actual": "16:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
     }
   ]
 }
