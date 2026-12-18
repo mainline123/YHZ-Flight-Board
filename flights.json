@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:30:26.125831Z",
+  "updated": "2026-12-18T11:45:19.452582Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7671",
       "expected": "09:26",
-      "actual": "09:26",
+      "actual": "09:19",
       "gate": "2C",
       "status": "ON TIME",
       "from": "St. John's"
@@ -115,9 +115,9 @@
       "carrier": "Air Canada",
       "flight": "AC869",
       "expected": "12:00",
-      "actual": "12:18",
+      "actual": "12:10",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "London (LHR)"
     },
     {
@@ -465,42 +465,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD240",
-      "expected": "06:25",
-      "actual": "06:45",
-      "gate": "12",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD200",
-      "expected": "06:30",
-      "actual": "06:45",
-      "gate": "24",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD490",
-      "expected": "06:30",
-      "actual": "06:45",
-      "gate": "10",
-      "status": "LATE",
-      "destination": "Montreal (YHU)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS671",
-      "expected": "06:30",
-      "actual": "06:46",
-      "gate": "28",
-      "status": "LATE",
-      "destination": "Calgary"
-    },
-    {
       "carrier": "Air Transat",
       "flight": "TS634",
       "expected": "07:00",
@@ -533,7 +497,7 @@
       "expected": "07:15",
       "actual": "07:15",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Orlando"
     },
     {
