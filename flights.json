@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:45:19.991310Z",
+  "updated": "2026-12-18T15:59:28.074907Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:06",
+      "actual": "13:02",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:14",
+      "actual": "13:11",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
