@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:00:41.330046Z",
+  "updated": "2026-12-18T20:15:20.468931Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "15:21",
       "actual": "15:56",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "St. John's"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "WestJet",
       "flight": "WS668",
       "expected": "16:20",
-      "actual": "16:29",
+      "actual": "16:26",
       "gate": "16",
       "status": "ON TIME",
       "from": "Calgary"
@@ -70,7 +70,7 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:27",
+      "actual": "17:41",
       "gate": "12",
       "status": "DELAYED",
       "from": "St. John's"
@@ -506,6 +506,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
     }
   ],
   "departures": [
