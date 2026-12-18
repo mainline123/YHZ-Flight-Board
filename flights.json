@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T14:00:38.318796Z",
+  "updated": "2026-12-18T14:15:18.540558Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -522,7 +522,7 @@
       "carrier": "Porter",
       "flight": "PD2328",
       "expected": "09:25",
-      "actual": "09:25",
+      "actual": "10:35",
       "gate": "3",
       "status": "DEPARTED",
       "destination": "Montreal (YUL)"
@@ -1030,6 +1030,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8651",
+      "expected": "11:00",
+      "actual": "11:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC868",
+      "expected": "11:00",
+      "actual": "11:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "London (LHR)"
     }
   ]
 }
