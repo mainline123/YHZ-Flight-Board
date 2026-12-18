@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T14:15:18.540558Z",
+  "updated": "2026-12-18T14:30:39.898733Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7707",
-      "expected": "09:07",
-      "actual": "08:57",
-      "gate": "27",
-      "status": "ARRIVED",
-      "from": "Goose Bay"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7671",
@@ -142,18 +133,18 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:24",
+      "actual": "12:59",
       "gate": "58",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Newark"
     },
     {
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "14:08",
+      "actual": "14:59",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -515,6 +506,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2056",
+      "expected": "11:13",
+      "actual": "11:13",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -542,7 +542,7 @@
       "expected": "10:00",
       "actual": "10:00",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -560,7 +560,7 @@
       "expected": "10:25",
       "actual": "10:25",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -603,9 +603,9 @@
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "12:15",
-      "actual": "12:15",
+      "actual": "12:40",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -1048,6 +1048,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "London (LHR)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC663",
+      "expected": "11:25",
+      "actual": "11:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
