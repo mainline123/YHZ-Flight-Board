@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T16:15:19.741613Z",
+  "updated": "2026-12-18T16:30:38.374576Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2056",
-      "expected": "11:13",
-      "actual": "11:04",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2505",
@@ -25,18 +16,18 @@
       "carrier": "Porter",
       "flight": "PD241",
       "expected": "11:34",
-      "actual": "12:11",
+      "actual": "12:12",
       "gate": "28",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
       "carrier": "Porter",
       "flight": "PD2427",
       "expected": "11:35",
-      "actual": "12:05",
+      "actual": "12:06",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Hamilton"
     },
     {
@@ -52,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC869",
       "expected": "12:00",
-      "actual": "12:10",
+      "actual": "12:16",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "London (LHR)"
     },
     {
@@ -551,7 +542,7 @@
       "expected": "12:10",
       "actual": "12:10",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -1057,6 +1048,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD555",
+      "expected": "13:10",
+      "actual": "13:10",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Fort Lauderdale"
     }
   ]
 }
