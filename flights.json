@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:00:26.810946Z",
+  "updated": "2026-12-18T12:15:22.059407Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC7200",
       "expected": "09:30",
-      "actual": "09:30",
+      "actual": "09:32",
       "gate": "2A",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:13",
-      "actual": "11:13",
+      "actual": "11:03",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -470,27 +470,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Transat",
-      "flight": "TS634",
-      "expected": "07:00",
-      "actual": "07:00",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "Punta Cana"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC2061",
-      "expected": "07:00",
-      "actual": "06:50",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
+      "flight": "AC7707",
+      "expected": "09:07",
+      "actual": "09:07",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Goose Bay"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC7685",
