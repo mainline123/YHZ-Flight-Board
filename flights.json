@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T01:30:17.200276Z",
+  "updated": "2026-12-18T01:45:19.558281Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2497",
-      "expected": "20:21",
-      "actual": "20:41",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC1479",
@@ -34,9 +25,9 @@
       "carrier": "Porter",
       "flight": "PD560",
       "expected": "21:19",
-      "actual": "21:40",
+      "actual": "21:36",
       "gate": "53",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Orlando"
     },
     {
@@ -52,9 +43,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "22:00",
+      "actual": "22:25",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
     {
@@ -70,7 +61,7 @@
       "carrier": "Porter",
       "flight": "PD556",
       "expected": "22:20",
-      "actual": "00:31",
+      "actual": "00:32",
       "gate": "56",
       "status": "DELAYED",
       "from": "Fort Lauderdale"
@@ -79,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2044",
       "expected": "22:50",
-      "actual": "22:45",
+      "actual": "22:50",
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -502,15 +493,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC7682",
-      "expected": "20:30",
-      "actual": "20:30",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC7708",
       "expected": "20:35",
       "actual": "21:15",
@@ -522,9 +504,9 @@
       "carrier": "Porter",
       "flight": "PD2429",
       "expected": "21:05",
-      "actual": "21:05",
+      "actual": "21:20",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -533,7 +515,7 @@
       "expected": "21:15",
       "actual": "21:15",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
