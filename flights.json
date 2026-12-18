@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-18T02:00:23.373333Z",
+  "updated": "2026-12-18T02:15:35.514273Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1479",
-      "expected": "20:55",
-      "actual": "20:44",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Montego Bay"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7668",
-      "expected": "21:09",
-      "actual": "21:00",
-      "gate": "58",
-      "status": "ARRIVED",
-      "from": "Boston"
-    },
     {
       "carrier": "Porter",
       "flight": "PD560",
@@ -54,7 +36,7 @@
       "expected": "22:00",
       "actual": "22:00",
       "gate": "27",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Barbados"
     },
     {
@@ -491,15 +473,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2429",
-      "expected": "21:05",
-      "actual": "21:20",
-      "gate": "3",
-      "status": "LATE",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7201",
