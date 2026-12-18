@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-18T18:00:28.090210Z",
+  "updated": "2026-12-18T18:15:22.425255Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:51",
-      "gate": "2A",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2058",
-      "expected": "13:03",
-      "actual": "13:05",
-      "gate": "18",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -43,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "16:01",
+      "actual": "15:57",
       "gate": "2C",
       "status": "DELAYED",
       "from": "St. John's"
@@ -124,7 +106,7 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "19:45",
+      "actual": "20:24",
       "gate": "10",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -501,15 +483,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD757",
-      "expected": "13:05",
-      "actual": "13:05",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Cancun"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC665",
       "expected": "13:25",
@@ -551,7 +524,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "EARLY",
       "destination": "Newark"
     },
     {
