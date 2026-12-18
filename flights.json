@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:15:22.059407Z",
+  "updated": "2026-12-18T12:30:21.221428Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:35",
+      "actual": "10:45",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -482,24 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "10:10",
-      "gate": "2A",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1727",
-      "expected": "07:15",
-      "actual": "07:15",
-      "gate": "57",
-      "status": "DEPARTED",
-      "destination": "Orlando"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7672",
@@ -958,6 +940,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Cancun"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2328",
+      "expected": "09:25",
+      "actual": "09:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
