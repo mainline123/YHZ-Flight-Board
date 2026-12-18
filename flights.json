@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:15:20.586902Z",
+  "updated": "2026-12-18T11:30:26.125831Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "09:07",
+      "actual": "09:09",
       "gate": "27",
       "status": "ON TIME",
       "from": "Goose Bay"
@@ -464,15 +464,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2047",
-      "expected": "06:05",
-      "actual": "05:55",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD240",
@@ -994,6 +985,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1896",
+      "expected": "08:20",
+      "actual": "08:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Cancun"
     }
   ]
 }
