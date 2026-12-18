@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:45:34.872369Z",
+  "updated": "2026-12-18T00:00:33.778043Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,7 +36,7 @@
       "expected": "19:55",
       "actual": "19:36",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Deer Lake"
     },
     {
@@ -492,30 +492,12 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2496",
-      "expected": "18:40",
-      "actual": "18:51",
-      "gate": "10",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC665",
-      "expected": "18:50",
-      "actual": "18:50",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "19:20",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -946,7 +928,7 @@
       "flight": "AC2065",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
