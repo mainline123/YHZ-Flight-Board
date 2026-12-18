@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T22:30:23.990674Z",
+  "updated": "2026-12-18T22:45:19.458756Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2196",
-      "expected": "17:39",
-      "actual": "20:23",
-      "gate": "6",
-      "status": "DELAYED",
-      "from": "Deer Lake"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2060",
@@ -52,16 +43,16 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:01",
+      "actual": "20:06",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2062",
       "expected": "19:53",
-      "actual": "20:29",
+      "actual": "20:44",
       "gate": "18",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -121,6 +112,15 @@
       "from": "Montreal (YHU)"
     },
     {
+      "carrier": "Air Canada",
+      "flight": "AC2066",
+      "expected": "22:38",
+      "actual": "01:35",
+      "gate": "23",
+      "status": "EARLY",
+      "from": "Toronto (YYZ)"
+    },
+    {
       "carrier": "WestJet",
       "flight": "WS984",
       "expected": "23:15",
@@ -146,15 +146,6 @@
       "gate": "26",
       "status": "DELAYED",
       "from": "Cancun"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "00:05",
-      "actual": "00:05",
-      "gate": "12",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
@@ -497,6 +488,15 @@
       "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1897",
+      "expected": "19:35",
+      "actual": "19:35",
+      "gate": "23",
+      "status": "ON TIME",
+      "from": "Cancun"
     }
   ],
   "departures": [
@@ -506,7 +506,7 @@
       "expected": "17:45",
       "actual": "18:15",
       "gate": "12",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YHU)"
     },
     {
