@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:00:26.133205Z",
+  "updated": "2026-12-18T16:15:19.741613Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "12:02",
+      "actual": "12:03",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -88,7 +88,7 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:11",
+      "actual": "13:18",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -515,25 +515,34 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2058",
+      "expected": "13:03",
+      "actual": "13:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
     {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:50",
-      "gate": "12",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC663",
       "expected": "11:25",
-      "actual": "11:40",
+      "actual": "12:00",
       "gate": "18",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
