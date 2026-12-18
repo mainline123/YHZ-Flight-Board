@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T10:30:24.496235Z",
+  "updated": "2026-12-18T10:45:20.029707Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Transat",
-      "flight": "TS689",
-      "expected": "05:30",
-      "actual": "05:18",
-      "gate": "26",
-      "status": "ARRIVED",
-      "from": "Cancun"
-    },
     {
       "carrier": "WestJet",
       "flight": "WS670",
@@ -513,9 +504,9 @@
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
-      "actual": "06:35",
+      "actual": "06:45",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -531,9 +522,9 @@
       "carrier": "Porter",
       "flight": "PD490",
       "expected": "06:30",
-      "actual": "06:30",
+      "actual": "06:45",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
     {
