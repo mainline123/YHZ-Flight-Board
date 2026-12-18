@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-18T03:30:22.859985Z",
+  "updated": "2026-12-18T03:45:21.004079Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD556",
-      "expected": "22:20",
-      "actual": "00:32",
-      "gate": "56",
-      "status": "DELAYED",
-      "from": "Fort Lauderdale"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2044",
