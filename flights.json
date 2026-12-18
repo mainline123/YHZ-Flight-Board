@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:45:18.624802Z",
+  "updated": "2026-12-18T23:47:09.856425Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -106,7 +106,7 @@
       "carrier": "WestJet",
       "flight": "WS984",
       "expected": "23:15",
-      "actual": "23:15",
+      "actual": "23:05",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -143,7 +143,7 @@
       "flight": "AC670",
       "expected": "00:55",
       "actual": "00:55",
-      "gate": "24",
+      "gate": "28",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
