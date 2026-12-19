@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:30:22.809548Z",
+  "updated": "2026-12-19T04:45:18.955433Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Porter",
       "flight": "PD758",
       "expected": "23:59",
-      "actual": "00:36",
+      "actual": "00:33",
       "gate": "26",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Cancun"
     },
     {
@@ -36,14 +36,14 @@
       "expected": "00:15",
       "actual": "00:33",
       "gate": "27",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC670",
       "expected": "00:55",
-      "actual": "01:28",
+      "actual": "01:22",
       "gate": "28",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "02:16",
+      "actual": "02:36",
       "gate": "12",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -479,6 +479,15 @@
       "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2050",
+      "expected": "01:30",
+      "actual": "01:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
