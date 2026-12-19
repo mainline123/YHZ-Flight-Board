@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T20:45:18.596995Z",
+  "updated": "2026-12-19T21:00:37.945018Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC8244",
-      "expected": "15:49",
-      "actual": "16:21",
-      "gate": "12",
-      "status": "LATE",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Flair Airlines",
       "flight": "F8410",
@@ -106,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
+      "actual": "19:50",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
@@ -542,7 +533,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Kitchener-Waterloo"
     },
     {
@@ -558,7 +549,7 @@
       "carrier": "Air Canada",
       "flight": "AC7669",
       "expected": "16:40",
-      "actual": "17:00",
+      "actual": "17:10",
       "gate": "57",
       "status": "DELAYED",
       "destination": "Boston"
@@ -567,9 +558,9 @@
       "carrier": "Air Canada",
       "flight": "AC8243",
       "expected": "16:50",
-      "actual": "16:55",
+      "actual": "17:05",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -603,9 +594,9 @@
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
-      "actual": "18:55",
+      "actual": "19:20",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -1030,6 +1021,33 @@
       "gate": "23",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS636",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "26",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7691",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "6",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2506",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "12",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
     }
   ]
 }
