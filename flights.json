@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-19T19:15:20.201874Z",
+  "updated": "2026-12-19T19:30:21.771796Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "14:08",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7201",
       "expected": "15:15",
-      "actual": "15:08",
+      "actual": "15:11",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:49",
-      "actual": "16:07",
+      "actual": "16:14",
       "gate": "12",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -106,9 +97,9 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:53",
+      "actual": "18:13",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -142,9 +133,9 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "19:35",
-      "actual": "19:35",
+      "actual": "19:55",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Cancun"
     },
     {
@@ -515,25 +506,25 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS367",
+      "expected": "16:20",
+      "actual": "16:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montego Bay"
     }
   ],
   "departures": [
     {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:10",
-      "gate": "56",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2494",
       "expected": "15:15",
-      "actual": "15:15",
+      "actual": "16:00",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -1012,6 +1003,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD208",
+      "expected": "16:20",
+      "actual": "16:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
