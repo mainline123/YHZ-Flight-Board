@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T01:15:19.469487Z",
+  "updated": "2026-12-19T01:30:22.763206Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2497",
-      "expected": "20:21",
-      "actual": "22:12",
-      "gate": "6",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7668",
@@ -70,7 +61,7 @@
       "carrier": "WestJet",
       "flight": "WS984",
       "expected": "23:15",
-      "actual": "23:03",
+      "actual": "23:12",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -515,6 +506,15 @@
       "gate": "10",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD556",
+      "expected": "22:20",
+      "actual": "22:20",
+      "gate": "57",
+      "status": "ON TIME",
+      "from": "Fort Lauderdale"
     }
   ],
   "departures": [
