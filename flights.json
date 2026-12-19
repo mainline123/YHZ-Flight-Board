@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T02:30:22.622316Z",
+  "updated": "2026-12-19T02:45:28.385322Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2048",
-      "expected": "21:25",
-      "actual": "22:46",
-      "gate": "20",
-      "status": "DELAYED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD493",
@@ -58,6 +49,15 @@
       "from": "Cancun"
     },
     {
+      "carrier": "Porter",
+      "flight": "PD211",
+      "expected": "00:05",
+      "actual": "00:05",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:15",
@@ -70,16 +70,16 @@
       "carrier": "Air Canada",
       "flight": "AC670",
       "expected": "00:55",
-      "actual": "00:55",
+      "actual": "01:16",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2086",
       "expected": "01:50",
-      "actual": "01:43",
+      "actual": "01:52",
       "gate": "24",
       "status": "ON TIME",
       "from": "Nassau"
@@ -115,7 +115,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:05",
+      "actual": "04:58",
       "gate": "24",
       "status": "ON TIME",
       "from": "Edmonton"
