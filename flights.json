@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:45:20.415367Z",
+  "updated": "2026-12-19T20:00:36.893649Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Porter",
       "flight": "PD207",
       "expected": "15:25",
-      "actual": "16:26",
+      "actual": "17:17",
       "gate": "10",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -54,7 +54,7 @@
       "expected": "15:55",
       "actual": "15:53",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Kitchener-Waterloo"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:03",
+      "actual": "17:12",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Gander"
@@ -133,7 +133,7 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "19:35",
-      "actual": "19:55",
+      "actual": "19:56",
       "gate": "23",
       "status": "DELAYED",
       "from": "Cancun"
@@ -1012,6 +1012,33 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7678",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8243",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
