@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:45:19.370003Z",
+  "updated": "2026-12-19T06:00:25.276654Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "01:50",
       "actual": "01:45",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Nassau"
     },
     {
