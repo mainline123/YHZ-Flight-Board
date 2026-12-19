@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:15:17.657407Z",
+  "updated": "2026-12-19T12:30:23.864584Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8650",
       "expected": "10:15",
-      "actual": "10:05",
+      "actual": "10:02",
       "gate": "18",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -443,27 +443,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "St. John's"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS2174",
-      "expected": "07:10",
-      "actual": "07:19",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC7685",
-      "expected": "07:15",
-      "actual": "07:15",
-      "gate": "2C",
+      "flight": "AC7707",
+      "expected": "09:07",
+      "actual": "09:07",
+      "gate": "-",
       "status": "ON TIME",
-      "destination": "Ottawa"
-    },
+      "from": "Goose Bay"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC7672",
@@ -479,7 +470,7 @@
       "expected": "08:20",
       "actual": "08:20",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Cancun"
     },
     {
@@ -922,6 +913,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2328",
+      "expected": "09:25",
+      "actual": "09:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
     }
   ]
 }
