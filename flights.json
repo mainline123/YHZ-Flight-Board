@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T04:15:20.016809Z",
+  "updated": "2026-12-19T04:30:22.809548Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS984",
-      "expected": "23:15",
-      "actual": "23:09",
-      "gate": "16",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2499",
@@ -36,7 +27,7 @@
       "expected": "00:05",
       "actual": "00:05",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC670",
       "expected": "00:55",
-      "actual": "01:34",
+      "actual": "01:28",
       "gate": "28",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -61,7 +52,7 @@
       "carrier": "Air Canada",
       "flight": "AC2086",
       "expected": "01:50",
-      "actual": "01:43",
+      "actual": "01:45",
       "gate": "24",
       "status": "ON TIME",
       "from": "Nassau"
@@ -70,7 +61,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:46",
+      "actual": "02:00",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -88,7 +79,7 @@
       "carrier": "Air Transat",
       "flight": "TS637",
       "expected": "04:15",
-      "actual": "04:15",
+      "actual": "04:10",
       "gate": "28",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -97,7 +88,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "04:58",
+      "actual": "05:00",
       "gate": "24",
       "status": "ON TIME",
       "from": "Edmonton"
