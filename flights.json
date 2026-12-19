@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:15:35.055722Z",
+  "updated": "2026-12-19T00:30:23.191702Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:05",
+      "actual": "20:11",
       "gate": "2C",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "22:46",
+      "actual": "23:01",
       "gate": "23",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2048",
       "expected": "21:25",
-      "actual": "21:52",
+      "actual": "22:17",
       "gate": "20",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -497,6 +497,33 @@
       "gate": "2C",
       "status": "ON TIME",
       "from": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7668",
+      "expected": "21:09",
+      "actual": "21:09",
+      "gate": "56",
+      "status": "ON TIME",
+      "from": "Boston"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD560",
+      "expected": "21:19",
+      "actual": "21:19",
+      "gate": "54",
+      "status": "ON TIME",
+      "from": "Orlando"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC668",
+      "expected": "21:25",
+      "actual": "21:25",
+      "gate": "20",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
