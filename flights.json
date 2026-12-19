@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:30:20.836054Z",
+  "updated": "2026-12-19T09:45:20.842811Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:09",
+      "actual": "05:23",
       "gate": "28",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Edmonton"
     },
     {
@@ -89,8 +89,8 @@
       "flight": "AC2056",
       "expected": "11:13",
       "actual": "11:13",
-      "gate": "22",
-      "status": "ON TIME",
+      "gate": "-",
+      "status": "CANCELLED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -470,14 +470,14 @@
       "expected": "05:10",
       "actual": "05:00",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
       "carrier": "WestJet",
       "flight": "WS801",
       "expected": "06:00",
-      "actual": "06:00",
+      "actual": "06:13",
       "gate": "28",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
@@ -685,8 +685,8 @@
       "flight": "AC2067",
       "expected": "12:10",
       "actual": "12:10",
-      "gate": "22",
-      "status": "ON TIME",
+      "gate": "-",
+      "status": "CANCELLED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -958,6 +958,42 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD240",
+      "expected": "06:25",
+      "actual": "06:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD200",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD490",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "27",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS671",
+      "expected": "06:30",
+      "actual": "06:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Calgary"
     }
   ]
 }
