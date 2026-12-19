@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:45:21.141338Z",
+  "updated": "2026-12-19T02:00:24.740126Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,16 +16,16 @@
       "carrier": "Porter",
       "flight": "PD560",
       "expected": "21:19",
-      "actual": "21:49",
+      "actual": "21:51",
       "gate": "54",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Orlando"
     },
     {
       "carrier": "Flair Airlines",
       "flight": "F8652",
       "expected": "21:20",
-      "actual": "23:36",
+      "actual": "23:19",
       "gate": "23",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -34,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC2048",
       "expected": "21:25",
-      "actual": "22:44",
+      "actual": "22:46",
       "gate": "20",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -43,7 +43,7 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "22:09",
+      "actual": "22:37",
       "gate": "10",
       "status": "DELAYED",
       "from": "Montreal (YHU)"
@@ -88,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:15",
-      "actual": "00:15",
+      "actual": "00:17",
       "gate": "27",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -115,7 +115,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:55",
+      "actual": "01:44",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -515,23 +515,23 @@
       "gate": "57",
       "status": "ON TIME",
       "from": "Fort Lauderdale"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC618",
+      "expected": "22:38",
+      "actual": "22:38",
+      "gate": "16",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7708",
-      "expected": "20:35",
-      "actual": "20:35",
-      "gate": "2A",
-      "status": "DEPARTED",
-      "destination": "Goose Bay"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2429",
       "expected": "21:05",
-      "actual": "22:25",
+      "actual": "23:30",
       "gate": "6",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -540,7 +540,7 @@
       "carrier": "Flair Airlines",
       "flight": "F8653",
       "expected": "22:05",
-      "actual": "23:20",
+      "actual": "23:50",
       "gate": "23",
       "status": "DELAYED",
       "destination": "Toronto (YYZ)"
