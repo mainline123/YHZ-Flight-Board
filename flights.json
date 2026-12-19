@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:12:20.698461Z",
+  "updated": "2026-12-19T19:15:20.201874Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -518,15 +518,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2063",
-      "expected": "14:05",
-      "actual": "14:45",
-      "gate": "22",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3471",
