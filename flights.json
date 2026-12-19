@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:30:23.191702Z",
+  "updated": "2026-12-19T00:45:20.595889Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -34,7 +34,7 @@
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "21:52",
+      "actual": "22:12",
       "gate": "6",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -115,7 +115,7 @@
       "carrier": "Porter",
       "flight": "PD758",
       "expected": "23:59",
-      "actual": "00:53",
+      "actual": "00:36",
       "gate": "26",
       "status": "DELAYED",
       "from": "Cancun"
@@ -524,6 +524,15 @@
       "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "2A",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
@@ -542,7 +551,7 @@
       "expected": "20:25",
       "actual": "20:25",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Kitchener-Waterloo"
     },
     {
