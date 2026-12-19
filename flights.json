@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:00:24.122152Z",
+  "updated": "2026-12-19T16:15:19.058620Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -497,27 +497,45 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
-    }
-  ],
-  "departures": [
+    },
     {
-      "carrier": "Flair Airlines",
-      "flight": "F8651",
-      "expected": "11:00",
-      "actual": "11:00",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
+      "carrier": "Porter",
+      "flight": "PD2195",
+      "expected": "12:57",
+      "actual": "12:57",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YTZ)"
     },
     {
       "carrier": "Air Canada",
-      "flight": "AC868",
-      "expected": "11:00",
-      "actual": "11:20",
-      "gate": "24",
-      "status": "LATE",
-      "destination": "London (LHR)"
+      "flight": "AC610",
+      "expected": "12:58",
+      "actual": "12:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2070",
+      "expected": "12:58",
+      "actual": "12:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7673",
+      "expected": "13:01",
+      "actual": "13:01",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC663",
@@ -1003,6 +1021,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD757",
+      "expected": "13:05",
+      "actual": "13:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Cancun"
     }
   ]
 }
