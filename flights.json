@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-19T05:00:23.876047Z",
+  "updated": "2026-12-19T05:15:33.850666Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "23:51",
-      "actual": "04:08",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD758",
-      "expected": "23:59",
-      "actual": "00:33",
-      "gate": "26",
-      "status": "LATE",
-      "from": "Cancun"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "00:05",
-      "actual": "00:05",
-      "gate": "12",
-      "status": "ARRIVED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2050",
@@ -97,7 +70,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:34",
+      "actual": "05:48",
       "gate": "28",
       "status": "ON TIME",
       "from": "Calgary"
@@ -171,7 +144,7 @@
       "expected": "11:13",
       "actual": "11:13",
       "gate": "22",
-      "status": "CANCELLED",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
@@ -473,6 +446,15 @@
     },
     {
       "carrier": "Porter",
+      "flight": "PD211",
+      "expected": "23:50",
+      "actual": "23:50",
+      "gate": "12",
+      "status": "EARLY",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:51",
       "actual": "23:51",
@@ -488,6 +470,24 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS800",
+      "expected": "01:55",
+      "actual": "01:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2064",
+      "expected": "01:58",
+      "actual": "01:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
@@ -722,7 +722,7 @@
       "expected": "12:10",
       "actual": "12:10",
       "gate": "22",
-      "status": "CANCELLED",
+      "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
     {
