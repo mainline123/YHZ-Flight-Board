@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T15:45:19.510681Z",
+  "updated": "2026-12-19T16:00:24.122152Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC662",
-      "expected": "10:35",
-      "actual": "10:31",
-      "gate": "20",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2056",
@@ -27,7 +18,7 @@
       "expected": "11:22",
       "actual": "11:36",
       "gate": "3",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Montreal (YHU)"
     },
     {
@@ -54,7 +45,7 @@
       "expected": "11:58",
       "actual": "11:34",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
@@ -88,9 +79,9 @@
       "carrier": "United Airlines",
       "flight": "UA3531",
       "expected": "13:24",
-      "actual": "13:51",
+      "actual": "13:29",
       "gate": "56",
-      "status": "DELAYED",
+      "status": "ON TIME",
       "from": "Newark"
     },
     {
