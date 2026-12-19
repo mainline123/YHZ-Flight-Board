@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:30:21.387819Z",
+  "updated": "2026-12-19T15:45:19.510681Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -36,7 +36,7 @@
       "expected": "11:34",
       "actual": "11:34",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -54,7 +54,7 @@
       "expected": "11:58",
       "actual": "11:34",
       "gate": "2C",
-      "status": "EARLY",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC2058",
       "expected": "13:03",
-      "actual": "13:15",
+      "actual": "13:13",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -510,24 +510,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7674",
-      "expected": "10:30",
-      "actual": "10:30",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2069",
-      "expected": "10:30",
-      "actual": "10:45",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Flair Airlines",
       "flight": "F8651",
       "expected": "11:00",
@@ -542,7 +524,7 @@
       "expected": "11:00",
       "actual": "11:20",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "London (LHR)"
     },
     {
@@ -551,7 +533,7 @@
       "expected": "11:25",
       "actual": "11:30",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -1012,6 +994,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD559",
+      "expected": "12:30",
+      "actual": "12:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Orlando"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7696",
+      "expected": "12:35",
+      "actual": "12:35",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Gander"
     }
   ]
 }
