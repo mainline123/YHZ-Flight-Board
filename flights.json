@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:45:28.385322Z",
+  "updated": "2026-12-19T03:00:24.511781Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "22:37",
+      "actual": "22:41",
       "gate": "10",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Montreal (YHU)"
     },
     {
@@ -25,7 +25,7 @@
       "carrier": "WestJet",
       "flight": "WS984",
       "expected": "23:15",
-      "actual": "23:12",
+      "actual": "23:14",
       "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
