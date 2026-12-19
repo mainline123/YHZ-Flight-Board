@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:45:18.955433Z",
+  "updated": "2026-12-19T05:00:23.876047Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "23:59",
       "actual": "00:33",
       "gate": "26",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Cancun"
     },
     {
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "02:36",
+      "actual": "02:46",
       "gate": "12",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -79,7 +79,7 @@
       "carrier": "Air Transat",
       "flight": "TS637",
       "expected": "04:15",
-      "actual": "04:10",
+      "actual": "04:14",
       "gate": "28",
       "status": "ON TIME",
       "from": "Punta Cana"
@@ -88,7 +88,7 @@
       "carrier": "WestJet",
       "flight": "WS576",
       "expected": "05:05",
-      "actual": "05:00",
+      "actual": "05:11",
       "gate": "24",
       "status": "ON TIME",
       "from": "Edmonton"
