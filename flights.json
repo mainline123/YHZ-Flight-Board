@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:06:00.584900Z",
+  "updated": "2026-12-19T03:15:16.808425Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -70,7 +70,7 @@
       "carrier": "Air Canada",
       "flight": "AC2086",
       "expected": "01:50",
-      "actual": "01:52",
+      "actual": "01:43",
       "gate": "24",
       "status": "ON TIME",
       "from": "Nassau"
