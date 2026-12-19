@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:00:25.008671Z",
+  "updated": "2026-12-19T11:15:19.713412Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "09:07",
+      "actual": "08:30",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Goose Bay"
     },
     {
@@ -439,33 +439,6 @@
   "departures": [
     {
       "carrier": "WestJet",
-      "flight": "WS801",
-      "expected": "06:00",
-      "actual": "06:38",
-      "gate": "28",
-      "status": "LATE",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2059",
-      "expected": "06:00",
-      "actual": "05:50",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2047",
-      "expected": "06:05",
-      "actual": "06:35",
-      "gate": "20",
-      "status": "LATE",
-      "destination": "Montreal (YUL)"
-    },
-    {
-      "carrier": "WestJet",
       "flight": "WS577",
       "expected": "06:15",
       "actual": "06:25",
@@ -497,7 +470,7 @@
       "expected": "06:30",
       "actual": "06:40",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YHU)"
     },
     {
@@ -515,7 +488,7 @@
       "expected": "07:00",
       "actual": "07:00",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -976,6 +949,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7672",
+      "expected": "08:05",
+      "actual": "08:05",
+      "gate": "2A",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
