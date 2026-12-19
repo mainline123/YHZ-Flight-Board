@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:45:27.322651Z",
+  "updated": "2026-12-19T22:00:23.582734Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -8,7 +8,7 @@
       "flight": "PD2428",
       "expected": "17:02",
       "actual": "19:41",
-      "gate": "6",
+      "gate": "10",
       "status": "DELAYED",
       "from": "St. John's"
     },
@@ -224,7 +224,7 @@
       "flight": "WS670",
       "expected": "05:40",
       "actual": "05:40",
-      "gate": "23",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
     },
@@ -519,33 +519,6 @@
   ],
   "departures": [
     {
-      "carrier": "Flair Airlines",
-      "flight": "F8411",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "18",
-      "status": "DEPARTED",
-      "destination": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7678",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "2C",
-      "status": "DEPARTED",
-      "destination": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "17:30",
-      "gate": "57",
-      "status": "DELAYED",
-      "destination": "Boston"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC8243",
       "expected": "16:50",
@@ -568,7 +541,7 @@
       "flight": "PD2506",
       "expected": "17:45",
       "actual": "20:15",
-      "gate": "6",
+      "gate": "10",
       "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
