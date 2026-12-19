@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:15:20.648324Z",
+  "updated": "2026-12-19T21:30:22.493914Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "17:03",
       "actual": "17:12",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "LATE",
       "from": "Gander"
     },
     {
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC606",
       "expected": "18:38",
-      "actual": "19:15",
+      "actual": "18:59",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -143,7 +143,7 @@
       "flight": "PD493",
       "expected": "21:50",
       "actual": "21:50",
-      "gate": "10",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
     },
@@ -233,7 +233,7 @@
       "flight": "PD2426",
       "expected": "08:45",
       "actual": "08:45",
-      "gate": "12",
+      "gate": "10",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -497,6 +497,15 @@
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1781",
+      "expected": "18:20",
+      "actual": "18:20",
+      "gate": "27",
+      "status": "ON TIME",
+      "from": "Punta Cana"
     }
   ],
   "departures": [
@@ -524,7 +533,7 @@
       "expected": "16:40",
       "actual": "16:40",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "St. John's"
     },
     {
@@ -558,7 +567,7 @@
       "carrier": "Porter",
       "flight": "PD2506",
       "expected": "17:45",
-      "actual": "18:15",
+      "actual": "20:15",
       "gate": "6",
       "status": "DELAYED",
       "destination": "Montreal (YHU)"
@@ -784,7 +793,7 @@
       "flight": "PD2426",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "12",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Hamilton"
     },
@@ -793,7 +802,7 @@
       "flight": "PD202",
       "expected": "10:00",
       "actual": "10:00",
-      "gate": "10",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
