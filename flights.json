@@ -1,31 +1,13 @@
 {
-  "updated": "2026-12-19T21:00:37.945018Z",
+  "updated": "2026-12-19T21:15:20.648324Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Flair Airlines",
-      "flight": "F8410",
-      "expected": "15:55",
-      "actual": "15:55",
-      "gate": "18",
-      "status": "ARRIVED",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "16:32",
-      "gate": "57",
-      "status": "LATE",
-      "from": "Newark"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "19:11",
+      "actual": "19:41",
       "gate": "6",
       "status": "DELAYED",
       "from": "St. John's"
@@ -43,7 +25,7 @@
       "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:16",
-      "actual": "17:33",
+      "actual": "17:58",
       "gate": "3",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -61,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC606",
       "expected": "18:38",
-      "actual": "19:13",
+      "actual": "19:15",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -506,18 +488,18 @@
       "gate": "16",
       "status": "ON TIME",
       "from": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "20",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "6",
-      "status": "DEPARTED",
-      "destination": "Deer Lake"
-    },
     {
       "carrier": "Porter",
       "flight": "PD208",
