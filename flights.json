@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-20T16:45:18.976653Z",
+  "updated": "2026-12-20T17:00:22.988515Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "11:35",
-      "actual": "11:52",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Hamilton"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7688",
@@ -27,7 +18,7 @@
       "expected": "12:00",
       "actual": "12:38",
       "gate": "24",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "London (LHR)"
     },
     {
@@ -36,7 +27,7 @@
       "expected": "12:10",
       "actual": "12:24",
       "gate": "16",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -72,7 +63,7 @@
       "expected": "13:01",
       "actual": "12:50",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "St. John's"
     },
     {
@@ -97,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "16:00",
+      "actual": "16:15",
       "gate": "2C",
       "status": "DELAYED",
       "from": "St. John's"
@@ -142,9 +133,9 @@
       "carrier": "Air Transat",
       "flight": "TS367",
       "expected": "16:20",
-      "actual": "16:20",
+      "actual": "15:53",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Montego Bay"
     },
     {
@@ -241,7 +232,7 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
+      "actual": "20:05",
       "gate": "2C",
       "status": "ON TIME",
       "from": "Deer Lake"
@@ -1057,6 +1048,24 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Fort Lauderdale"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2195",
+      "expected": "13:40",
+      "actual": "13:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7689",
+      "expected": "13:45",
+      "actual": "13:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
     }
   ]
 }
