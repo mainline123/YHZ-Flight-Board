@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-20T03:45:20.186877Z",
+  "updated": "2026-12-20T04:00:24.563935Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC618",
-      "expected": "22:38",
-      "actual": "22:17",
-      "gate": "16",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD211",
@@ -25,7 +16,7 @@
       "carrier": "Porter",
       "flight": "PD2499",
       "expected": "23:51",
-      "actual": "00:52",
+      "actual": "01:19",
       "gate": "3",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -34,25 +25,25 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "01:30",
-      "actual": "01:30",
+      "actual": "01:45",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "01:40",
+      "actual": "02:00",
       "gate": "12",
-      "status": "EARLY",
+      "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "01:58",
+      "actual": "02:08",
       "gate": "23",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -61,9 +52,9 @@
       "carrier": "Air Transat",
       "flight": "TS685",
       "expected": "04:35",
-      "actual": "04:35",
+      "actual": "04:04",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Cancun"
     },
     {
@@ -494,6 +485,15 @@
       "flight": "AC2050",
       "expected": "00:05",
       "actual": "00:05",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC670",
+      "expected": "00:55",
+      "actual": "00:55",
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
