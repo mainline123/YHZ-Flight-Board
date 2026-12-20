@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:45:20.746740Z",
+  "updated": "2026-12-20T19:00:34.811925Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "17:15",
+      "actual": "17:35",
       "gate": "2C",
       "status": "DELAYED",
       "from": "St. John's"
@@ -43,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:57",
-      "actual": "15:56",
+      "actual": "15:46",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -106,9 +106,9 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "17:39",
+      "actual": "18:26",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Deer Lake"
     },
     {
@@ -501,24 +501,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "13:40",
-      "actual": "14:35",
-      "gate": "10",
-      "status": "DELAYED",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7689",
-      "expected": "13:45",
-      "actual": "13:45",
-      "gate": "2C",
-      "status": "LATE",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC613",
       "expected": "13:55",
@@ -531,9 +513,9 @@
       "carrier": "Air Canada",
       "flight": "AC2063",
       "expected": "13:55",
-      "actual": "14:10",
+      "actual": "15:00",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -576,7 +558,7 @@
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
-      "actual": "17:55",
+      "actual": "18:15",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
@@ -667,7 +649,7 @@
       "flight": "2T802",
       "expected": "19:30",
       "actual": "13:00",
-      "gate": "24",
+      "gate": "-",
       "status": "DELAYED",
       "destination": "Bermuda"
     },
