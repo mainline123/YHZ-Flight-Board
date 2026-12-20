@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-20T04:45:18.484836Z",
+  "updated": "2026-12-20T05:00:26.809754Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD211",
-      "expected": "23:50",
-      "actual": "01:30",
-      "gate": "12",
-      "status": "EARLY",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "23:51",
-      "actual": "01:19",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC2050",
@@ -34,7 +16,7 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "02:10",
+      "actual": "02:31",
       "gate": "12",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -43,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "02:28",
+      "actual": "02:44",
       "gate": "23",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -61,7 +43,7 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:29",
+      "actual": "05:26",
       "gate": "20",
       "status": "ON TIME",
       "from": "Calgary"
@@ -79,9 +61,9 @@
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "09:07",
+      "actual": "09:22",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Goose Bay"
     },
     {
@@ -497,6 +479,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS800",
+      "expected": "01:55",
+      "actual": "01:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
