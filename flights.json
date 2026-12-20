@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-20T17:15:18.421027Z",
+  "updated": "2026-12-20T17:30:38.004004Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
       "carrier": "Porter",
-      "flight": "PD201",
-      "expected": "12:10",
-      "actual": "12:24",
-      "gate": "16",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD2195",
       "expected": "12:57",
-      "actual": "12:57",
+      "actual": "13:08",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YTZ)"
     },
     {
@@ -36,7 +27,7 @@
       "expected": "12:58",
       "actual": "13:15",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -54,7 +45,7 @@
       "expected": "13:24",
       "actual": "13:18",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -80,7 +71,7 @@
       "flight": "AC7690",
       "expected": "15:23",
       "actual": "15:23",
-      "gate": "2A",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -506,18 +497,18 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2327",
+      "expected": "14:08",
+      "actual": "14:08",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2427",
-      "expected": "12:15",
-      "actual": "13:00",
-      "gate": "10",
-      "status": "LATE",
-      "destination": "St. John's"
-    },
     {
       "carrier": "Porter",
       "flight": "PD559",
@@ -549,9 +540,9 @@
       "carrier": "Air Canada",
       "flight": "AC665",
       "expected": "13:25",
-      "actual": "13:35",
+      "actual": "13:50",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -720,7 +711,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T802",
       "expected": "19:30",
-      "actual": "12:30",
+      "actual": "15:30",
       "gate": "24",
       "status": "DELAYED",
       "destination": "Bermuda"
@@ -1048,6 +1039,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Newark"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8659",
+      "expected": "14:20",
+      "actual": "14:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
