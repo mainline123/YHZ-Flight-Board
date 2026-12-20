@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:00:24.614855Z",
+  "updated": "2026-12-20T20:15:20.675308Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -43,9 +43,9 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:53",
+      "actual": "15:57",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Newark"
     },
     {
@@ -79,7 +79,7 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:20",
+      "actual": "17:36",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Gander"
@@ -88,7 +88,7 @@
       "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:16",
-      "actual": "17:49",
+      "actual": "18:14",
       "gate": "10",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -106,7 +106,7 @@
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:59",
+      "actual": "18:03",
       "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
@@ -506,18 +506,27 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Orlando"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "14:50",
-      "actual": "17:25",
-      "gate": "6",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7704",
@@ -1021,6 +1030,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1725",
+      "expected": "17:00",
+      "actual": "17:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Tampa"
     }
   ]
 }
