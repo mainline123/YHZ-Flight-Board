@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:15:20.631607Z",
+  "updated": "2026-12-20T18:30:20.825934Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Porter",
       "flight": "PD2327",
       "expected": "14:08",
-      "actual": "19:09",
+      "actual": "20:23",
       "gate": "10",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7677",
       "expected": "15:21",
-      "actual": "16:45",
+      "actual": "17:15",
       "gate": "2C",
       "status": "DELAYED",
       "from": "St. John's"
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7664",
       "expected": "15:58",
-      "actual": "15:58",
+      "actual": "15:53",
       "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
@@ -486,9 +486,9 @@
       "carrier": "Air Canada",
       "flight": "AC665",
       "expected": "13:25",
-      "actual": "13:50",
+      "actual": "14:15",
       "gate": "24",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -533,7 +533,7 @@
       "expected": "14:10",
       "actual": "14:10",
       "gate": "57",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Newark"
     },
     {
