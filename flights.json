@@ -1,35 +1,8 @@
 {
-  "updated": "2026-12-20T00:45:20.844551Z",
+  "updated": "2026-12-20T01:00:25.242848Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC1897",
-      "expected": "19:35",
-      "actual": "19:51",
-      "gate": "23",
-      "status": "LATE",
-      "from": "Cancun"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7692",
-      "expected": "19:48",
-      "actual": "19:58",
-      "gate": "2C",
-      "status": "LATE",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2062",
-      "expected": "19:53",
-      "actual": "20:19",
-      "gate": "18",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC7705",
@@ -43,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:30",
+      "actual": "21:45",
       "gate": "56",
       "status": "DELAYED",
       "from": "Boston"
@@ -61,7 +34,7 @@
       "carrier": "Air Canada",
       "flight": "AC668",
       "expected": "21:25",
-      "actual": "21:54",
+      "actual": "21:56",
       "gate": "20",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -97,9 +70,9 @@
       "carrier": "Air Canada",
       "flight": "AC618",
       "expected": "22:38",
-      "actual": "22:39",
+      "actual": "22:23",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Toronto (YYZ)"
     },
     {
@@ -533,18 +506,18 @@
       "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD493",
+      "expected": "21:50",
+      "actual": "21:50",
+      "gate": "12",
+      "status": "ON TIME",
+      "from": "Montreal (YHU)"
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC607",
-      "expected": "19:35",
-      "actual": "20:00",
-      "gate": "16",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Porter",
       "flight": "PD210",
@@ -576,7 +549,7 @@
       "carrier": "Air Canada",
       "flight": "AC7708",
       "expected": "20:35",
-      "actual": "20:50",
+      "actual": "21:20",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "Goose Bay"
