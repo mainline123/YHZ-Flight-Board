@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:45:17.131937Z",
+  "updated": "2026-12-20T06:00:26.598956Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -9,7 +9,7 @@
       "expected": "01:30",
       "actual": "01:44",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "LATE",
       "from": "Montreal (YUL)"
     },
     {
@@ -497,6 +497,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS2175",
+      "expected": "02:40",
+      "actual": "02:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Cancun"
     }
   ],
   "departures": [
@@ -513,9 +522,9 @@
       "carrier": "WestJet",
       "flight": "WS2624",
       "expected": "05:00",
-      "actual": "05:00",
+      "actual": "05:15",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Cancun"
     },
     {
