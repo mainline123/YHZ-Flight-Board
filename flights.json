@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:45:36.317794Z",
+  "updated": "2026-12-20T15:00:24.908607Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC2056",
       "expected": "11:03",
-      "actual": "10:59",
+      "actual": "10:58",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC7688",
       "expected": "11:58",
-      "actual": "12:20",
+      "actual": "12:19",
       "gate": "2A",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -106,9 +106,9 @@
       "carrier": "Air Canada",
       "flight": "AC2070",
       "expected": "12:58",
-      "actual": "12:54",
+      "actual": "13:29",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -639,9 +639,9 @@
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
-      "actual": "12:35",
+      "actual": "12:55",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Gander"
     },
     {
