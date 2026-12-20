@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:45:19.620449Z",
+  "updated": "2026-12-20T12:57:31.170155Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -16,7 +16,7 @@
       "carrier": "Air Canada",
       "flight": "AC7707",
       "expected": "09:07",
-      "actual": "09:15",
+      "actual": "09:14",
       "gate": "27",
       "status": "ON TIME",
       "from": "Goose Bay"
@@ -142,7 +142,7 @@
       "carrier": "Air Canada",
       "flight": "AC2070",
       "expected": "12:58",
-      "actual": "12:58",
+      "actual": "12:59",
       "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
