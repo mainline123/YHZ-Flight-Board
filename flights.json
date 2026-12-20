@@ -1,40 +1,13 @@
 {
-  "updated": "2026-12-20T22:00:24.333624Z",
+  "updated": "2026-12-20T22:15:17.019826Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
       "carrier": "Porter",
-      "flight": "PD1499",
-      "expected": "17:00",
-      "actual": "17:35",
-      "gate": "6",
-      "status": "LATE",
-      "from": "Moncton"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2428",
-      "expected": "17:02",
-      "actual": "18:17",
-      "gate": "12",
-      "status": "DELAYED",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7695",
-      "expected": "17:03",
-      "actual": "17:32",
-      "gate": "2A",
-      "status": "LATE",
-      "from": "Gander"
-    },
-    {
-      "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:16",
-      "actual": "19:04",
+      "actual": "19:43",
       "gate": "10",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -43,7 +16,7 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "20:41",
+      "actual": "21:51",
       "gate": "16",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -613,7 +586,7 @@
       "flight": "AC7708",
       "expected": "20:35",
       "actual": "20:35",
-      "gate": "2C",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Goose Bay"
     },
