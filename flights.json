@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-20T07:45:19.411788Z",
+  "updated": "2026-12-20T08:00:41.515269Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
+    {
+      "carrier": "Porter",
+      "flight": "PD2499",
+      "expected": "04:00",
+      "actual": "04:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Moncton"
+    },
     {
       "carrier": "Air Transat",
       "flight": "TS685",
@@ -124,9 +133,9 @@
       "carrier": "Air Canada",
       "flight": "AC869",
       "expected": "12:00",
-      "actual": "12:00",
+      "actual": "12:21",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "London (LHR)"
     },
     {
@@ -245,6 +254,15 @@
       "gate": "26",
       "status": "ON TIME",
       "from": "Montego Bay"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD1499",
+      "expected": "17:00",
+      "actual": "17:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Moncton"
     },
     {
       "carrier": "Porter",
