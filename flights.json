@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:15:18.859193Z",
+  "updated": "2026-12-20T11:30:21.362339Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -483,15 +483,6 @@
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC2047",
-      "expected": "06:05",
-      "actual": "05:55",
-      "gate": "26",
-      "status": "DEPARTED",
-      "destination": "Montreal (YUL)"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD240",
       "expected": "06:25",
@@ -533,7 +524,7 @@
       "expected": "07:00",
       "actual": "07:00",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
