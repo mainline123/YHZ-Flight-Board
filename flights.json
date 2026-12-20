@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:00:23.540174Z",
+  "updated": "2026-12-20T10:15:20.021546Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -493,24 +493,6 @@
   "departures": [
     {
       "carrier": "Air Canada",
-      "flight": "AC2057",
-      "expected": "05:00",
-      "actual": "04:50",
-      "gate": "23",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "WestJet",
-      "flight": "WS2624",
-      "expected": "05:00",
-      "actual": "05:07",
-      "gate": "22",
-      "status": "DEPARTED",
-      "destination": "Cancun"
-    },
-    {
-      "carrier": "Air Canada",
       "flight": "AC661",
       "expected": "05:10",
       "actual": "05:20",
@@ -533,16 +515,16 @@
       "expected": "06:00",
       "actual": "06:00",
       "gate": "28",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montego Bay"
     },
     {
       "carrier": "WestJet",
       "flight": "WS801",
       "expected": "06:00",
-      "actual": "06:00",
+      "actual": "05:56",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -551,7 +533,7 @@
       "expected": "06:05",
       "actual": "05:55",
       "gate": "26",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Montreal (YUL)"
     },
     {
@@ -1057,6 +1039,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Calgary"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC605",
+      "expected": "07:00",
+      "actual": "07:00",
+      "gate": "22",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
