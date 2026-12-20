@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:30:38.004004Z",
+  "updated": "2026-12-20T17:35:52.207494Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -178,7 +178,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T801",
       "expected": "18:30",
-      "actual": "11:30",
+      "actual": "14:30",
       "gate": "24",
       "status": "DELAYED",
       "from": "Bermuda"
