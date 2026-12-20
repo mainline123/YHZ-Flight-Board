@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:00:24.563935Z",
+  "updated": "2026-12-20T04:15:29.067306Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,7 +7,7 @@
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:50",
-      "actual": "00:45",
+      "actual": "01:30",
       "gate": "12",
       "status": "EARLY",
       "from": "Toronto (YYZ)"
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "01:30",
-      "actual": "01:45",
+      "actual": "01:47",
       "gate": "26",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -34,18 +34,18 @@
       "carrier": "WestJet",
       "flight": "WS800",
       "expected": "01:55",
-      "actual": "02:00",
+      "actual": "02:10",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC2064",
       "expected": "01:58",
-      "actual": "02:08",
+      "actual": "02:28",
       "gate": "23",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -694,7 +694,7 @@
       "flight": "PD1210",
       "expected": "11:00",
       "actual": "11:00",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
