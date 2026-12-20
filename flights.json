@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-20T20:30:31.607793Z",
+  "updated": "2026-12-20T20:45:19.026863Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD207",
-      "expected": "15:25",
-      "actual": "16:08",
-      "gate": "16",
-      "status": "DELAYED",
-      "from": "Toronto (YYZ)"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC8244",
@@ -52,7 +43,7 @@
       "carrier": "Porter",
       "flight": "PD2428",
       "expected": "17:02",
-      "actual": "17:20",
+      "actual": "18:17",
       "gate": "12",
       "status": "DELAYED",
       "from": "St. John's"
@@ -97,7 +88,7 @@
       "carrier": "Air Canada",
       "flight": "AC1781",
       "expected": "18:20",
-      "actual": "23:30",
+      "actual": "23:59",
       "gate": "27",
       "status": "DELAYED",
       "from": "Punta Cana"
@@ -169,7 +160,7 @@
       "carrier": "Porter",
       "flight": "PD560",
       "expected": "21:19",
-      "actual": "23:09",
+      "actual": "23:22",
       "gate": "53",
       "status": "DELAYED",
       "from": "Orlando"
@@ -515,6 +506,15 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
     }
   ],
   "departures": [
@@ -576,9 +576,9 @@
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "18:10",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
@@ -805,6 +805,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Hamilton"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD1196",
+      "expected": "09:30",
+      "actual": "09:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YTZ)"
     },
     {
       "carrier": "Porter",
