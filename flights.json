@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-20T09:00:23.714290Z",
+  "updated": "2026-12-20T09:15:17.132303Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "04:00",
-      "actual": "23:51",
-      "gate": "3",
-      "status": "DELAYED",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2499",
-      "expected": "04:00",
-      "actual": "04:00",
-      "gate": "-",
-      "status": "CANCELLED",
-      "from": "Moncton"
-    },
     {
       "carrier": "Air Transat",
       "flight": "TS685",
@@ -34,9 +16,9 @@
       "carrier": "WestJet",
       "flight": "WS670",
       "expected": "05:40",
-      "actual": "05:26",
+      "actual": "05:23",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "EARLY",
       "from": "Calgary"
     },
     {
@@ -1019,6 +1001,33 @@
       "expected": "05:10",
       "actual": "05:10",
       "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC603",
+      "expected": "06:00",
+      "actual": "06:00",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "WestJet",
+      "flight": "WS801",
+      "expected": "06:00",
+      "actual": "06:00",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2047",
+      "expected": "06:05",
+      "actual": "06:05",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     }
