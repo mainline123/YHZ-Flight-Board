@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:30:22.542949Z",
+  "updated": "2026-12-20T21:45:18.371474Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -7,9 +7,9 @@
       "carrier": "Porter",
       "flight": "PD1499",
       "expected": "17:00",
-      "actual": "17:45",
+      "actual": "17:35",
       "gate": "6",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Moncton"
     },
     {
@@ -25,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC7695",
       "expected": "17:03",
-      "actual": "17:36",
+      "actual": "17:32",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Gander"
     },
     {
@@ -43,7 +43,7 @@
       "carrier": "Porter",
       "flight": "PD2196",
       "expected": "17:39",
-      "actual": "20:21",
+      "actual": "20:41",
       "gate": "16",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -205,9 +205,9 @@
       "carrier": "Air Canada",
       "flight": "AC670",
       "expected": "00:55",
-      "actual": "00:55",
+      "actual": "01:15",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YUL)"
     },
     {
@@ -510,15 +510,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD208",
-      "expected": "16:20",
-      "actual": "17:31",
-      "gate": "16",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
@@ -542,7 +533,7 @@
       "expected": "16:50",
       "actual": "17:35",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Montreal (YUL)"
     },
     {
@@ -902,7 +893,7 @@
       "expected": "12:35",
       "actual": "12:35",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Gander"
     },
     {
@@ -983,7 +974,7 @@
       "expected": "16:00",
       "actual": "16:00",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "destination": "Deer Lake"
     },
     {
@@ -1039,6 +1030,15 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YTZ)"
     }
   ]
 }
