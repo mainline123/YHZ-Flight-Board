@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-19T23:45:17.434575Z",
+  "updated": "2026-12-20T00:00:28.609010Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "WestJet",
-      "flight": "WS2175",
-      "expected": "18:45",
-      "actual": "18:40",
-      "gate": "22",
-      "status": "ARRIVED",
-      "from": "Cancun"
-    },
     {
       "carrier": "Porter",
       "flight": "PD209",
@@ -25,9 +16,9 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "19:35",
-      "actual": "19:56",
+      "actual": "19:51",
       "gate": "23",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Cancun"
     },
     {
@@ -522,9 +513,9 @@
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
-      "actual": "19:20",
+      "actual": "19:45",
       "gate": "20",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Toronto (YYZ)"
     },
     {
@@ -533,7 +524,7 @@
       "expected": "19:35",
       "actual": "20:00",
       "gate": "16",
-      "status": "DELAYED",
+      "status": "DEPARTED",
       "destination": "Toronto (YYZ)"
     },
     {
