@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-20T18:30:20.825934Z",
+  "updated": "2026-12-20T18:45:20.746740Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3531",
-      "expected": "13:24",
-      "actual": "13:18",
-      "gate": "57",
-      "status": "ARRIVED",
-      "from": "Newark"
-    },
     {
       "carrier": "Porter",
       "flight": "PD2327",
@@ -43,7 +34,7 @@
       "carrier": "Porter",
       "flight": "PD207",
       "expected": "15:25",
-      "actual": "16:41",
+      "actual": "16:08",
       "gate": "16",
       "status": "DELAYED",
       "from": "Toronto (YYZ)"
@@ -52,7 +43,7 @@
       "carrier": "Air Canada",
       "flight": "AC8244",
       "expected": "15:57",
-      "actual": "15:57",
+      "actual": "15:56",
       "gate": "23",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -479,25 +470,43 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7677",
+      "expected": "15:21",
+      "actual": "15:21",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7690",
+      "expected": "15:23",
+      "actual": "15:23",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD207",
+      "expected": "15:25",
+      "actual": "15:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
     }
   ],
   "departures": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC665",
-      "expected": "13:25",
-      "actual": "14:15",
-      "gate": "24",
-      "status": "LATE",
-      "destination": "Montreal (YUL)"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2195",
       "expected": "13:40",
-      "actual": "13:40",
+      "actual": "14:35",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Deer Lake"
     },
     {
@@ -506,7 +515,7 @@
       "expected": "13:45",
       "actual": "13:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Ottawa"
     },
     {
