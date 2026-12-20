@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-20T18:00:23.977243Z",
+  "updated": "2026-12-20T18:15:20.631607Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Porter",
-      "flight": "PD2195",
-      "expected": "12:57",
-      "actual": "13:08",
-      "gate": "10",
-      "status": "ARRIVED",
-      "from": "Toronto (YTZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC610",
-      "expected": "12:58",
-      "actual": "12:58",
-      "gate": "20",
-      "status": "ON TIME",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2070",
-      "expected": "12:58",
-      "actual": "13:15",
-      "gate": "22",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7673",
-      "expected": "13:01",
-      "actual": "12:50",
-      "gate": "2C",
-      "status": "ARRIVED",
-      "from": "St. John's"
-    },
     {
       "carrier": "United Airlines",
       "flight": "UA3531",
@@ -70,9 +34,9 @@
       "carrier": "Air Canada",
       "flight": "AC7690",
       "expected": "15:23",
-      "actual": "15:23",
-      "gate": "2C",
-      "status": "ON TIME",
+      "actual": "15:46",
+      "gate": "2A",
+      "status": "DELAYED",
       "from": "Ottawa"
     },
     {
@@ -454,6 +418,15 @@
       "from": "Hamilton"
     },
     {
+      "carrier": "Bermuda Air",
+      "flight": "2T801",
+      "expected": "11:55",
+      "actual": "11:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Bermuda"
+    },
+    {
       "carrier": "Porter",
       "flight": "PD201",
       "expected": "12:10",
@@ -509,15 +482,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Porter",
-      "flight": "PD757",
-      "expected": "13:05",
-      "actual": "13:35",
-      "gate": "16",
-      "status": "LATE",
-      "destination": "Cancun"
-    },
     {
       "carrier": "Air Canada",
       "flight": "AC665",
@@ -594,16 +558,16 @@
       "carrier": "Porter",
       "flight": "PD208",
       "expected": "16:20",
-      "actual": "16:20",
+      "actual": "17:31",
       "gate": "16",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Toronto (YYZ)"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7678",
       "expected": "16:40",
-      "actual": "17:25",
+      "actual": "17:55",
       "gate": "2C",
       "status": "DELAYED",
       "destination": "St. John's"
