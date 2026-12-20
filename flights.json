@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:15:29.067306Z",
+  "updated": "2026-12-20T04:30:23.012847Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -52,7 +52,7 @@
       "carrier": "Air Transat",
       "flight": "TS685",
       "expected": "04:35",
-      "actual": "04:04",
+      "actual": "04:01",
       "gate": "28",
       "status": "EARLY",
       "from": "Cancun"
