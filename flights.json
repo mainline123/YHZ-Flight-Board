@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-20T21:15:18.829195Z",
+  "updated": "2026-12-20T21:30:22.542949Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
-    {
-      "carrier": "Air Transat",
-      "flight": "TS367",
-      "expected": "16:20",
-      "actual": "15:53",
-      "gate": "26",
-      "status": "EARLY",
-      "from": "Montego Bay"
-    },
     {
       "carrier": "Porter",
       "flight": "PD1499",
@@ -43,7 +34,7 @@
       "carrier": "Porter",
       "flight": "PD2493",
       "expected": "17:16",
-      "actual": "18:44",
+      "actual": "19:04",
       "gate": "10",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -106,9 +97,9 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "20:05",
+      "actual": "20:45",
       "gate": "2C",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Deer Lake"
     },
     {
@@ -477,7 +468,7 @@
       "expected": "17:03",
       "actual": "17:03",
       "gate": "-",
-      "status": "ON TIME",
+      "status": "CANCELLED",
       "from": "Gander"
     },
     {
@@ -576,9 +567,9 @@
       "carrier": "Porter",
       "flight": "PD2506",
       "expected": "17:45",
-      "actual": "17:45",
+      "actual": "18:50",
       "gate": "12",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Montreal (YHU)"
     },
     {
@@ -594,9 +585,9 @@
       "carrier": "Porter",
       "flight": "PD2496",
       "expected": "18:40",
-      "actual": "18:40",
+      "actual": "19:20",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "destination": "Ottawa"
     },
     {
