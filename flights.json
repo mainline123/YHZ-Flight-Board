@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:30:22.768392Z",
+  "updated": "2026-12-20T00:45:20.844551Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -18,7 +18,7 @@
       "expected": "19:48",
       "actual": "19:58",
       "gate": "2C",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Ottawa"
     },
     {
@@ -27,7 +27,7 @@
       "expected": "19:53",
       "actual": "20:19",
       "gate": "18",
-      "status": "ARRIVED",
+      "status": "LATE",
       "from": "Toronto (YYZ)"
     },
     {
@@ -61,7 +61,7 @@
       "carrier": "Air Canada",
       "flight": "AC668",
       "expected": "21:25",
-      "actual": "21:49",
+      "actual": "21:54",
       "gate": "20",
       "status": "DELAYED",
       "from": "Montreal (YUL)"
@@ -515,6 +515,24 @@
       "gate": "53",
       "status": "ON TIME",
       "from": "Orlando"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2048",
+      "expected": "21:25",
+      "actual": "21:25",
+      "gate": "20",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7681",
+      "expected": "21:31",
+      "actual": "21:31",
+      "gate": "2A",
+      "status": "ON TIME",
+      "from": "St. John's"
     }
   ],
   "departures": [
