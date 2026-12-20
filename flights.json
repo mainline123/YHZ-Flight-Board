@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:15:17.132303Z",
+  "updated": "2026-12-20T09:30:22.257886Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -313,9 +313,9 @@
       "carrier": "Bermuda Air",
       "flight": "2T801",
       "expected": "18:30",
-      "actual": "18:30",
+      "actual": "01:30",
       "gate": "24",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Bermuda"
     },
     {
@@ -513,16 +513,16 @@
       "carrier": "WestJet",
       "flight": "WS2624",
       "expected": "05:00",
-      "actual": "05:15",
+      "actual": "05:07",
       "gate": "22",
-      "status": "DELAYED",
+      "status": "DEPARTED",
       "destination": "Cancun"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC661",
       "expected": "05:10",
-      "actual": "05:00",
+      "actual": "05:20",
       "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
@@ -558,7 +558,7 @@
       "carrier": "Air Canada",
       "flight": "AC2047",
       "expected": "06:05",
-      "actual": "06:05",
+      "actual": "05:55",
       "gate": "26",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
