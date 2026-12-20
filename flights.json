@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:35:52.207494Z",
+  "updated": "2026-12-20T17:45:21.252717Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -178,7 +178,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T801",
       "expected": "18:30",
-      "actual": "14:30",
+      "actual": "11:55",
       "gate": "24",
       "status": "DELAYED",
       "from": "Bermuda"
@@ -510,15 +510,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD559",
-      "expected": "12:30",
-      "actual": "14:05",
-      "gate": "58",
-      "status": "DELAYED",
-      "destination": "Orlando"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7696",
       "expected": "12:35",
@@ -533,7 +524,7 @@
       "expected": "13:05",
       "actual": "13:35",
       "gate": "16",
-      "status": "DELAYED",
+      "status": "LATE",
       "destination": "Cancun"
     },
     {
@@ -711,7 +702,7 @@
       "carrier": "Bermuda Air",
       "flight": "2T802",
       "expected": "19:30",
-      "actual": "15:30",
+      "actual": "13:00",
       "gate": "24",
       "status": "DELAYED",
       "destination": "Bermuda"
