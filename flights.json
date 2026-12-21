@@ -1,24 +1,15 @@
 {
-  "updated": "2026-12-21T00:01:42.101373Z",
+  "updated": "2026-12-21T00:15:20.367728Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD209",
-      "expected": "18:55",
-      "actual": "18:55",
-      "gate": "16",
-      "status": "CANCELLED",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "20:07",
+      "actual": "20:03",
       "gate": "2A",
-      "status": "DELAYED",
+      "status": "ARRIVED",
       "from": "Ottawa"
     },
     {
@@ -34,9 +25,9 @@
       "carrier": "Air Canada",
       "flight": "AC616",
       "expected": "19:58",
-      "actual": "20:04",
+      "actual": "20:09",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -169,7 +160,7 @@
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "02:40",
-      "actual": "02:40",
+      "actual": "02:32",
       "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
@@ -500,15 +491,6 @@
     }
   ],
   "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2065",
-      "expected": "18:55",
-      "actual": "22:30",
-      "gate": "24",
-      "status": "DELAYED",
-      "destination": "Toronto (YYZ)"
-    },
     {
       "carrier": "Bermuda Air",
       "flight": "2T802",
@@ -1003,6 +985,15 @@
       "gate": "2A",
       "status": "ON TIME",
       "destination": "Goose Bay"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2429",
+      "expected": "21:05",
+      "actual": "21:05",
+      "gate": "10",
+      "status": "ON TIME",
+      "destination": "St. John's"
     }
   ]
 }
