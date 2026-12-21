@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:45:16.674614Z",
+  "updated": "2026-12-21T00:00:33.338616Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
@@ -25,7 +25,7 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "20:55",
+      "actual": "20:44",
       "gate": "2C",
       "status": "DELAYED",
       "from": "Deer Lake"
@@ -97,9 +97,9 @@
       "carrier": "Porter",
       "flight": "PD493",
       "expected": "21:50",
-      "actual": "21:50",
+      "actual": "22:27",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Montreal (YHU)"
     },
     {
@@ -178,9 +178,9 @@
       "carrier": "Air Transat",
       "flight": "TS637",
       "expected": "03:30",
-      "actual": "03:30",
+      "actual": "04:30",
       "gate": "22",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Punta Cana"
     },
     {
@@ -501,15 +501,6 @@
   ],
   "departures": [
     {
-      "carrier": "Porter",
-      "flight": "PD2496",
-      "expected": "18:40",
-      "actual": "20:15",
-      "gate": "10",
-      "status": "DELAYED",
-      "destination": "Ottawa"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2065",
       "expected": "18:55",
@@ -558,7 +549,7 @@
       "carrier": "Porter",
       "flight": "PD2429",
       "expected": "21:05",
-      "actual": "21:40",
+      "actual": "22:10",
       "gate": "12",
       "status": "DELAYED",
       "destination": "St. John's"
