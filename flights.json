@@ -1,31 +1,13 @@
 {
-  "updated": "2026-12-21T01:00:29.093781Z",
+  "updated": "2026-12-21T01:15:30.722599Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Air Canada",
-      "flight": "AC7705",
-      "expected": "19:55",
-      "actual": "20:45",
-      "gate": "6",
-      "status": "ARRIVED",
-      "from": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC616",
-      "expected": "19:58",
-      "actual": "20:09",
-      "gate": "22",
-      "status": "LATE",
-      "from": "Toronto (YYZ)"
-    },
-    {
       "carrier": "Porter",
       "flight": "PD2497",
       "expected": "20:21",
-      "actual": "21:33",
+      "actual": "22:38",
       "gate": "12",
       "status": "DELAYED",
       "from": "Ottawa"
@@ -106,7 +88,7 @@
       "carrier": "Porter",
       "flight": "PD758",
       "expected": "23:59",
-      "actual": "00:49",
+      "actual": "01:04",
       "gate": "27",
       "status": "DELAYED",
       "from": "Cancun"
@@ -115,7 +97,7 @@
       "carrier": "Air Canada",
       "flight": "AC2050",
       "expected": "00:05",
-      "actual": "00:08",
+      "actual": "00:18",
       "gate": "12",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
@@ -317,6 +299,15 @@
       "gate": "56",
       "status": "ON TIME",
       "from": "Newark"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD1327",
+      "expected": "13:50",
+      "actual": "13:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Montreal (YUL)"
     },
     {
       "carrier": "Porter",
@@ -847,7 +838,7 @@
       "flight": "AC7689",
       "expected": "13:45",
       "actual": "13:45",
-      "gate": "6",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -1021,6 +1012,15 @@
       "gate": "10",
       "status": "ON TIME",
       "destination": "St. John's"
+    },
+    {
+      "carrier": "Flair Airlines",
+      "flight": "F8653",
+      "expected": "22:05",
+      "actual": "22:05",
+      "gate": "18",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
     }
   ]
 }
