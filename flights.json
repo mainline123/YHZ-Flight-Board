@@ -1,114 +1,15 @@
 {
-  "updated": "2026-12-26T19:12:39.849598Z",
+  "updated": "2026-12-26T22:54:59.620614Z",
   "airport": "YHZ",
   "source": "Halifax Stanfield public flight pages",
   "arrivals": [
     {
-      "carrier": "Porter",
-      "flight": "PD2327",
-      "expected": "14:08",
-      "actual": "14:08",
-      "gate": "3",
-      "status": "ARRIVED",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7677",
-      "expected": "15:21",
-      "actual": "15:17",
-      "gate": "2A",
-      "status": "ON TIME",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7690",
-      "expected": "15:23",
-      "actual": "14:47",
-      "gate": "2C",
-      "status": "EARLY",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8410",
-      "expected": "15:55",
-      "actual": "15:39",
-      "gate": "18",
-      "status": "EARLY",
-      "from": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC8244",
-      "expected": "15:57",
-      "actual": "15:36",
-      "gate": "12",
-      "status": "EARLY",
-      "from": "Montreal (YUL)"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7664",
-      "expected": "15:58",
-      "actual": "16:55",
-      "gate": "58",
-      "status": "DELAYED",
-      "from": "Newark"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD1758",
-      "expected": "16:24",
-      "actual": "17:15",
-      "gate": "26",
-      "status": "DELAYED",
-      "from": "Cancun"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2428",
-      "expected": "17:02",
-      "actual": "17:02",
-      "gate": "10",
-      "status": "ON TIME",
-      "from": "St. John's"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7695",
-      "expected": "17:03",
-      "actual": "17:03",
-      "gate": "2A",
-      "status": "ON TIME",
-      "from": "Gander"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2493",
-      "expected": "17:16",
-      "actual": "17:16",
-      "gate": "3",
-      "status": "ON TIME",
-      "from": "Ottawa"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2196",
-      "expected": "17:39",
-      "actual": "17:39",
-      "gate": "6",
-      "status": "ON TIME",
-      "from": "Deer Lake"
-    },
-    {
       "carrier": "Air Canada",
       "flight": "AC2060",
       "expected": "17:58",
-      "actual": "17:58",
+      "actual": "17:52",
       "gate": "20",
-      "status": "ON TIME",
+      "status": "ARRIVED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -116,7 +17,7 @@
       "flight": "PD209",
       "expected": "18:55",
       "actual": "18:55",
-      "gate": "16",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -124,8 +25,8 @@
       "carrier": "Air Canada",
       "flight": "AC1897",
       "expected": "19:35",
-      "actual": "19:33",
-      "gate": "22",
+      "actual": "19:28",
+      "gate": "24",
       "status": "ON TIME",
       "from": "Cancun"
     },
@@ -133,16 +34,16 @@
       "carrier": "Air Canada",
       "flight": "AC7692",
       "expected": "19:48",
-      "actual": "19:48",
-      "gate": "2A",
-      "status": "ON TIME",
+      "actual": "19:16",
+      "gate": "6",
+      "status": "EARLY",
       "from": "Ottawa"
     },
     {
       "carrier": "WestJet",
       "flight": "WS2175",
       "expected": "19:50",
-      "actual": "21:28",
+      "actual": "21:49",
       "gate": "23",
       "status": "DELAYED",
       "from": "Cancun"
@@ -151,8 +52,8 @@
       "carrier": "Air Canada",
       "flight": "AC7705",
       "expected": "19:55",
-      "actual": "19:55",
-      "gate": "6",
+      "actual": "19:41",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Deer Lake"
     },
@@ -161,7 +62,7 @@
       "flight": "AC2062",
       "expected": "19:58",
       "actual": "19:58",
-      "gate": "16",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -169,17 +70,17 @@
       "carrier": "Air Canada",
       "flight": "AC7657",
       "expected": "20:30",
-      "actual": "20:30",
-      "gate": "2C",
-      "status": "ON TIME",
+      "actual": "19:48",
+      "gate": "2A",
+      "status": "EARLY",
       "from": "Gander"
     },
     {
       "carrier": "Air Canada",
       "flight": "AC7668",
       "expected": "21:09",
-      "actual": "21:59",
-      "gate": "46",
+      "actual": "22:44",
+      "gate": "58",
       "status": "DELAYED",
       "from": "Boston"
     },
@@ -188,7 +89,7 @@
       "flight": "PD560",
       "expected": "21:19",
       "actual": "23:02",
-      "gate": "57",
+      "gate": "56",
       "status": "DELAYED",
       "from": "Orlando"
     },
@@ -214,9 +115,9 @@
       "carrier": "Porter",
       "flight": "PD556",
       "expected": "22:20",
-      "actual": "22:20",
-      "gate": "56",
-      "status": "ON TIME",
+      "actual": "22:45",
+      "gate": "57",
+      "status": "DELAYED",
       "from": "Fort Lauderdale"
     },
     {
@@ -233,7 +134,7 @@
       "flight": "AC2058",
       "expected": "22:38",
       "actual": "22:38",
-      "gate": "24",
+      "gate": "-",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -241,18 +142,18 @@
       "carrier": "Air Canada",
       "flight": "AC602",
       "expected": "22:38",
-      "actual": "22:38",
+      "actual": "23:13",
       "gate": "18",
-      "status": "ON TIME",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
       "carrier": "Porter",
       "flight": "PD211",
       "expected": "23:50",
-      "actual": "23:50",
-      "gate": "-",
-      "status": "ON TIME",
+      "actual": "00:37",
+      "gate": "12",
+      "status": "DELAYED",
       "from": "Toronto (YYZ)"
     },
     {
@@ -260,7 +161,7 @@
       "flight": "PD2499",
       "expected": "23:51",
       "actual": "23:51",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -269,7 +170,7 @@
       "flight": "AC2050",
       "expected": "01:30",
       "actual": "01:30",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -278,7 +179,7 @@
       "flight": "WS800",
       "expected": "01:55",
       "actual": "01:55",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -287,7 +188,7 @@
       "flight": "AC2064",
       "expected": "01:58",
       "actual": "01:58",
-      "gate": "-",
+      "gate": "26",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -295,9 +196,9 @@
       "carrier": "Air Transat",
       "flight": "TS685",
       "expected": "04:35",
-      "actual": "04:35",
-      "gate": "-",
-      "status": "ON TIME",
+      "actual": "04:55",
+      "gate": "28",
+      "status": "DELAYED",
       "from": "Cancun"
     },
     {
@@ -305,7 +206,7 @@
       "flight": "WS670",
       "expected": "05:40",
       "actual": "05:40",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "from": "Calgary"
     },
@@ -314,7 +215,7 @@
       "flight": "PD2426",
       "expected": "08:45",
       "actual": "08:45",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -323,7 +224,7 @@
       "flight": "AC7707",
       "expected": "09:07",
       "actual": "09:07",
-      "gate": "-",
+      "gate": "27",
       "status": "ON TIME",
       "from": "Goose Bay"
     },
@@ -332,7 +233,7 @@
       "flight": "AC7671",
       "expected": "09:26",
       "actual": "09:26",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -341,7 +242,7 @@
       "flight": "AC600",
       "expected": "09:32",
       "actual": "09:32",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -350,7 +251,7 @@
       "flight": "F8650",
       "expected": "10:15",
       "actual": "10:15",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -359,7 +260,7 @@
       "flight": "AC662",
       "expected": "10:35",
       "actual": "10:35",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -368,7 +269,7 @@
       "flight": "AC2056",
       "expected": "11:13",
       "actual": "11:13",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -377,7 +278,7 @@
       "flight": "PD2505",
       "expected": "11:22",
       "actual": "11:22",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "from": "Montreal (YHU)"
     },
@@ -386,7 +287,7 @@
       "flight": "PD241",
       "expected": "11:34",
       "actual": "11:34",
-      "gate": "-",
+      "gate": "28",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -395,7 +296,7 @@
       "flight": "PD2427",
       "expected": "11:35",
       "actual": "11:35",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Hamilton"
     },
@@ -404,7 +305,7 @@
       "flight": "PD201",
       "expected": "11:55",
       "actual": "11:55",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -413,7 +314,7 @@
       "flight": "AC7688",
       "expected": "11:58",
       "actual": "11:58",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -422,7 +323,7 @@
       "flight": "AC869",
       "expected": "12:00",
       "actual": "12:00",
-      "gate": "-",
+      "gate": "24",
       "status": "ON TIME",
       "from": "London (LHR)"
     },
@@ -431,7 +332,7 @@
       "flight": "PD2195",
       "expected": "12:57",
       "actual": "12:57",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "from": "Toronto (YTZ)"
     },
@@ -440,7 +341,7 @@
       "flight": "AC7673",
       "expected": "13:01",
       "actual": "13:01",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -458,7 +359,7 @@
       "flight": "2058Z",
       "expected": "13:03",
       "actual": "13:03",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -467,7 +368,7 @@
       "flight": "UA3531",
       "expected": "13:24",
       "actual": "13:24",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "from": "Newark"
     },
@@ -476,7 +377,7 @@
       "flight": "PD2327",
       "expected": "14:08",
       "actual": "14:08",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Montreal (YUL)"
     },
@@ -485,7 +386,7 @@
       "flight": "AC7677",
       "expected": "15:21",
       "actual": "15:21",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "from": "St. John's"
     },
@@ -494,7 +395,7 @@
       "flight": "AC7690",
       "expected": "15:23",
       "actual": "15:23",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "from": "Ottawa"
     },
@@ -503,7 +404,7 @@
       "flight": "PD207",
       "expected": "15:25",
       "actual": "15:25",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "from": "Toronto (YYZ)"
     },
@@ -524,97 +425,97 @@
       "gate": "-",
       "status": "ON TIME",
       "from": "Newark"
-    }
-  ],
-  "departures": [
-    {
-      "carrier": "Air Canada",
-      "flight": "AC2069",
-      "expected": "14:05",
-      "actual": "14:05",
-      "gate": "20",
-      "status": "DEPARTED",
-      "destination": "Toronto (YYZ)"
-    },
-    {
-      "carrier": "United Airlines",
-      "flight": "UA3471",
-      "expected": "14:10",
-      "actual": "14:10",
-      "gate": "58",
-      "status": "DEPARTED",
-      "destination": "Newark"
-    },
-    {
-      "carrier": "Porter",
-      "flight": "PD2494",
-      "expected": "15:15",
-      "actual": "15:15",
-      "gate": "3",
-      "status": "ON TIME",
-      "destination": "Ottawa"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7704",
-      "expected": "16:00",
-      "actual": "16:00",
-      "gate": "2A",
-      "status": "ON TIME",
-      "destination": "Deer Lake"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7656",
-      "expected": "16:10",
-      "actual": "16:10",
-      "gate": "2C",
-      "status": "ON TIME",
-      "destination": "Gander"
-    },
-    {
-      "carrier": "Flair Airlines",
-      "flight": "F8411",
-      "expected": "16:40",
-      "actual": "16:40",
-      "gate": "18",
-      "status": "ON TIME",
-      "destination": "Kitchener-Waterloo"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC7669",
-      "expected": "16:40",
-      "actual": "17:30",
-      "gate": "58",
-      "status": "DELAYED",
-      "destination": "Boston"
-    },
-    {
-      "carrier": "Air Canada",
-      "flight": "AC8243",
-      "expected": "16:50",
-      "actual": "16:50",
-      "gate": "12",
-      "status": "ON TIME",
-      "destination": "Montreal (YUL)"
     },
     {
       "carrier": "Air Transat",
-      "flight": "TS684",
-      "expected": "17:20",
-      "actual": "17:20",
-      "gate": "24",
+      "flight": "TS367",
+      "expected": "16:20",
+      "actual": "16:20",
+      "gate": "-",
       "status": "ON TIME",
-      "destination": "Cancun"
+      "from": "Montego Bay"
     },
+    {
+      "carrier": "Porter",
+      "flight": "PD2428",
+      "expected": "17:02",
+      "actual": "17:02",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "St. John's"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7695",
+      "expected": "17:03",
+      "actual": "17:03",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Gander"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2493",
+      "expected": "17:16",
+      "actual": "17:16",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "17:39",
+      "actual": "17:39",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Deer Lake"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2060",
+      "expected": "17:58",
+      "actual": "17:58",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC1781",
+      "expected": "18:20",
+      "actual": "18:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Punta Cana"
+    },
+    {
+      "carrier": "Bermuda Air",
+      "flight": "2T801",
+      "expected": "18:30",
+      "actual": "18:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Bermuda"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD209",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "from": "Toronto (YYZ)"
+    }
+  ],
+  "departures": [
     {
       "carrier": "Air Canada",
       "flight": "AC7691",
       "expected": "17:45",
       "actual": "17:45",
       "gate": "2A",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Ottawa"
     },
     {
@@ -623,7 +524,7 @@
       "expected": "17:45",
       "actual": "17:45",
       "gate": "10",
-      "status": "ON TIME",
+      "status": "LATE",
       "destination": "Montreal (YHU)"
     },
     {
@@ -632,7 +533,7 @@
       "expected": "18:25",
       "actual": "18:25",
       "gate": "6",
-      "status": "ON TIME",
+      "status": "DEPARTED",
       "destination": "Toronto (YTZ)"
     },
     {
@@ -649,7 +550,7 @@
       "flight": "PD210",
       "expected": "19:50",
       "actual": "19:50",
-      "gate": "16",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -657,9 +558,9 @@
       "carrier": "Air Canada",
       "flight": "AC7682",
       "expected": "20:30",
-      "actual": "20:30",
-      "gate": "12",
-      "status": "ON TIME",
+      "actual": "20:50",
+      "gate": "16",
+      "status": "DELAYED",
       "destination": "St. John's"
     },
     {
@@ -667,7 +568,7 @@
       "flight": "AC7708",
       "expected": "20:35",
       "actual": "20:35",
-      "gate": "2A",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Goose Bay"
     },
@@ -685,7 +586,7 @@
       "flight": "WS2624",
       "expected": "05:00",
       "actual": "05:00",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Cancun"
     },
@@ -694,7 +595,7 @@
       "flight": "AC2057",
       "expected": "05:00",
       "actual": "05:00",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -703,7 +604,7 @@
       "flight": "AC661",
       "expected": "05:10",
       "actual": "05:10",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -712,7 +613,7 @@
       "flight": "WS801",
       "expected": "06:00",
       "actual": "06:00",
-      "gate": "-",
+      "gate": "23",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -721,7 +622,7 @@
       "flight": "TS366",
       "expected": "06:00",
       "actual": "06:00",
-      "gate": "-",
+      "gate": "28",
       "status": "ON TIME",
       "destination": "Montego Bay"
     },
@@ -739,7 +640,7 @@
       "flight": "AC603",
       "expected": "06:00",
       "actual": "06:00",
-      "gate": "-",
+      "gate": "18",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -748,7 +649,7 @@
       "flight": "AC2047",
       "expected": "06:05",
       "actual": "06:05",
-      "gate": "-",
+      "gate": "26",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -757,7 +658,7 @@
       "flight": "PD240",
       "expected": "06:25",
       "actual": "06:25",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -766,7 +667,7 @@
       "flight": "WS671",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Calgary"
     },
@@ -775,7 +676,7 @@
       "flight": "PD200",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -784,7 +685,7 @@
       "flight": "PD490",
       "expected": "06:30",
       "actual": "06:30",
-      "gate": "-",
+      "gate": "27",
       "status": "ON TIME",
       "destination": "Montreal (YHU)"
     },
@@ -793,7 +694,7 @@
       "flight": "AC2061",
       "expected": "07:00",
       "actual": "07:00",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -802,7 +703,7 @@
       "flight": "AC7685",
       "expected": "07:15",
       "actual": "07:15",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -811,7 +712,7 @@
       "flight": "AC7672",
       "expected": "08:05",
       "actual": "08:05",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -820,7 +721,7 @@
       "flight": "AC1780",
       "expected": "08:35",
       "actual": "08:35",
-      "gate": "-",
+      "gate": "24",
       "status": "ON TIME",
       "destination": "Punta Cana"
     },
@@ -829,7 +730,7 @@
       "flight": "PD2328",
       "expected": "09:25",
       "actual": "09:25",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -838,7 +739,7 @@
       "flight": "PD2426",
       "expected": "09:30",
       "actual": "09:30",
-      "gate": "-",
+      "gate": "6",
       "status": "ON TIME",
       "destination": "Hamilton"
     },
@@ -847,7 +748,7 @@
       "flight": "PD202",
       "expected": "10:00",
       "actual": "10:00",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -856,7 +757,7 @@
       "flight": "AC7665",
       "expected": "10:15",
       "actual": "10:15",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "destination": "Newark"
     },
@@ -865,7 +766,7 @@
       "flight": "AC607",
       "expected": "10:30",
       "actual": "10:30",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -874,7 +775,7 @@
       "flight": "AC7674",
       "expected": "10:30",
       "actual": "10:30",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -883,7 +784,7 @@
       "flight": "F8651",
       "expected": "11:00",
       "actual": "11:00",
-      "gate": "-",
+      "gate": "16",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -892,7 +793,7 @@
       "flight": "AC663",
       "expected": "11:25",
       "actual": "11:25",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -901,7 +802,7 @@
       "flight": "PD2492",
       "expected": "12:05",
       "actual": "12:05",
-      "gate": "-",
+      "gate": "10",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -910,7 +811,7 @@
       "flight": "AC2067",
       "expected": "12:10",
       "actual": "12:10",
-      "gate": "-",
+      "gate": "22",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -919,7 +820,7 @@
       "flight": "PD2427",
       "expected": "12:15",
       "actual": "12:15",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "St. John's"
     },
@@ -928,7 +829,7 @@
       "flight": "PD559",
       "expected": "12:30",
       "actual": "12:30",
-      "gate": "-",
+      "gate": "58",
       "status": "ON TIME",
       "destination": "Orlando"
     },
@@ -937,7 +838,7 @@
       "flight": "AC7696",
       "expected": "12:35",
       "actual": "12:35",
-      "gate": "-",
+      "gate": "2C",
       "status": "ON TIME",
       "destination": "Gander"
     },
@@ -946,7 +847,7 @@
       "flight": "PD757",
       "expected": "13:05",
       "actual": "13:05",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Cancun"
     },
@@ -955,7 +856,7 @@
       "flight": "AC665",
       "expected": "13:25",
       "actual": "13:25",
-      "gate": "-",
+      "gate": "24",
       "status": "ON TIME",
       "destination": "Montreal (YUL)"
     },
@@ -964,7 +865,7 @@
       "flight": "PD2195",
       "expected": "13:40",
       "actual": "13:40",
-      "gate": "-",
+      "gate": "3",
       "status": "ON TIME",
       "destination": "Deer Lake"
     },
@@ -973,7 +874,7 @@
       "flight": "AC7689",
       "expected": "13:45",
       "actual": "13:45",
-      "gate": "-",
+      "gate": "2A",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -991,7 +892,7 @@
       "flight": "AC2063",
       "expected": "14:05",
       "actual": "14:05",
-      "gate": "-",
+      "gate": "20",
       "status": "ON TIME",
       "destination": "Toronto (YYZ)"
     },
@@ -1000,7 +901,7 @@
       "flight": "UA3471",
       "expected": "14:10",
       "actual": "14:10",
-      "gate": "-",
+      "gate": "57",
       "status": "ON TIME",
       "destination": "Newark"
     },
@@ -1009,7 +910,7 @@
       "flight": "PD2494",
       "expected": "14:50",
       "actual": "14:50",
-      "gate": "-",
+      "gate": "12",
       "status": "ON TIME",
       "destination": "Ottawa"
     },
@@ -1021,6 +922,96 @@
       "gate": "-",
       "status": "ON TIME",
       "destination": "Deer Lake"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD208",
+      "expected": "16:20",
+      "actual": "16:20",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7669",
+      "expected": "16:40",
+      "actual": "16:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Boston"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC8243",
+      "expected": "16:50",
+      "actual": "16:50",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YUL)"
+    },
+    {
+      "carrier": "Air Transat",
+      "flight": "TS636",
+      "expected": "17:40",
+      "actual": "17:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Punta Cana"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2506",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Montreal (YHU)"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC7691",
+      "expected": "17:45",
+      "actual": "17:45",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2196",
+      "expected": "18:25",
+      "actual": "18:25",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YTZ)"
+    },
+    {
+      "carrier": "Porter",
+      "flight": "PD2496",
+      "expected": "18:40",
+      "actual": "18:40",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Ottawa"
+    },
+    {
+      "carrier": "Air Canada",
+      "flight": "AC2065",
+      "expected": "18:55",
+      "actual": "18:55",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Toronto (YYZ)"
+    },
+    {
+      "carrier": "Bermuda Air",
+      "flight": "2T802",
+      "expected": "19:30",
+      "actual": "19:30",
+      "gate": "-",
+      "status": "ON TIME",
+      "destination": "Bermuda"
     }
   ]
 }
